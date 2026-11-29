@@ -1,0 +1,5 @@
+feedparser>=6.0,<7
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+PyYAML>=6.0,<7
+pytest>=8

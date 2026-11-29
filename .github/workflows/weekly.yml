@@ -1,0 +1,115 @@
+name: Weekly crawl, newsletter & deploy
+
+on:
+  schedule:
+    # Mondays 02:17 UTC = 07:47 IST. Off the hour on purpose: GitHub delays
+    # scheduled runs that land on :00.
+    - cron: "17 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      newsletter:
+        description: "Newsletter for this manual run"
+        type: choice
+        options: [skip, draft, send]
+        default: skip
+  push:
+    branches: [main]
+    paths: ["site/**", "mlblogs/build_site.py", "config/categories.yaml"]
+
+permissions:
+  contents: write   # commit data/
+  pages: write      # deploy
+  id-token: write   # deploy
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+env:
+  SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+
+jobs:
+  update:
+    # A push that only changes the UI just redeploys; no crawl, no email.
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Crawl
+        id: crawl
+        # Keep going on a bad crawl so partial results are still saved;
+        # the last step fails the job afterwards (GitHub then emails you).
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: python -m mlblogs.crawl
+
+      - name: Commit data
+        run: |
+          git config user.name "ml-blogs-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: weekly crawl $(date -u +%F)"
+          git pull --rebase --quiet && git push
+
+      - name: Newsletter
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          # Scheduled runs use repo variable NEWSLETTER_MODE (default: send).
+          MODE: ${{ github.event_name == 'schedule' && (vars.NEWSLETTER_MODE || 'send') || inputs.newsletter }}
+        run: |
+          if [ "$MODE" = "skip" ] || [ "$MODE" = "off" ]; then
+            python -m mlblogs.newsletter --dry-run > /dev/null
+            echo "Newsletter skipped (mode=$MODE); preview is in the job summary."
+          else
+            python -m mlblogs.newsletter --mode "$MODE"
+          fi
+
+      - name: Commit newsletter state
+        if: always()
+        run: |
+          git add data/
+          git diff --cached --quiet || git commit -m "data: newsletter sent $(date -u +%F)"
+          git pull --rebase --quiet && git push
+
+      - name: Fail if most sources failed
+        if: steps.crawl.outcome == 'failure'
+        run: |
+          echo "::error::More than half the sources failed. See the crawl table in the job summary."
+          exit 1
+
+  deploy:
+    needs: update
+    # Run after a successful crawl, or on its own for UI-only pushes.
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref }}  # branch tip, so it includes the update job's data commit
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build site
+        env:
+          BUTTONDOWN_USERNAME: ${{ vars.BUTTONDOWN_USERNAME }}
+        run: python -m mlblogs.build_site
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5

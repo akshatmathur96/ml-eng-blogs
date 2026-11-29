@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+<channel>
+  <title>Example Tech Blog - Medium</title>
+  <link>https://medium.com/example-engineering</link>
+  <description>Example engineering</description>
+  <item>
+    <title><![CDATA[Scaling Two-Tower Candidate Generation for Home Feed Recommendations]]></title>
+    <link>https://medium.com/example-engineering/two-tower-abc123?source=rss----abc---4</link>
+    <guid isPermaLink="false">https://medium.com/p/abc123</guid>
+    <category><![CDATA[machine-learning]]></category>
+    <category><![CDATA[recommendations]]></category>
+    <pubDate>Mon, 23 Nov 2026 17:01:02 GMT</pubDate>
+    <content:encoded><![CDATA[<p>We describe how we retrain our <b>two-tower</b> retrieval model daily and serve embeddings with an ANN index.</p><p>Continue reading on Example Engineering »</p>]]></content:encoded>
+  </item>
+  <item>
+    <title><![CDATA[Semantic IDs: Our Journey to Generative Retrieval]]></title>
+    <link>https://medium.com/example-engineering/semantic-ids-def456?source=rss----abc---4</link>
+    <guid isPermaLink="false">https://medium.com/p/def456</guid>
+    <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
+    <content:encoded><![CDATA[<p>Replacing item IDs with learned semantic IDs lets a transformer decode recommendations directly.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title><![CDATA[Migrating Our Kafka Clusters With Zero Downtime]]></title>
+    <link>https://medium.com/example-engineering/kafka-ghi789?source=rss----abc---4</link>
+    <guid isPermaLink="false">https://medium.com/p/ghi789</guid>
+    <pubDate>Tue, 17 Nov 2026 09:00:00 GMT</pubDate>
+    <content:encoded><![CDATA[<p>How we moved 400 brokers between data centers without dropping a message.</p>]]></content:encoded>
+  </item>
+</channel>
+</rss>

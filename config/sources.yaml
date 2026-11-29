@@ -1,0 +1,134 @@
+# Company engineering blogs to crawl.
+#
+# type: rss   -> url is an RSS/Atom feed (preferred: stable, cheap, polite)
+# type: html  -> list_url is a blog index page; links matching link_pattern
+#                (regex on the absolute URL) are treated as articles and each
+#                new one is fetched once to read its title/date/description.
+#
+# all_ml: true      -> every post is ML-related (research blogs); skip the ML filter
+# enabled: false    -> keep the entry but don't crawl it
+# max_items         -> cap per run (default 50); feeds usually expose 10-20 anyway
+#
+# Feeds marked "best effort" block some bots; the weekly job summary shows
+# which sources failed so you can fix or disable them.
+
+sources:
+  # --- Recsys / marketplace heavy hitters ---
+  - name: Netflix
+    type: rss
+    url: https://netflixtechblog.com/feed
+  - name: Pinterest
+    type: rss
+    url: https://medium.com/feed/pinterest-engineering
+  - name: Airbnb
+    type: rss
+    url: https://medium.com/feed/airbnb-engineering
+  - name: Spotify
+    type: rss
+    url: https://engineering.atspotify.com/feed
+  - name: Spotify Research
+    type: rss
+    url: https://research.atspotify.com/feed
+    all_ml: true
+  - name: Meta
+    type: rss
+    url: https://engineering.fb.com/feed/
+  - name: Snap
+    type: rss
+    url: https://eng.snap.com/feed
+  - name: Instacart
+    type: rss
+    url: https://tech.instacart.com/feed
+  - name: Lyft
+    type: rss
+    url: https://eng.lyft.com/feed
+  - name: Etsy
+    type: rss
+    url: https://www.etsy.com/codeascraft/rss
+  - name: Booking.com
+    type: rss
+    url: https://booking.ai/feed
+  - name: Expedia
+    type: rss
+    url: https://medium.com/feed/expedia-group-tech
+  - name: Zalando
+    type: rss
+    url: https://engineering.zalando.com/atom.xml
+  - name: Grab
+    type: rss
+    url: https://engineering.grab.com/feed.xml
+  - name: Yelp
+    type: rss
+    url: https://engineeringblog.yelp.com/feed.xml
+  - name: Shopify
+    type: rss
+    url: https://shopify.engineering/blog.atom
+  - name: Dropbox
+    type: rss
+    url: https://dropbox.tech/feed
+  - name: Walmart
+    type: rss
+    url: https://medium.com/feed/walmartglobaltech
+  - name: Flipkart
+    type: rss
+    url: https://blog.flipkart.tech/feed
+  - name: Myntra
+    type: rss
+    url: https://medium.com/feed/myntra-engineering
+  - name: Swiggy
+    type: rss
+    url: https://bytes.swiggy.com/feed
+  - name: Nextdoor
+    type: rss
+    url: https://medium.com/feed/nextdoor-engineering
+  - name: Coupang
+    type: rss
+    url: https://medium.com/feed/coupang-engineering
+
+  # --- Research labs (all ML) ---
+  - name: Google Research
+    type: rss
+    url: https://research.google/blog/rss/
+    all_ml: true
+  - name: Apple ML Research
+    type: rss
+    url: https://machinelearning.apple.com/rss.xml
+    all_ml: true
+  - name: Amazon Science
+    type: rss
+    url: https://www.amazon.science/index.rss
+    all_ml: true
+
+  # --- Best effort: these sites block some bots ---
+  - name: DoorDash
+    type: rss
+    url: https://careersatdoordash.com/blog/category/engineering/feed/
+  - name: X (Twitter)
+    type: rss
+    url: https://blog.x.com/engineering/en_us/blog.rss
+  - name: Uber
+    type: html
+    list_url: https://www.uber.com/en-US/blog/engineering/
+    link_pattern: '^https://www\.uber\.com/[a-zA-Z-]+/blog/[a-z0-9-]+/?$'
+  - name: LinkedIn
+    type: html
+    list_url: https://www.linkedin.com/blog/engineering
+    link_pattern: '^https://www\.linkedin\.com/blog/engineering/[a-z0-9-]+/[a-z0-9-]+/?$'
+
+  # --- High volume, vendor-ish. Flip enabled to true if you want them. ---
+  - name: Microsoft Research
+    type: rss
+    url: https://www.microsoft.com/en-us/research/feed/
+    enabled: false
+  - name: Hugging Face
+    type: rss
+    url: https://huggingface.co/blog/feed.xml
+    enabled: false
+  - name: NVIDIA
+    type: rss
+    url: https://developer.nvidia.com/blog/feed
+    enabled: false
+  - name: Databricks
+    type: rss
+    url: https://www.databricks.com/feed
+    enabled: false

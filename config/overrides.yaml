@@ -1,0 +1,21 @@
+# Manual corrections. Applied on every crawl, so they stick.
+#
+# include: force an article in (even if the classifier said "not ML").
+#          Optionally fix its categories. You can also add posts that no feed
+#          exposes (e.g. a classic older post) by giving title/company/published.
+# exclude: URLs to always drop.
+#
+# Example:
+# include:
+#   - url: https://netflixtechblog.com/some-post-abc123
+#     categories: [recsys, mlsys]
+#   - url: https://medium.com/pinterest-engineering/pinnersage-...
+#     title: "PinnerSage: Multi-Modal User Embedding Framework"
+#     company: Pinterest
+#     published: 2020-04-22
+#     categories: [recsys]
+# exclude:
+#   - https://example.com/not-really-ml
+
+include: []
+exclude: []

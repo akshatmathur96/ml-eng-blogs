@@ -1,0 +1,194 @@
+# Categories shown as filters in the UI and used to group the newsletter.
+# Order matters: an article's first matching category is its "primary" one
+# (used for grouping in the email).
+#
+# keywords are used by the free keyword classifier (and as hints for the LLM).
+# Matching is case-insensitive on whole words; plurals are matched automatically.
+# A keyword in the title counts 3 points, in the summary 1 point; a category
+# is assigned at >= 2 points.
+
+categories:
+  - id: genrec
+    label: Generative Recommenders
+    description: >-
+      Recommendation or retrieval with generative / sequence models: semantic IDs,
+      generative retrieval, HSTU-style sequential transducers, LLM-based recommenders,
+      foundation models for recommendation.
+    keywords:
+      - generative recommendation
+      - generative recommender
+      - generative retrieval
+      - semantic id
+      - hstu
+      - sequential transduction
+      - llm-based recommendation
+      - llm recommendation
+      - foundation model for recommendation
+      - recommendation foundation model
+      - foundation model for personalization
+      - generative ranking
+      - next-item prediction
+
+  - id: recsys
+    label: Recommender Systems
+    description: >-
+      Recommendation, personalization, feed ranking, candidate generation,
+      two-tower retrieval, embeddings for recommendation, homepage/feeds.
+    keywords:
+      - recommendation
+      - recommender
+      - recsys
+      - personalization
+      - personalized
+      - candidate generation
+      - candidate retrieval
+      - two-tower
+      - collaborative filtering
+      - feed ranking
+      - home feed
+      - homefeed
+      - related pins
+      - user embedding
+      - item embedding
+      - sequential recommendation
+      - multi-task ranking
+      - user modeling
+      - user sequence modeling
+      - contextual bandit
+
+  - id: search
+    label: Search, Ads & Ranking
+    description: >-
+      Search relevance, query understanding, learning-to-rank, ads ranking,
+      CTR/CVR prediction, auctions & bidding, marketplace ranking.
+    keywords:
+      - search relevance
+      - query understanding
+      - learning to rank
+      - learning-to-rank
+      - ranking model
+      - ranking
+      - semantic search
+      - natural language search
+      - embedding-based retrieval
+      - vector search
+      - ads ranking
+      - ad ranking
+      - ctr prediction
+      - click-through rate
+      - conversion prediction
+      - bidding
+      - bidder
+      - ads
+      - autobidding
+      - auction
+      - relevance
+      - retrieval
+
+  - id: llm
+    label: LLMs & GenAI
+    description: >-
+      Building with or on large language models: RAG, agents, fine-tuning,
+      evaluation of LLM systems, LLM inference, generative AI products.
+    keywords:
+      - llm
+      - large language model
+      - language model
+      - generative ai
+      - genai
+      - gpt
+      - rag
+      - retrieval-augmented
+      - retrieval augmented generation
+      - ai agent
+      - agentic ai
+      - agentic system
+      - fine-tuning
+      - fine-tune
+      - prompt engineering
+      - transformer
+      - diffusion model
+      - foundation model
+      - chatbot
+      - ai assistant
+      - factuality
+      - hallucination
+      - llm evaluation
+
+  - id: mlsys
+    label: ML Systems & Infra
+    description: >-
+      ML platforms and infrastructure: feature stores, training pipelines,
+      distributed training, model serving/inference, GPUs, MLOps, online learning,
+      embedding/vector stores, model monitoring.
+    keywords:
+      - ml platform
+      - machine learning platform
+      - feature store
+      - feature platform
+      - model serving
+      - inference
+      - training infrastructure
+      - distributed training
+      - training pipeline
+      - gpu
+      - mlops
+      - online learning
+      - model deployment
+      - model monitoring
+      - embedding store
+      - vector database
+      - pytorch
+      - tensorflow
+      - ray
+      - kubeflow
+      - mlflow
+      - model registry
+      - real-time features
+      - model training
+      - embedding training
+      - training data
+
+  - id: applied
+    label: Applied ML & Experimentation
+    description: >-
+      Other applied ML: forecasting, ETA, pricing, fraud/risk, trust & safety
+      classifiers, computer vision, NLP, causal inference and A/B testing methodology.
+    keywords:
+      - machine learning
+      - deep learning
+      - neural network
+      - forecasting
+      - eta prediction
+      - dynamic pricing
+      - fraud detection
+      - anomaly detection
+      - computer vision
+      - image classification
+      - nlp
+      - natural language processing
+      - causal inference
+      - uplift model
+      - a/b test
+      - experimentation
+      - offline evaluation
+      - online evaluation
+      - evals
+      - variance reduction
+      - cuped
+      - reinforcement learning
+      - classifier
+      - ml model
+      - embedding
+
+# Extra signal used only to decide "is this ML at all?" for general eng blogs.
+# A post must score >= 2 in some category (or here) to be kept.
+ml_signal_keywords:
+  - machine learning
+  - ml
+  - ai
+  - model training
+  - neural
+  - embedding
+  - deep learning
+  - data science

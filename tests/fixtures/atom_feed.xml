@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Atom Blog</title>
+  <id>https://atom.example.com/</id>
+  <updated>2026-11-25T08:00:00Z</updated>
+  <entry>
+    <title>Serving LLM Inference on GPUs at 10x Lower Cost</title>
+    <link href="https://atom.example.com/posts/llm-inference/"/>
+    <id>https://atom.example.com/posts/llm-inference/</id>
+    <published>2026-11-25T08:00:00Z</published>
+    <updated>2026-11-26T08:00:00Z</updated>
+    <summary type="html">&lt;p&gt;Continuous batching and KV-cache paging for our large language model serving stack.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Our Engineering Ladder, Revisited</title>
+    <link href="https://atom.example.com/posts/ladder/"/>
+    <id>https://atom.example.com/posts/ladder/</id>
+    <updated>2026-11-10T08:00:00Z</updated>
+    <summary>How we think about career growth.</summary>
+  </entry>
+</feed>

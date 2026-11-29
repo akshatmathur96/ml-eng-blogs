@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML Eng Blogs: machine learning posts from company engineering blogs</title>
+<meta name="description" content="A weekly-updated, filterable list of machine learning engineering posts from tech company blogs: recommender systems, generative recommenders, ML systems, search and ranking, LLMs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%232f5bd3%22/%3E%3C/svg%3E">
+<link rel="alternate" type="application/rss+xml" title="ML Eng Blogs" href="feed.xml">
+<style>
+  :root {
+    --bg: #fbfbfa; --fg: #1d1d1f; --muted: #6b6b70; --line: #e6e6e3; --card: #fff;
+    --accent: #2f5bd3; --chip: #f0f0ee; --chip-on: #1d1d1f; --chip-on-fg: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141416; --fg: #ececee; --muted: #9a9aa2; --line: #2a2a2e; --card: #1b1b1e;
+            --accent: #8fb0ff; --chip: #26262a; --chip-on: #ececee; --chip-on-fg: #141416; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 20px 80px; }
+  header { display: flex; gap: 24px; justify-content: space-between; align-items: flex-end; flex-wrap: wrap;
+           padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .tagline { color: var(--muted); margin: 0; max-width: 40ch; }
+  .subscribe { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .subscribe input { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; min-width: 190px;
+                     background: var(--card); color: var(--fg); font: inherit; }
+  button, .btn { padding: 8px 12px; border-radius: 8px; border: 1px solid var(--chip-on); background: var(--chip-on);
+                 color: var(--chip-on-fg); font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .rss { color: var(--muted); font-size: 13px; margin-left: 4px; }
+  .controls { display: grid; grid-template-columns: 1fr 190px 130px; gap: 8px; margin: 20px 0 12px; }
+  .controls input, .controls select { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
+                                      background: var(--card); color: var(--fg); font: inherit; width: 100%; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .chip { border: 1px solid transparent; background: var(--chip); color: var(--fg); border-radius: 999px;
+          padding: 5px 12px; font-size: 13.5px; font-weight: 500; cursor: pointer; }
+  .chip .n { color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+  .chip[aria-pressed="true"] { background: var(--chip-on); color: var(--chip-on-fg); }
+  .chip[aria-pressed="true"] .n { color: inherit; opacity: .7; }
+  .status { color: var(--muted); font-size: 13px; margin: 6px 0 4px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .status a { color: var(--muted); }
+  h2.month { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+             margin: 26px 0 4px; font-weight: 600; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li.post { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .date { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+  .title { font-weight: 600; color: var(--fg); text-decoration: none; font-size: 15.5px; }
+  .title:hover { color: var(--accent); text-decoration: underline; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 4px; font-size: 12.5px; }
+  .company { font-weight: 600; color: var(--muted); cursor: pointer; }
+  .company:hover { color: var(--accent); }
+  .tag { padding: 1px 8px; border-radius: 999px; font-weight: 500; cursor: pointer; border: 1px solid var(--line); color: var(--muted); }
+  .tag:hover { border-color: var(--muted); }
+  .summary { color: var(--muted); font-size: 13.5px; margin: 4px 0 0;
+             display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .empty { padding: 40px 0; color: var(--muted); text-align: center; }
+  .more { display: block; margin: 20px auto 0; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 640px) {
+    .controls { grid-template-columns: 1fr 1fr; }
+    .controls input[type=search] { grid-column: 1 / -1; }
+    li.post { grid-template-columns: 1fr; gap: 2px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>ML Eng Blogs</h1>
+      <p class="tagline" id="tagline">Machine learning posts from company engineering blogs, updated weekly.</p>
+    </div>
+    <div>
+      <form class="subscribe" id="subscribe" method="post" target="_blank" hidden>
+        <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address">
+        <input type="hidden" name="embed" value="1">
+        <button type="submit">Get the weekly email</button>
+      </form>
+      <div style="text-align:right;margin-top:6px"><a class="rss" href="feed.xml">RSS feed</a></div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search titles, summaries, companies…" aria-label="Search">
+    <select id="company" aria-label="Company"><option value="">All companies</option></select>
+    <select id="sort" aria-label="Sort">
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+    </select>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+  <div class="status"><span id="count">Loading…</span><a href="#" id="reset" hidden>Clear filters</a></div>
+  <div id="list"></div>
+  <button class="more btn" id="more" hidden>Show more</button>
+
+  <footer>
+    Posts are linked, not copied; all content belongs to the original authors.
+    Categories are assigned automatically and can be wrong.
+  </footer>
+</div>
+
+<script>
+(() => {
+  const PAGE = 150;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const fmtDay = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+  const fmtMonth = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+
+  let data = [], labels = {}, catOrder = [], shown = PAGE;
+  const state = { cats: new Set(), company: "", q: "", sort: "new" };
+
+  function readUrl() {
+    const p = new URLSearchParams(location.search);
+    state.cats = new Set((p.get("cat") || "").split(",").filter(Boolean));
+    state.company = p.get("company") || "";
+    state.q = p.get("q") || "";
+    state.sort = p.get("sort") === "old" ? "old" : "new";
+  }
+  function writeUrl() {
+    const p = new URLSearchParams();
+    if (state.cats.size) p.set("cat", [...state.cats].join(","));
+    if (state.company) p.set("company", state.company);
+    if (state.q) p.set("q", state.q);
+    if (state.sort === "old") p.set("sort", "old");
+    const qs = p.toString();
+    history.replaceState(null, "", qs ? "?" + qs : location.pathname);
+  }
+
+  const matchesText = (a) => {
+    if (!state.q) return true;
+    const hay = (a.title + " " + a.summary + " " + a.company).toLowerCase();
+    return state.q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => hay.includes(w));
+  };
+  const matchesCompany = (a) => !state.company || a.company === state.company;
+  const matchesCats = (a) => !state.cats.size || a.categories.some((c) => state.cats.has(c));
+
+  function renderChips(base) {
+    const counts = Object.fromEntries(catOrder.map((c) => [c, 0]));
+    base.forEach((a) => a.categories.forEach((c) => { if (c in counts) counts[c]++; }));
+    const chip = (id, label, n, on) =>
+      `<button class="chip" data-cat="${esc(id)}" aria-pressed="${on}">${esc(label)}<span class="n">${n}</span></button>`;
+    $("chips").innerHTML = chip("", "All", base.length, state.cats.size === 0) +
+      catOrder.map((c) => chip(c, labels[c], counts[c], state.cats.has(c))).join("");
+  }
+
+  function renderItem(a) {
+    const tags = a.categories.map((c) => `<span class="tag" data-cat="${esc(c)}">${esc(labels[c] || c)}</span>`).join("");
+    return `<li class="post">
+      <div class="date">${fmtDay(a.published)}</div>
+      <div>
+        <a class="title" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>
+        <div class="meta"><span class="company" data-company="${esc(a.company)}">${esc(a.company)}</span>${tags}</div>
+        ${a.summary ? `<p class="summary">${esc(a.summary)}</p>` : ""}
+      </div></li>`;
+  }
+
+  function render() {
+    const base = data.filter((a) => matchesText(a) && matchesCompany(a));
+    renderChips(base);
+    let rows = base.filter(matchesCats);
+    if (state.sort === "old") rows = rows.slice().reverse();
+    const page = rows.slice(0, shown);
+    let html = "", month = "";
+    for (const a of page) {
+      const m = a.published.slice(0, 7);
+      if (m !== month) { html += (month ? "</ol>" : "") + `<h2 class="month">${fmtMonth(a.published)}</h2><ol>`; month = m; }
+      html += renderItem(a);
+    }
+    $("list").innerHTML = page.length ? html + "</ol>" : `<div class="empty">No posts match these filters.</div>`;
+    $("count").textContent = `${rows.length} post${rows.length === 1 ? "" : "s"}` +
+      (rows.length !== data.length ? ` of ${data.length}` : "");
+    $("more").hidden = rows.length <= shown;
+    $("reset").hidden = !(state.cats.size || state.company || state.q);
+    $("q").value = state.q; $("company").value = state.company; $("sort").value = state.sort;
+    writeUrl();
+  }
+
+  function update(fn) { fn(); shown = PAGE; render(); }
+
+  $("chips").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    const id = b.dataset.cat;
+    update(() => { if (!id) state.cats.clear(); else state.cats.has(id) ? state.cats.delete(id) : state.cats.add(id); });
+  });
+  $("list").addEventListener("click", (e) => {
+    const t = e.target.closest(".tag"); const c = e.target.closest(".company");
+    if (t) update(() => { state.cats = new Set([t.dataset.cat]); });
+    if (c) update(() => { state.company = c.dataset.company; });
+    if (t || c) window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  let timer;
+  $("q").addEventListener("input", (e) => { clearTimeout(timer); timer = setTimeout(() => update(() => { state.q = e.target.value.trim(); }), 120); });
+  $("company").addEventListener("change", (e) => update(() => { state.company = e.target.value; }));
+  $("sort").addEventListener("change", (e) => update(() => { state.sort = e.target.value; }));
+  $("more").addEventListener("click", () => { shown += PAGE; render(); });
+  $("reset").addEventListener("click", (e) => { e.preventDefault(); update(() => { state.cats.clear(); state.company = ""; state.q = ""; }); });
+
+  fetch("articles.json", { cache: "no-cache" })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(({ meta, articles }) => {
+      data = articles; // already sorted newest first
+      meta.categories.forEach((c) => { labels[c.id] = c.label; catOrder.push(c.id); });
+      const companies = [...new Set(articles.map((a) => a.company))].sort((a, b) => a.localeCompare(b));
+      $("company").insertAdjacentHTML("beforeend", companies.map((c) => `<option>${esc(c)}</option>`).join(""));
+      const updated = meta.updated_at ? new Date(meta.updated_at).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
+      $("tagline").textContent = `Machine learning posts from ${companies.length} company engineering blogs, updated weekly` +
+        (updated ? ` (last: ${updated}).` : ".");
+      if (meta.buttondown_username) {
+        const f = $("subscribe");
+        f.action = `https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(meta.buttondown_username)}`;
+        f.hidden = false;
+      }
+      readUrl();
+      render();
+    })
+    .catch((err) => { $("count").textContent = "Could not load articles (" + err + ")."; });
+})();
+</script>
+</body>
+</html>
