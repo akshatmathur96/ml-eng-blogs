@@ -95,7 +95,7 @@ class LLMClassifier:
         return f"""You curate a reading list of machine-learning engineering blog posts from tech companies, for engineers who want to learn how companies build ML systems (and prepare for ML system design interviews).
 
 For each post decide:
-1. is_ml: true if the post is substantially about machine learning or AI systems the company built, trained, evaluated, served, or applied (models, ML infrastructure, recommender/search/ads ranking, LLM applications, ML-driven experimentation methodology). false for general backend, mobile, frontend, security, databases, culture/hiring, events, and posts that merely mention adopting an AI coding assistant without describing how an ML system works. Posts from research_blog=true sources are ML unless clearly not.
+1. is_ml: true if the post is substantially about machine learning or AI systems the company built, trained, evaluated, served, or applied (models, ML infrastructure, recommender/search/ads ranking, LLM applications), OR about online experimentation / A/B testing methodology or causal inference (these count even without ML). false for general backend, mobile, frontend, security, databases, culture/hiring, events, and posts that merely mention adopting an AI coding assistant without describing how an ML system works. Posts from research_blog=true sources are ML unless clearly not.
 2. categories: one or more ids from the list below, most relevant first. Empty if is_ml is false.
 
 Categories:

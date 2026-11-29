@@ -67,7 +67,7 @@ def apply_overrides(articles: dict, rejected: dict, overrides: dict, session, ts
                             published=str(inc["published"]) if inc.get("published") else None)
             else:
                 try:
-                    resp = session.get(inc["url"], timeout=25)
+                    resp = session.get(inc["url"], timeout=(10, 30))
                     resp.raise_for_status()
                     post = parse_article_page(resp.text, inc["url"], inc.get("company", "Other"))
                 except Exception as exc:  # noqa: BLE001

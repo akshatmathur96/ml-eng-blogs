@@ -1,0 +1,79 @@
+name: Backfill archive
+
+# Run by hand (Actions tab -> Backfill archive -> Run workflow).
+# Pulls each blog's older posts (default: since 2018) using the `archive:` settings
+# in config/sources.yaml. Safe to re-run: posts already seen are skipped, so a
+# run that hits the time limit just continues where it stopped.
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Oldest publish date to include"
+        default: "2018-01-01"
+      sources:
+        description: "Only these sources (comma-separated names); empty = all"
+        default: ""
+      probe:
+        description: "Probe only: check which archive strategies work, fetch nothing"
+        type: boolean
+        default: false
+      reclassify:
+        description: "Re-run the classifier over stored posts first (after category changes)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Reclassify stored posts
+        if: inputs.reclassify && !inputs.probe
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m mlblogs.crawl --reclassify
+
+      - name: Backfill
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+          SINCE: ${{ inputs.since }}
+          SOURCES: ${{ inputs.sources }}
+          PROBE: ${{ inputs.probe && '--probe' || '' }}
+        run: |
+          python -m mlblogs.backfill --since "$SINCE" ${SOURCES:+--sources "$SOURCES"} $PROBE --max-minutes 310
+
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "ml-blogs-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: backfill since ${{ inputs.since }}${{ inputs.probe && ' (probe report)' || '' }}"
+          git pull --rebase --quiet && git push
+
+  deploy:
+    needs: backfill
+    if: ${{ !inputs.probe }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

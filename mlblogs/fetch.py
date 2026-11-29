@@ -24,7 +24,7 @@ USER_AGENT = (
     "Mozilla/5.0 (compatible; MLEngBlogsBot/1.0; weekly digest of ML engineering posts; "
     f"+{SITE_URL})"
 )
-TIMEOUT = 25
+TIMEOUT = (10, 30)  # (connect, read): fail fast on hosts that drop our connections
 SUMMARY_CHARS = 320
 
 

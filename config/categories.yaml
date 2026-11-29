@@ -43,6 +43,10 @@ categories:
       - candidate generation
       - candidate retrieval
       - two-tower
+      - two tower
+      - three-tower
+      - 3-tower
+      - co-train
       - collaborative filtering
       - feed ranking
       - home feed
@@ -149,37 +153,101 @@ categories:
       - embedding training
       - training data
 
+  - id: abtest
+    label: A/B Testing & Experimentation
+    description: >-
+      Online experimentation: A/B test design and analysis, experimentation
+      platforms, metrics and guardrails, variance reduction (CUPED), sequential
+      testing, interleaving, switchback and marketplace experiments.
+    keywords:
+      - a/b test
+      - a/b testing
+      - ab test
+      - ab testing
+      - a/b
+      - experimentation
+      - experimentation platform
+      - online experiment
+      - controlled experiment
+      - experiment design
+      - experiment duration
+      - experimenter
+      - variance reduction
+      - cuped
+      - control variate
+      - sequential testing
+      - interleaving
+      - switchback
+      - guardrail metric
+      - sample ratio mismatch
+      - statistical power
+      - novelty effect
+      - holdout
+      - outlier handling
+
+  - id: causal
+    label: Causal Inference
+    description: >-
+      Estimating causal effects beyond (or without) randomized experiments:
+      uplift modeling, heterogeneous treatment effects, synthetic control,
+      difference-in-differences, instrumental variables, propensity scores,
+      incrementality measurement, double/debiased ML.
+    keywords:
+      - causal
+      - causal inference
+      - causality
+      - uplift
+      - uplift model
+      - treatment effect
+      - heterogeneous treatment
+      - counterfactual
+      - synthetic control
+      - difference-in-differences
+      - diff-in-diff
+      - instrumental variable
+      - propensity score
+      - double machine learning
+      - debiased
+      - incrementality
+      - quasi-experiment
+      - observational data
+      - true impact
+
   - id: applied
-    label: Applied ML & Experimentation
+    label: Applied ML
     description: >-
       Other applied ML: forecasting, ETA, pricing, fraud/risk, trust & safety
-      classifiers, computer vision, NLP, causal inference and A/B testing methodology.
+      classifiers, computer vision, NLP, representation learning, evaluation.
     keywords:
       - machine learning
       - deep learning
       - neural network
       - forecasting
       - eta prediction
+      - prediction
+      - predicting
+      - predictive
       - dynamic pricing
       - fraud detection
       - anomaly detection
       - computer vision
       - image classification
+      - recognition
       - nlp
       - natural language processing
-      - causal inference
-      - uplift model
-      - a/b test
-      - experimentation
+      - representation learning
+      - continual learning
+      - bayesian
+      - clustering
       - offline evaluation
       - online evaluation
       - evals
-      - variance reduction
-      - cuped
       - reinforcement learning
       - classifier
       - ml model
       - embedding
+      - open model
+      - model improvement
 
 # Extra signal used only to decide "is this ML at all?" for general eng blogs.
 # A post must score >= 2 in some category (or here) to be kept.
@@ -192,3 +260,5 @@ ml_signal_keywords:
   - embedding
   - deep learning
   - data science
+  - data scientist
+  - applied scientist
