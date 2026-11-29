@@ -89,7 +89,8 @@ def apply_overrides(articles: dict, rejected: dict, overrides: dict, session, ts
 
 
 def crawl(only: str | None = None) -> int:
-    sources = [s for s in load_yaml("sources.yaml")["sources"] if s.get("enabled", True)]
+    sources = [s for s in load_yaml("sources.yaml")["sources"]
+               if s.get("enabled", True) and s.get("weekly", True)]
     if only:
         sources = [s for s in sources if s["name"].lower() == only.lower()]
         if not sources:

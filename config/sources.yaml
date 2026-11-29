@@ -7,9 +7,11 @@
 #
 # all_ml: true      -> every post is ML-related (research blogs); skip the ML filter
 # enabled: false    -> keep the entry but don't crawl it
+# weekly: false     -> skip in the weekly crawl, but still include in backfills
 # max_items         -> cap per run (default 50); feeds usually expose 10-20 anyway
 # archive           -> how to reach older posts for `python -m mlblogs.backfill`
-#                      (see the docstring in mlblogs/backfill.py)
+#                      (see the docstring in mlblogs/backfill.py). Only for sites that
+#                      allow automated access; we never work around a block.
 #
 # Feeds marked "best effort" block some bots; the weekly job summary shows
 # which sources failed so you can fix or disable them.
@@ -19,30 +21,21 @@ sources:
   - name: Netflix
     type: rss
     url: https://netflixtechblog.com/feed
-    archive:
-      - {type: medium}
-      - {type: sitemap, url: 'https://netflixtechblog.com/sitemap/sitemap.xml', pattern: '^https://netflixtechblog\.com/[^/]+-[0-9a-f]{8,12}$'}
   - name: Pinterest
     type: rss
     url: https://medium.com/feed/pinterest-engineering
-    archive: {type: medium}
   - name: Airbnb
     type: rss
     url: https://medium.com/feed/airbnb-engineering
-    archive: {type: medium}
   - name: Spotify
     type: rss
     url: https://engineering.atspotify.com/feed
-    archive:
-      - {type: paged_feed, url: 'https://engineering.atspotify.com/feed?paged={n}'}
-      - {type: sitemap, url: 'https://engineering.atspotify.com/sitemap.xml', pattern: '^https://engineering\.atspotify\.com/20[0-9]{2}/[0-9]{2}/[^/]+/?$'}
+    archive: {type: wayback, prefix: 'engineering.atspotify.com/20', pattern: '^https://engineering\.atspotify\.com/20[0-9]{2}/[0-9]{2}/[^/]+$'}
   - name: Spotify Research
     type: rss
     url: https://research.atspotify.com/feed
     all_ml: true
-    archive:
-      - {type: paged_feed, url: 'https://research.atspotify.com/feed?paged={n}'}
-      - {type: sitemap, url: 'https://research.atspotify.com/sitemap.xml', pattern: '^https://research\.atspotify\.com/20[0-9]{2}/[0-9]{2}/[^/]+/?$'}
+    archive: {type: wayback, prefix: 'research.atspotify.com/', pattern: '^https://research\.atspotify\.com/20[0-9]{2}/[0-9]{2}/[^/]+$'}
   - name: Meta
     type: rss
     url: https://engineering.fb.com/feed/
@@ -50,52 +43,36 @@ sources:
   - name: Snap
     type: rss
     url: https://eng.snap.com/feed
-    archive: {type: sitemap, url: 'https://eng.snap.com/sitemap.xml', pattern: '^https://eng\.snap\.com/[a-z0-9-]+/?$'}
+    archive: {type: sitemap, url: 'https://eng.snap.com/sitemap.xml', pattern: '^https://eng\.snap\.com/(?!blog$)[A-Za-z0-9_-]+$'}
   - name: Instacart
     type: rss
     url: https://tech.instacart.com/feed
-    archive:
-      - {type: medium}
-      - {type: sitemap, url: 'https://tech.instacart.com/sitemap/sitemap.xml', pattern: '^https://tech\.instacart\.com/[^/]+-[0-9a-f]{8,12}$'}
   - name: Lyft
     type: rss
     url: https://eng.lyft.com/feed
-    archive:
-      - {type: medium}
-      - {type: sitemap, url: 'https://eng.lyft.com/sitemap/sitemap.xml', pattern: '^https://eng\.lyft\.com/[^/]+-[0-9a-f]{8,12}$'}
   - name: Etsy
     type: rss
     url: https://www.etsy.com/codeascraft/rss
-    archive:
-      - {type: paged_html, url: 'https://www.etsy.com/codeascraft?page={n}', pattern: '^https://www\.etsy\.com/codeascraft/[a-z0-9-]+$'}
-      - {type: paged_feed, url: 'https://www.etsy.com/codeascraft/rss?page={n}'}
-      - {type: sitemap, url: 'https://www.etsy.com/codeascraft/sitemap.xml', pattern: '^https://www\.etsy\.com/codeascraft/[a-z0-9-]+$'}
   - name: Booking.com
     type: rss
     url: https://booking.ai/feed
-    archive:
-      - {type: medium}
-      - {type: sitemap, url: 'https://booking.ai/sitemap/sitemap.xml', pattern: '^https://booking\.ai/[^/]+-[0-9a-f]{8,12}$'}
   - name: Expedia
     type: rss
     url: https://medium.com/feed/expedia-group-tech
-    archive: {type: medium}
   - name: Zalando
     type: rss
     url: https://engineering.zalando.com/atom.xml
-    archive: {type: feed_full}
+    archive:
+      - {type: feed_full}
+      - {type: wayback, prefix: 'engineering.zalando.com/posts/', pattern: '^https://engineering\.zalando\.com/posts/20[0-9]{2}/[0-9]{2}/[^/]+$'}
   - name: Grab
     type: rss
     url: https://engineering.grab.com/feed.xml
-    archive:
-      - {type: sitemap, url: 'https://engineering.grab.com/sitemap.xml', pattern: '^https://engineering\.grab\.com/[a-z0-9-]+/?$'}
-      - {type: paged_html, url: 'https://engineering.grab.com/page{n}/', start: 2, pattern: '^https://engineering\.grab\.com/[a-z0-9-]+/?$'}
+    archive: {type: sitemap, url: 'https://engineering.grab.com/sitemap.xml', pattern: '^https://engineering\.grab\.com/[A-Za-z0-9_-]+$'}
   - name: Yelp
     type: rss
     url: https://engineeringblog.yelp.com/feed.xml
-    archive:
-      - {type: sitemap, url: 'https://engineeringblog.yelp.com/sitemap.xml', pattern: '^https://engineeringblog\.yelp\.com/20[0-9]{2}/[0-9]{2}/[^/]+'}
-      - {type: paged_html, url: 'https://engineeringblog.yelp.com/page{n}/', start: 2, pattern: '^https://engineeringblog\.yelp\.com/20[0-9]{2}/[0-9]{2}/[^/]+'}
+    archive: {type: wayback, prefix: 'engineeringblog.yelp.com/20', pattern: '^https://engineeringblog\.yelp\.com/20[0-9]{2}/[0-9]{2}/[^/]+$'}
   - name: Shopify
     type: rss
     url: https://shopify.engineering/blog.atom
@@ -109,30 +86,22 @@ sources:
   - name: Walmart
     type: rss
     url: https://medium.com/feed/walmartglobaltech
-    archive: {type: medium}
   - name: Flipkart
     type: rss
     url: https://blog.flipkart.tech/feed
-    archive:
-      - {type: medium}
-      - {type: sitemap, url: 'https://blog.flipkart.tech/sitemap/sitemap.xml', pattern: '^https://blog\.flipkart\.tech/[^/]+-[0-9a-f]{8,12}$'}
   - name: Myntra
     type: rss
     url: https://medium.com/feed/myntra-engineering
-    archive: {type: medium}
   - name: Swiggy  # unreachable from GitHub's servers (connections time out)
     type: rss
     url: https://bytes.swiggy.com/feed
-    archive: {type: medium}
     enabled: false
   - name: Nextdoor
     type: rss
     url: https://medium.com/feed/nextdoor-engineering
-    archive: {type: medium}
   - name: Coupang
     type: rss
     url: https://medium.com/feed/coupang-engineering
-    archive: {type: medium}
 
   # --- Research labs (all ML) ---
   - name: Google Research
@@ -153,6 +122,8 @@ sources:
 
   # --- Best effort: these sites block some bots ---
   # DoorDash and X return 403 to GitHub's servers; LinkedIn's robots.txt forbids crawling.
+  # (Medium-hosted blogs above work weekly via RSS, but Medium blocks everything else, so
+  # their history before the first crawl can't be backfilled; add key posts via overrides.)
   # Add their important posts by hand via config/overrides.yaml instead.
   - name: DoorDash
     type: rss
@@ -166,7 +137,7 @@ sources:
     type: html
     list_url: https://www.uber.com/en-US/blog/engineering/
     link_pattern: '^https://www\.uber\.com/[a-zA-Z-]+/blog/[a-z0-9-]+/?$'
-    archive: {type: sitemap, url: 'https://www.uber.com/sitemap.xml', index_pattern: 'blog', pattern: '^https://www\.uber\.com/(en-US/)?blog/[a-z0-9-]+/?$'}
+    archive: {type: wayback, prefix: 'www.uber.com/en-US/blog/', pattern: '^https://www\.uber\.com/en-US/blog/[a-z0-9-]+$'}
   - name: LinkedIn
     type: html
     list_url: https://www.linkedin.com/blog/engineering

@@ -1,8 +1,8 @@
 # ML Eng Blogs
 
-A weekly-updated, filterable list of **machine learning posts from company engineering blogs** (Netflix, Pinterest, Meta, Airbnb, Spotify, Uber, LinkedIn, DoorDash and ~25 more), plus an optional weekly email digest.
+A weekly-updated, filterable list of **machine learning posts from company engineering blogs** (Netflix, Pinterest, Meta, Airbnb, Spotify, Uber, Google Research and ~20 more), plus an optional weekly email digest.
 
-Useful for keeping up with how companies build ML systems, and for **ML system design interview prep** (filter by *Recommender Systems*, *Generative Recommenders*, *Search, Ads & Ranking*, *ML Systems & Infra*, *LLMs & GenAI*, *Applied ML & Experimentation*).
+Useful for keeping up with how companies build ML systems, and for **ML system design interview prep** (filter by *Recommender Systems*, *Generative Recommenders*, *Search, Ads & Ranking*, *ML Systems & Infra*, *LLMs & GenAI*, *A/B Testing & Experimentation*, *Causal Inference*, *Applied ML*).
 
 There are no servers or databases to look after. It runs on free GitHub Actions + GitHub Pages; Buttondown handles subscribers and email.
 
@@ -46,6 +46,12 @@ After that, it runs every Monday at 07:47 IST. GitHub emails you if a run fails.
 | `SITE_URL` | `https://<owner>.github.io/<repo>/` | Set if you use a custom domain |
 | `LLM_MODEL` | `claude-haiku-5-5` | Model used for classification |
 
+## Backfilling older posts (one time)
+
+Feeds only show each blog's latest 10–50 posts. To pull history back to 2018, run **Actions → Backfill archive → Run workflow** (defaults are fine). It takes 30–90 minutes, publishes the site when done, and is safe to re-run: posts already seen are skipped, so a run that hits the time limit just continues next time.
+
+How it reaches old posts is set per blog under `archive:` in `config/sources.yaml`: paged feeds, sitemaps, or the Internet Archive's index of addresses for sites without a sitemap. Posts are always read from the blog's own site, robots.txt is respected, and **blogs that block automated access are not backfilled**. Tick *probe* to check which strategies work without fetching posts; results land in `data/backfill_report.json`.
+
 ## Day-to-day
 
 **Add or remove a company:** edit `config/sources.yaml`. Use the RSS feed if the blog has one (look for `/feed`, `/rss`, `atom.xml`, or `medium.com/feed/<publication>`). Otherwise use `type: html` with the blog's index page and a regex for article URLs. Try it locally before committing:
@@ -75,8 +81,8 @@ python -m pytest -q
 
 ## Known limitations
 
-- **Uber, LinkedIn, DoorDash and X block some automated clients.** They are listed as "best effort" in `sources.yaml`. If the job summary shows them failing every week, set `enabled: false`, or add their important posts by hand through `overrides.yaml`. LinkedIn's `robots.txt` may disallow crawling, and the crawler respects that for HTML sources.
-- Feeds only expose recent posts, so the archive grows from the first run onward. To add classic older posts (PinSage, Netflix's recommender posts, Uber Michelangelo and so on), use `overrides.yaml` with `title`, `company` and `published`.
+- **Medium-hosted blogs (Netflix, Pinterest, Airbnb, Lyft, Instacart, Booking, Expedia, Walmart, Flipkart, Myntra, Nextdoor, Coupang) and Etsy** allow their RSS feeds but block everything else from GitHub's servers, so they work weekly but **can't be backfilled**: their history starts at the first crawl. Add classic older posts (PinSage, Netflix's recommender series, and so on) through `overrides.yaml` with `title`, `company` and `published`.
+- **DoorDash and X** block GitHub's servers entirely, **LinkedIn**'s robots.txt forbids crawling, and **Swiggy** doesn't answer GitHub's servers. All four are disabled; use `overrides.yaml` for their key posts.
 - Categories are automatic and sometimes wrong. The LLM classifier is far better than keywords.
 
 ## Design notes (why it's built this way)

@@ -4,14 +4,16 @@ Feeds only expose the latest 10-50 posts, so older years would otherwise stay em
 Each source can list one or more `archive` strategies in config/sources.yaml; URLs found
 by all strategies that work are unioned:
 
-  medium      - Medium publications: walks /archive/YYYY/MM pages
   paged_feed  - feeds that paginate (WordPress: ?paged=N; Shopify: ?page=N)
   feed_full   - feeds that already contain the whole history (no item cap)
   sitemap     - sitemap.xml (follows sitemap indexes), filtered by a URL regex
   paged_html  - numbered index pages, filtered by a URL regex
+  wayback     - the Internet Archive's index of captured URLs, for sites with no sitemap.
+                Used ONLY as a list of addresses: every post is read from the blog's own
+                site, never from archived copies. Not for sites that block us.
 
-Article pages found this way are fetched once each (politely: one request per second per
-host, robots.txt respected) to read title / publish date / description, then classified
+Article pages found this way are fetched once each from the live site (politely: one
+request per second per host, robots.txt respected; sites that block us are not backfilled) to read title / publish date / description, then classified
 like weekly posts. Re-running is cheap: anything already seen is skipped.
 
     python -m mlblogs.backfill --probe                 # discovery only -> data/backfill_report.json
@@ -49,6 +51,9 @@ MAX_PAGES = 400          # safety cap for paged strategies
 MAX_ARTICLES_PER_SOURCE = 3000
 
 
+HOST_INTERVALS = {"web.archive.org": 2.0}  # one index query per source; be gentle anyway
+
+
 class HostThrottle:
     def __init__(self, interval: float):
         self.interval, self.lock, self.next_ok = interval, threading.Lock(), {}
@@ -62,14 +67,15 @@ class HostThrottle:
             delay = self.next_ok.get(host, 0) - time.monotonic()
             if delay > 0:
                 time.sleep(delay)
-            self.next_ok[host] = time.monotonic() + self.interval
+            self.next_ok[host] = time.monotonic() + HOST_INTERVALS.get(host, self.interval)
 
 
 @dataclass
 class Candidate:
     url: str
     post: Post | None = None       # set when the strategy already has full metadata (feeds)
-    lastmod: str | None = None     # YYYY-MM-DD from sitemaps
+    lastmod: str | None = None     # YYYY-MM-DD from sitemaps (only trusted if the source says so)
+    wayback_ts: str | None = None  # earliest Internet Archive capture, YYYYMMDDhhmmss (approx. date)
 
 
 class Fetcher:
@@ -77,97 +83,15 @@ class Fetcher:
         self.session = make_session()
         self.throttle = HostThrottle(interval)
 
-    def get(self, url: str, html: bool = True):
+    def get(self, url: str, html: bool = True, timeout=TIMEOUT):
         self.throttle.wait(url)
         headers = {"Accept": "text/html,application/xhtml+xml"} if html else {}
-        r = self.session.get(url, timeout=TIMEOUT, headers=headers)
+        r = self.session.get(url, timeout=timeout, headers=headers)
         r.raise_for_status()
         return r
 
 
 # ------------------------------------------------------------------ strategies
-
-def _months(since: date):
-    today = date.today()
-    y, m = since.year, since.month
-    while (y, m) <= (today.year, today.month):
-        yield y, m
-        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
-
-
-def medium_base(src: dict, cfg: dict) -> str:
-    if cfg.get("base"):
-        return cfg["base"].rstrip("/")
-    url = src["url"]
-    if "medium.com/feed/" in url:
-        return "https://medium.com/" + url.split("medium.com/feed/")[1].strip("/")
-    p = urlsplit(url)
-    return f"{p.scheme}://{p.netloc}"
-
-
-_MEDIUM_JSON_PREFIX = re.compile(r"^\s*\]\)\}while\(1\);</x>")
-
-
-def _medium_json_posts(text: str, base: str, company: str) -> list[Candidate]:
-    """Parse Medium's `?format=json` payload (prefixed with an anti-JSON-hijacking guard)."""
-    import json
-    data = json.loads(_MEDIUM_JSON_PREFIX.sub("", text, count=1))
-    refs = (data.get("payload") or {}).get("references") or {}
-    out = []
-    for p in (refs.get("Post") or {}).values():
-        slug = p.get("uniqueSlug")
-        if not slug or not p.get("firstPublishedAt"):
-            continue
-        published = date.fromtimestamp(p["firstPublishedAt"] / 1000).isoformat()
-        subtitle = ((p.get("content") or {}).get("subtitle") or "")
-        url = f"{base}/{slug}"
-        out.append(Candidate(url, post=Post(url=url, title=p.get("title", "").strip(), company=company,
-                                            published=published, summary=subtitle[:320])))
-    return out
-
-
-def discover_medium(f: Fetcher, src: dict, cfg: dict, since: date, stats: dict) -> list[Candidate]:
-    base = medium_base(src, cfg)
-    pattern = "^" + re.escape(base) + r"/[^/?#]+-[0-9a-f]{8,12}$"
-    seen: dict[str, Candidate] = {}
-    if not robots_allows(f.session, base + "/archive"):
-        raise PermissionError("archive blocked by robots.txt")
-    months = list(_months(since))
-    if stats.get("probe"):
-        months = months[::6]  # sample Jan/Jul only
-    mode = cfg.get("mode")  # None = auto-detect: html, falling back to json
-    for y, m in months:
-        if stats.get("over_budget"):
-            break
-        url = f"{base}/archive/{y}/{m:02d}"
-        try:
-            if mode != "json":
-                r = f.get(url)
-                links = extract_links(r.text, url, pattern)
-                if "debug" not in stats:
-                    stats["debug"] = {"status": r.status_code, "bytes": len(r.text),
-                                      "a_tags": r.text.count("<a "), "post_links": len(links),
-                                      "head": re.sub(r"\s+", " ", r.text[:300])}
-                for link in links:
-                    seen.setdefault(link, Candidate(link))
-                if links or mode == "html":
-                    mode = "html"
-                    continue
-            r = f.get(url + "?format=json", html=False)
-            posts = _medium_json_posts(r.text, base, src["name"])
-            stats.setdefault("json_debug", {"bytes": len(r.text), "posts": len(posts),
-                                            "head": r.text[:120]})
-            if posts:
-                mode = "json"
-            for c in posts:
-                seen.setdefault(c.url, c)
-        except Exception as exc:  # noqa: BLE001
-            stats.setdefault("page_errors", []).append(f"{url}: {exc}"[:200])
-            if len(stats["page_errors"]) >= 4 and not seen:
-                raise RuntimeError("archive pages keep failing: " + stats["page_errors"][0])
-    stats["mode"] = mode
-    return list(seen.values())
-
 
 def discover_paged_feed(f: Fetcher, src: dict, cfg: dict, since: date, stats: dict) -> list[Candidate]:
     out: dict[str, Candidate] = {}
@@ -271,9 +195,41 @@ def discover_paged_html(f: Fetcher, src: dict, cfg: dict, since: date, stats: di
     return list(out.values())
 
 
-STRATEGIES = {"medium": discover_medium, "paged_feed": discover_paged_feed,
+CDX_URL = "https://web.archive.org/cdx/search/cdx"
+
+
+def _normalize_archived(original: str) -> str:
+    p = urlsplit(original)
+    host = p.netloc.lower().split(":")[0]
+    return f"https://{host}{p.path}".rstrip("/") if p.path not in ("", "/") else f"https://{host}/"
+
+
+def discover_wayback(f: Fetcher, src: dict, cfg: dict, since: date, stats: dict) -> list[Candidate]:
+    """List every URL under a prefix that the Internet Archive has captured, with its first
+    capture time. One request per source, for sites that allow crawling but have no sitemap
+    or paging. Only the addresses come from here; each post is then read from the live site."""
+    import json
+    rx = re.compile(cfg["pattern"])
+    params = (f"?url={cfg['prefix']}&matchType=prefix&output=json&fl=original,timestamp"
+              "&filter=statuscode:200&collapse=urlkey&limit=200000")
+    r = f.get(CDX_URL + params, html=False, timeout=(15, 180))
+    rows = json.loads(r.text or "[]")[1:]
+    first: dict[str, str] = {}
+    for original, ts in rows:
+        u = _normalize_archived(original)
+        if rx.search(u) and (u not in first or ts < first[u]):
+            first[u] = ts
+    since_ts = since.strftime("%Y%m%d")
+    out = [Candidate(u, wayback_ts=ts) for u, ts in first.items() if ts[:8] >= since_ts]
+    stats.update(captured_urls=len(rows), matched=len(first),
+                 sample_unmatched=[_normalize_archived(o) for o, _ in rows if not rx.search(_normalize_archived(o))][:5])
+    return out
+
+
+STRATEGIES = {"paged_feed": discover_paged_feed,
               "feed_full": discover_feed_full, "sitemap": discover_sitemap,
-              "paged_html": discover_paged_html}
+              "paged_html": discover_paged_html,
+              "wayback": discover_wayback}
 
 
 def archive_configs(src: dict) -> list[dict]:
@@ -311,10 +267,18 @@ def discover(f: Fetcher, src: dict, since: date, probe: bool = False) -> tuple[l
 
 # ------------------------------------------------------------------ per-source run
 
-def fetch_article(f: Fetcher, url: str, company: str) -> Post | None:
-    if not robots_allows(f.session, url):
+def fetch_article(f: Fetcher, c: "Candidate | str", company: str) -> Post | None:
+    """Read title/date/description from the blog's own page (robots.txt respected).
+    If the page shows no date, the Internet Archive's first-capture date is used as an
+    approximation when we have one."""
+    if isinstance(c, str):
+        c = Candidate(c)
+    if not robots_allows(f.session, c.url):
         return None
-    return parse_article_page(f.get(url).text, url, company)
+    post = parse_article_page(f.get(c.url).text, c.url, company)
+    if post and not post.published and c.wayback_ts:
+        post.published = f"{c.wayback_ts[:4]}-{c.wayback_ts[4:6]}-{c.wayback_ts[6:8]}"
+    return post
 
 
 def run_source(f: Fetcher, src: dict, since: date, known: set[str], deadline: float, probe: bool) -> dict:
@@ -327,12 +291,13 @@ def run_source(f: Fetcher, src: dict, since: date, known: set[str], deadline: fl
     res["sample_urls"] = [c.url for c in cands[:5]]
 
     if probe:
-        years = Counter((c.post.published or "????")[:4] if c.post else (c.lastmod or "????")[:4] for c in cands)
+        years = Counter((c.post.published or "????")[:4] if c.post else
+                        (c.wayback_ts or c.lastmod or "????")[:4] for c in cands)
         res["by_year_hint"] = dict(sorted(years.items()))
         samples = []
         for c in [c for c in fresh if not c.post][:2]:
             try:
-                p = fetch_article(f, c.url, src["name"])
+                p = fetch_article(f, c, src["name"])
                 samples.append({"url": c.url, "title": p and p.title, "published": p and p.published})
             except Exception as exc:  # noqa: BLE001
                 samples.append({"url": c.url, "error": str(exc)[:200]})
@@ -347,7 +312,7 @@ def run_source(f: Fetcher, src: dict, since: date, known: set[str], deadline: fl
         post = c.post
         if post is None:
             try:
-                post = fetch_article(f, c.url, src["name"])
+                post = fetch_article(f, c, src["name"])
             except Exception as exc:  # noqa: BLE001
                 res["errors"] += 1
                 if res["errors"] <= 3:
@@ -356,7 +321,8 @@ def run_source(f: Fetcher, src: dict, since: date, known: set[str], deadline: fl
             if post is None:
                 res["skipped"][article_id(c.url)] = "unparseable_or_robots"
                 continue
-            post.published = post.published or c.lastmod
+            if src.get("trust_lastmod"):
+                post.published = post.published or c.lastmod
         if not post.published:
             res["skipped"][article_id(c.url)] = "no_date"
         elif post.published < since.isoformat():
@@ -365,6 +331,10 @@ def run_source(f: Fetcher, src: dict, since: date, known: set[str], deadline: fl
             res["posts"].append(post)
     res["seconds"] = round(time.monotonic() - t0, 1)
     return res
+
+
+def _norm_title(t: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
 
 
 def main(argv=None) -> int:
@@ -395,6 +365,8 @@ def main(argv=None) -> int:
     all_ml = {s["name"] for s in sources if s.get("all_ml")}
     fetcher = Fetcher()
     ts = now_iso()
+    titles = {(a["company"], _norm_title(a["title"])) for a in articles.values()} | \
+             {(r["company"], _norm_title(r["title"])) for r in rejected.values()}
     report = {"since": args.since, "probe": args.probe, "started": ts, "sources": []}
 
     with ThreadPoolExecutor(max_workers=len(sources)) as pool:
@@ -406,6 +378,17 @@ def main(argv=None) -> int:
             except Exception as exc:  # noqa: BLE001
                 res = {"source": src["name"], "error": f"{type(exc).__name__}: {exc}"[:300], "posts": [], "skipped": {}}
             posts = res.pop("posts")
+            # the same post can live at two URLs (blog moved domains, Medium custom domain vs
+            # medium.com/...): keep one per company+title
+            fresh_posts = []
+            for p in posts:
+                key = (p.company, _norm_title(p.title))
+                if key in titles:
+                    skipped[article_id(p.url)] = "duplicate_title"
+                else:
+                    titles.add(key)
+                    fresh_posts.append(p)
+            posts = fresh_posts
             added = 0
             if posts and clf:
                 for p, v in zip(posts, clf.classify([(p, src["name"] in all_ml) for p in posts])):

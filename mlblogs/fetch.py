@@ -152,6 +152,26 @@ def extract_links(html: str, base_url: str, pattern: str) -> list[str]:
     return out
 
 
+_MONTHS = "jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?"
+_TEXT_DATE = re.compile(rf"\b(?:({_MONTHS})\.? (\d{{1,2}}),? (20\d\d)|(\d{{1,2}}) ({_MONTHS})\.? (20\d\d))\b", re.I)
+
+
+def _date_from_text(soup) -> str | None:
+    """Last resort: first 'November 25, 2026' / '25 Nov 2026' in the visible text near the top.
+    Some blogs (Google Research, Dropbox) show the date but don't put it in any meta tag."""
+    for tag in soup(["script", "style", "noscript", "nav", "footer"]):
+        tag.decompose()
+    text = soup.get_text(" ", strip=True)[:4000]
+    m = _TEXT_DATE.search(text)
+    if not m:
+        return None
+    mon, day, year = (m.group(1), m.group(2), m.group(3)) if m.group(1) else (m.group(5), m.group(4), m.group(6))
+    try:
+        return datetime.strptime(f"{mon[:3]} {day} {year}", "%b %d %Y").date().isoformat()
+    except ValueError:
+        return None
+
+
 def parse_article_page(html: str, url: str, company: str) -> Post | None:
     soup = BeautifulSoup(html, "html.parser")
 
@@ -183,6 +203,8 @@ def parse_article_page(html: str, url: str, company: str) -> Post | None:
     if not published:
         t = soup.find("time", attrs={"datetime": True})
         published = _date_from_string(t["datetime"]) if t else None
+    if not published:
+        published = _date_from_text(soup)
     summary = clean_text(meta("og:description", "description", "twitter:description") or "")
     return Post(url=url, title=clean_text(title, 300), company=company,
                 published=published, summary=summary)
