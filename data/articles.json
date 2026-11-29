@@ -1,0 +1,2973 @@
+{
+ "updated_at": "2026-11-29T10:41:35+00:00",
+ "articles": [
+  {
+   "id": "4f12c489dc5e",
+   "url": "https://engineering.grab.com/part-2-ads-simulation-blogpost",
+   "title": "Part 2: Generative bidders for ads at Grab",
+   "company": "Grab",
+   "published": "2026-11-25",
+   "summary": "Introduction Grab runs marketplaces where many important decisions unfold over time, rather than as one-step predictions. Mobility systems need to anticipate how taxi demand and driver supply may evolve across locations and time windows. Food systems need to plan around changing order traffic, merchant capacity, and…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e2ee4ad33569",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "company": "Google Research",
+   "published": "2026-11-25",
+   "summary": "Generative AI",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7d2f3e98b2a9",
+   "url": "https://medium.com/expedia-group-tech/diversifying-property-galleries-with-visual-embeddings-and-maximal-marginal-relevance-30496035dac0",
+   "title": "Diversifying Property Galleries with Visual Embeddings and Maximal Marginal Relevance",
+   "company": "Expedia",
+   "published": "2026-11-24",
+   "summary": "Expedia Group Technology — Data How scene-aware image embeddings help us show travelers more of a property and less of the same view Aerial photo of Rome The diversification challenge Content ranking systems are often constructed in a point-wise way, scoring each item independently for relevance. Producing a useful…",
+   "categories": [
+    "search",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "9cbd96710b47",
+   "url": "https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
+   "title": "Lazy gas, hot gas, and a thousand robots",
+   "company": "Amazon Science",
+   "published": "2026-11-24",
+   "summary": "Viewing multirobot motion planning as an optimal-transport problem and using a Schrödinger bridge to approximate solutions enables near-optimal routing at fulfillment-center scale.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "da702528cd2e",
+   "url": "https://eng.snap.com/pytorch",
+   "title": "Trillion Parameter Scale Recommendation Models on PyTorch",
+   "company": "Snap",
+   "published": "2026-11-23",
+   "summary": "",
+   "categories": [
+    "recsys",
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2954b5c8c904",
+   "url": "https://engineering.grab.com/part-1-ads-simulation-blogpost",
+   "title": "Part 1: Simulation-first AI experimentation for ads at Grab",
+   "company": "Grab",
+   "published": "2026-11-23",
+   "summary": "Introduction Ads delivery at Grab is increasingly an artificial intelligence (AI) decisioning problem. Every ad opportunity requires the system to infer user intent, predict engagement, balance advertiser returns, platform revenue, and user engagement, respect campaign budgets, and decide which ads should appear in a…",
+   "categories": [
+    "search",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "577d8d3f17cb",
+   "url": "https://engineering.grab.com/how-grab-built-scarlet-blog",
+   "title": "How Grab built Scarlet: the AI teammate that turns a Slack message into a production data pipeline",
+   "company": "Grab",
+   "published": "2026-11-23",
+   "summary": "Introduction In the blog From firefighting to building , we described the agents our Analytics Data Warehouse (ADW) team built to take routine work off data engineers. Scarlet was the Enhancement Agent in that post. It read a ticket, wrote the change, and opened a merge request (MR) for an engineer to review. A…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "77ab3d65a278",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections",
+   "title": "Supercharging transformer residual connections",
+   "company": "Google Research",
+   "published": "2026-11-23",
+   "summary": "Algorithms & Theory",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "565159543ba4",
+   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini",
+   "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "company": "Google Research",
+   "published": "2026-11-20",
+   "summary": "Generative AI",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "4e4568214c6d",
+   "url": "https://machinelearning.apple.com/research/depth-pro-2-monocular",
+   "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+   "company": "Apple ML Research",
+   "published": "2026-11-20",
+   "summary": "We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency, single-frame methods favor…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "463e48f0d50a",
+   "url": "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone",
+   "title": "When Can You Ship on Offline Evals Alone?",
+   "company": "Spotify",
+   "published": "2026-11-19",
+   "summary": "TL;DR Teams building AI features want to skip slow A/B tests and decide from offline evals alone. This post... The post When Can You Ship on Offline Evals Alone? appeared first on Spotify Engineering .",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "44d231d9ee48",
+   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer",
+   "title": "A game you cannot win unless you have a quantum computer",
+   "company": "Google Research",
+   "published": "2026-11-19",
+   "summary": "Quantum",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "0f9be8abc397",
+   "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models",
+   "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
+   "company": "Meta",
+   "published": "2026-11-18",
+   "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we’re sharing how we propagate ranking model improvements like architectural advancements and…",
+   "categories": [
+    "search",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "53f341ad0b87",
+   "url": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem",
+   "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
+   "company": "Meta",
+   "published": "2026-11-18",
+   "summary": "As ML ecosystems grow to a large number of production models, the bottleneck is no longer inventing new techniques to improve these models, but rather shipping them reliably and efficiently across a fragmented model space, creating a rising tide that lifts all the boats. At Meta, we built a template-driven approach…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "03f4c5132998",
+   "url": "https://www.amazon.science/blog/mathematical-proof-powered-by-ai-and-no-hallucinations",
+   "title": "Mathematical proof, powered by AI. And no hallucinations!",
+   "company": "Amazon Science",
+   "published": "2026-11-18",
+   "summary": "With new tools that make it easier to check mathematical proofs — even as they’re being constructed — AI is becoming a valuable partner in mathematical discovery.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "9dc9285371a9",
+   "url": "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38",
+   "title": "Engineering AI Discover",
+   "company": "Netflix",
+   "published": "2026-11-17",
+   "summary": "The challenges and decisions behind AI Discover’s intelligence layer By Varun Khaitan , Peng Ren , Gary Tang , Itay Teller , Atif Faheem , Nipun Kumar , Donnie DeBoer , Eduardo Lundgren , Matteo Rinaldi , Raghav Bakshi We recently introduced AI Discover , a new tab in our TV app where a small group of members can try…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a5e15bdfeb54",
+   "url": "https://medium.com/airbnb-engineering/de-identifying-text-at-scale-how-airbnb-protects-personal-data-in-ai-training-32f3ff8ff7d0",
+   "title": "De-identifying text at scale: How Airbnb protects personal data in AI training",
+   "company": "Airbnb",
+   "published": "2026-11-17",
+   "summary": "Here’s how Airbnb detects and replaces personal data in messages, reviews, and support chats before it reaches a model. By: Emelin Flores , Alex Klimov , Lee Formyduval , Bahador Nooraei Introduction Airbnb is built on trust. Every night that a guest books a stay, or a host welcomes someone into their home, that trust…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "24e843e375a7",
+   "url": "https://machinelearning.apple.com/research/split-scale-latent-3d",
+   "title": "Split-and-Scale Latent 3D Representations",
+   "company": "Apple ML Research",
+   "published": "2026-11-16",
+   "summary": "Latent 3D representations have significantly expanded the capabilities of modern shape modeling, enabling compact encoding of 3D scenes and supporting powerful 3D generative models. Despite this progress, current representations struggle to capture the fine details of complex objects, fundamentally limited by the…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "be81354d8a30",
+   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature",
+   "title": "Advancing science & engineering with Antigravity’s /teamwork",
+   "company": "Google Research",
+   "published": "2026-11-13",
+   "summary": "Education Innovation",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "0f0daa4a50c5",
+   "url": "https://shopify.engineering/cyber-chaos-monkey",
+   "title": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents",
+   "company": "Shopify",
+   "published": "2026-11-12",
+   "summary": "How we pair AI agents with our knowledge of Shopify’s systems to safely attack our production infrastructure, find bugs, and reduce risks.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7ca0fec9fce8",
+   "url": "https://machinelearning.apple.com/research/theoretical-limits-alignment",
+   "title": "Theoretical Limits of Language Model Alignment",
+   "company": "Apple ML Research",
+   "published": "2026-11-12",
+   "summary": "Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward under a KL-divergence constraint, and (ii) best-of-NNN alignment, which selects…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2b28b84b904e",
+   "url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads",
+   "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
+   "company": "Meta",
+   "published": "2026-11-11",
+   "summary": "Ads ranking models are growing toward LLM scale faster than the hardware to run them can keep up. An extra unit of compute has more impact on some ad requests, models, and chips than on others. The challenge is deciding where to allocate it to get the best outcome for the entire system. We built [...] Read More... The…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "45d531b5f5bb",
+   "url": "https://shopify.engineering/generative-discovery",
+   "title": "Shopify’s generative discovery model",
+   "company": "Shopify",
+   "published": "2026-11-11",
+   "summary": "How we train and serve a shared generative model for personalized search and recommendation at Shopify scale.",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "40b346949510",
+   "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching",
+   "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "company": "Google Research",
+   "published": "2026-11-11",
+   "summary": "Health & Bioscience",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "c68c8652534d",
+   "url": "https://www.amazon.science/blog/using-mathematics-to-validate-network-configurations",
+   "title": "Using mathematics to validate network configurations",
+   "company": "Amazon Science",
+   "published": "2026-11-11",
+   "summary": "Static analysis of deployed networks helps reduce the risk that sensitive data leaks across partitions, supporting the security and reliability of global-scale networking.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a162d031ecce",
+   "url": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations",
+   "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
+   "company": "Meta",
+   "published": "2026-11-10",
+   "summary": "Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more transparent and steerable, with a single editable view of the interests that shape Feed and Reels. We’re sharing how Your algorithm turns people’s natural language preferences into responsive recommendations, and how LLMs are…",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e2117a1184bb",
+   "url": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml",
+   "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
+   "company": "Meta",
+   "published": "2026-11-10",
+   "summary": "Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton’s productive programming model. TLX introduces explicit warp-group and cluster-level orchestration, letting developers adopt new hardware capabilities without sacrificing velocity. TLX has…",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "92c849c9e149",
+   "url": "https://medium.com/expedia-group-tech/how-i-taught-an-ai-to-read-my-logs-9c04f1cfa750",
+   "title": "How I Taught an AI to Read My Logs",
+   "company": "Expedia",
+   "published": "2026-11-10",
+   "summary": "Expedia Group Technology - Data AI-assisted data engineering at Expedia Group — and less squinting at Spark execution plans Photo by Queensland, Australia on Unsplash Anyone who has actually opened a Spark execution plan to figure out why a job is slow or expensive knows what the pain looks like. It’s not one screen —…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "0df0bcd411cf",
+   "url": "https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges",
+   "title": "Evaluating the Evaluators: Investigating LLM Judges for Personalized Writing Style Assessment",
+   "company": "Apple ML Research",
+   "published": "2026-11-10",
+   "summary": "This paper was accepted at the Can We Trust AI Evaluation? Workshop at NeurIPS 2026. We evaluate how good large language model (LLM) judges are for personalized writing tasks. This is important when a user’s preferred writing style is known (e.g., “upbeat”) and an LLM judge is used to evaluate whether generated text…",
+   "categories": [
+    "recsys",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2e8bb88bbb7c",
+   "url": "https://machinelearning.apple.com/research/gating-memorization-in-context",
+   "title": "On the Importance of Gating: Memorization vs. In-Context Learning in State Space Models",
+   "company": "Apple ML Research",
+   "published": "2026-11-10",
+   "summary": "State Space Models (SSMs) have emerged as a compelling alternative to Transformers, enabling sequence modeling with constant memory and linear compute. Although SSMs exhibit reasonable performance and favorable computational characteristics, they continue to lag behind Transformers on tasks that require in-context…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "c90609be6e5b",
+   "url": "https://machinelearning.apple.com/research/weighted-state-souping",
+   "title": "Weighted State Souping for Efficient Long-Context Retrieval",
+   "company": "Apple ML Research",
+   "published": "2026-11-10",
+   "summary": "This paper was accepted at the Workshop on Personalized, Aligned, Long-term Memory for AI Systems (PALM) at NeurIPS 2026. State space models (SSMs) combine fast inference and fixed state size with competitive language-modeling performance. Recently, state souping has been proposed as a procedure whereby an SSM…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "547dfd38cf27",
+   "url": "https://machinelearning.apple.com/research/private-evolution-clustering",
+   "title": "Understanding Private Evolution as Learning-Augmented Clustering",
+   "company": "Apple ML Research",
+   "published": "2026-11-10",
+   "summary": "Private Evolution (PE) is a differentially private algorithm for synthetic data generation. While it can be viewed as a Wasserstein learning algorithm, it performs much better in practice than worst-case Wasserstein analyses would predict. We recast PE as generative model-augmented Wasserstein learning. We show…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "f59968fc4546",
+   "url": "https://machinelearning.apple.com/research/theory-evaluability",
+   "title": "Toward a Theory of Evaluability",
+   "company": "Apple ML Research",
+   "published": "2026-11-10",
+   "summary": "Machine learning models, particularly large foundation models, are increasingly evaluated along multiple axes that are relevant for their usage. In addition to accuracy measures appropriate for the specific task of interest, measures capturing safety, calibration and fairness properties are often of interest. The…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "74a0027dd658",
+   "url": "https://machinelearning.apple.com/research/differentially-private-selection",
+   "title": "Complexity of Differentially Private Selection via Federated APIs",
+   "company": "Apple ML Research",
+   "published": "2026-11-10",
+   "summary": "Differential privacy (DP) has become the standard for privacy-preserving data analysis, yet its practical implementation in federated or distributed settings often faces a significant utility gap compared to the central model. While existing frameworks, including local, shuffle, and secure aggregation models, offer…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "fd4a6604dd1f",
+   "url": "https://www.amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models",
+   "title": "Mitra-v2: Scaling synthetic pretraining for tabular foundation models",
+   "company": "Amazon Science",
+   "published": "2026-11-10",
+   "summary": "Expanding the mix of synthetic data used to train a tabular foundation model enables it to adapt to new tables without new models and lead the single-model field on the TabArena benchmark.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a3f795d16cf8",
+   "url": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808",
+   "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
+   "company": "Netflix",
+   "published": "2026-11-09",
+   "summary": "By Shreya S Ramanujam , Yongce Li , Afshine Amidi , Sina Ghiassian , Benjamin Klein . Introduction Picture this — you’re home after a long day at work and can’t wait to catch up on Bridgerton. You log on to Netflix, search for “Bridgerton” and land on this screen: If this sounds familiar, you already know what a…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e164236673b9",
+   "url": "https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles",
+   "title": "AI Product Management at Spotify: A View From Three Angles",
+   "company": "Spotify",
+   "published": "2026-11-09",
+   "summary": "Almost every article or podcast about product management and AI refers to \"the AI PM\" as one job. But what... The post AI Product Management at Spotify: A View From Three Angles appeared first on Spotify Engineering .",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "dfd41805582c",
+   "url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus",
+   "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
+   "company": "Meta",
+   "published": "2026-11-09",
+   "summary": "We built a vendor-neutral accelerator plugin architecture in lldb-server for debugging applications that span CPUs and GPUs. It separates shared debugger infrastructure from hardware-specific device control. The design represents the CPU and GPU as separate debugger processes while presenting them in one debugging…",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "fead6112027b",
+   "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer",
+   "title": "Exploring the world's languages with Language Explorer",
+   "company": "Google Research",
+   "published": "2026-11-09",
+   "summary": "Natural Language Processing",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "bc11980cf062",
+   "url": "https://medium.com/pinterest-engineering/safe-and-efficient-multi-epoch-embedding-training-103bec2abc83",
+   "title": "Safe and Efficient Multi-Epoch Embedding Training",
+   "company": "Pinterest",
+   "published": "2026-11-06",
+   "summary": "Authors: Shruthi Hariharan | Machine Learning Engineer II; Konish Dutta | Machine Learning Engineer II; Abhinav Naikawadi | Sr. Machine Learning Engineer; Zhihua Zhang | Machine Learning Engineer II; Rakshita Nagalla | Sr. Machine Learning Engineer; Kousik Rajesh* | Machine Learning Engineer II; Matt Lawhon | Staff…",
+   "categories": [
+    "mlsys",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "13e4297a454e",
+   "url": "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox",
+   "title": "How two engineer side projects became the agent taking action inside Dropbox",
+   "company": "Dropbox",
+   "published": "2026-11-05",
+   "summary": "Two side projects explored a new way to get work done with files already in Dropbox. Here’s how engineers brought them together and turned those experiments into a new customer experience.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "1c18e54041b6",
+   "url": "https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience",
+   "title": "How AI-assisted development helped us build the new Dropbox experience",
+   "company": "Dropbox",
+   "published": "2026-11-05",
+   "summary": "From sharing features across web and desktop to testing the details customers depend on, this is how AI-assisted development helped our engineers deliver the updated Dropbox experience.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "56a03da12c0b",
+   "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors",
+   "title": "Detecting signs of hypertension using wearable sensors",
+   "company": "Google Research",
+   "published": "2026-11-05",
+   "summary": "Health & Bioscience",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7a69c1b89eda",
+   "url": "https://machinelearning.apple.com/research/faster-retrieval",
+   "title": "Faster Retrieval for Better, More Efficient RAG",
+   "company": "Apple ML Research",
+   "published": "2026-11-05",
+   "summary": "Maximum inner product search (MIPS) sits at the core of recommendation systems, search, and retrieval-augmented generation (RAG). Given a query vector, MIPS systems search within a database of millions of candidate key vectors for the one that best matches the query. The original data point associated with that…",
+   "categories": [
+    "search",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "43feb5313053",
+   "url": "https://www.amazon.science/blog/hamed-karimi-wins-ecml-pkdd-test-of-time-award",
+   "title": "Hamed Karimi wins ECML PKDD Test-of-Time Award",
+   "company": "Amazon Science",
+   "published": "2026-11-05",
+   "summary": "Amazon senior applied scientist and coauthors showed that an overlooked mathematical condition from 1963 proves why frequently used machine-learning optimization methods work well.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "52ceea2974e8",
+   "url": "https://medium.com/pinterest-engineering/scaling-model-evaluation-at-pinterest-with-ray-part-4-4a96cd12cc11",
+   "title": "Scaling Model Evaluation at Pinterest with Ray (Part 4)",
+   "company": "Pinterest",
+   "published": "2026-11-04",
+   "summary": "Vishnu Arun | Tech Lead, Feature Importance Platform; Anderson Lam | Sr Software Engineer; Andrew Qiu | Machine Learning Engineer I; Helena Xu | Data Scientist I; Tianyou Wang | Data Scientist II Introduction In our multi-part blog series, we have discussed why we chose Ray as a last mile data processing framework,…",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "d8fa341b96c3",
+   "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas",
+   "title": "Agile Deliberation: How AI helps humans define the gray areas",
+   "company": "Google Research",
+   "published": "2026-11-04",
+   "summary": "Data Mining & Modeling",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e1491c4239ea",
+   "url": "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production",
+   "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
+   "company": "Meta",
+   "published": "2026-11-03",
+   "summary": "Facebook Feature Framework (F3) is Meta’s framework for authoring, compiling, and serving the machine learning features underlying ads ranking models, where a single request can require more than 20,000 features. We first presented F3 at AI @ Scale 2020. F3 reduced execution computational costs by compiling all…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "50c2a1b20476",
+   "url": "https://eng.snap.com/alchemist",
+   "title": "Alchemist: Agentic ML Experimentation",
+   "company": "Snap",
+   "published": "2026-10-30",
+   "summary": "Alchemist brings human-in-the-loop agents and a deterministic harness to ML experimentation at Snapchat, reducing feature-selection cycles from four weeks to two.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2b2f487795f0",
+   "url": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale",
+   "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale",
+   "company": "Meta",
+   "published": "2026-10-29",
+   "summary": "Over the last year we’ve been sharing our work leveraging large language models to catch bugs on the fly — a novel approach we call Catching Just-in-Time Tests (JiTTests). Now, we’re sharing the results and positive impact we’ve seen with Catching JiTTests deployed into production. Our paper, “Just-in-Time Catching…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "9f2dbf41c57b",
+   "url": "https://engineering.zalando.com/posts/2026/10/upgrading-mlflow-pipelines.html",
+   "title": "Upgrading MLflow Pipelines Across a Python Version Boundary",
+   "company": "Zalando",
+   "published": "2026-10-29",
+   "summary": "How we migrated production MLflow models from Python 3.10 to 3.12 without retraining, using a \"Load and Repack\" strategy to recover cloudpickle-serialized artifacts and future-proof our ML architecture.",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3898a3075801",
+   "url": "https://www.amazon.science/blog/speeding-up-language-models-for-travel-applications",
+   "title": "Speeding up language models for travel applications",
+   "company": "Amazon Science",
+   "published": "2026-10-29",
+   "summary": "Two optimization techniques, when combined, can significantly improve a model’s speed and cost effectiveness without sacrificing quality.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "feb4caa835f1",
+   "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning",
+   "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "company": "Google Research",
+   "published": "2026-10-27",
+   "summary": "Education Innovation",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8475093c4b1d",
+   "url": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015",
+   "title": "Making Failure Diagnosis Reliable with Pensive AI",
+   "company": "Netflix",
+   "published": "2026-10-26",
+   "summary": "By Praneeth Yenugutala , Victor Dusa , Anastasia Samoilova , Megan Ren , Justin Wei , Marcelo Mayworm At Netflix, data and machine learning practitioners run millions of workloads each day across orchestration systems and compute engines such as Titus, Spark, Trino, and Druid. On peak days, roughly 100,000 workloads…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "057a86be6882",
+   "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening",
+   "title": "Bringing foundational models to the front lines of TB screening",
+   "company": "Google Research",
+   "published": "2026-10-23",
+   "summary": "Generative AI",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2db5899be23b",
+   "url": "https://www.amazon.science/blog/better-speech-synthesis-for-audiobooks",
+   "title": "Better speech synthesis for audiobooks",
+   "company": "Amazon Science",
+   "published": "2026-10-23",
+   "summary": "“Controllable text to speech” makes speech more expressive, character voices more distinct and consistent.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ce29ad327ed3",
+   "url": "https://shopify.engineering/remote-dev",
+   "title": "We gave AI agents a mobile dev environment",
+   "company": "Shopify",
+   "published": "2026-10-22",
+   "summary": "We built Remote Dev so AI agents can build and test apps in parallel, without maxing out developers’ laptops.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ece244a82d3e",
+   "url": "https://www.amazon.science/blog/the-science-behind-torchneuron-amazons-new-pytorch-backend-for-aws-trainium-chips",
+   "title": "The science behind TorchNeuron, Amazon’s new PyTorch backend for AWS Trainium chips",
+   "company": "Amazon Science",
+   "published": "2026-10-22",
+   "summary": "Runtime optimizations and a thorough evaluation process driven by agentic AI help ensure that models written in PyTorch will execute efficiently and reliably on Trainium systems.",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "c630c50e08e1",
+   "url": "https://research.atspotify.com/2026/10/do-sequential-recommendation-benchmarks-require-higher-order-sequence-modelling",
+   "title": "Do Sequential Recommendation Benchmarks Require Higher-Order Sequence Modelling?",
+   "company": "Spotify Research",
+   "published": "2026-10-21",
+   "summary": "Sequential recommendation benchmarks are widely used to evaluate models that predict what a user will... The post Do Sequential Recommendation Benchmarks Require Higher-Order Sequence Modelling? appeared first on Spotify Engineering .",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8477c3daca9c",
+   "url": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound",
+   "title": "Empowering frontline maternal care with AI-assisted ultrasound",
+   "company": "Google Research",
+   "published": "2026-10-21",
+   "summary": "Health & Bioscience",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "cedb44d198ea",
+   "url": "https://medium.com/expedia-group-tech/the-quiet-tax-on-machine-learning-teams-43d71bd539c7",
+   "title": "The Quiet Tax on Machine Learning Teams",
+   "company": "Expedia",
+   "published": "2026-10-20",
+   "summary": "Expedia Group Technology — Data Building a command-line interface to standardize machine learning model delivery at Expedia Group Photo by Gianpi Colonna — Montserrat, Barcelona At Expedia Group ™, machine learning (ML) teams design, build, and deploy models that use optimization techniques and artificial intelligence…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a3ad0558b97a",
+   "url": "https://www.amazon.science/blog/strengthening-ai-safety-evaluation-through-independent-third-party-review",
+   "title": "Strengthening AI safety evaluation through independent third-party review",
+   "company": "Amazon Science",
+   "published": "2026-10-20",
+   "summary": "How Amazon partnered with AVERI to independently assess — and improve — our internal safety testing of Amazon models.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "880d3b8a55e1",
+   "url": "https://medium.com/pinterest-engineering/introducing-modulelens-zooming-into-pytorch-modules-for-human-and-agentic-engineering-b7e9be9d29f8",
+   "title": "Introducing ModuleLens: Zooming into PyTorch Modules for Human and Agentic Engineering",
+   "company": "Pinterest",
+   "published": "2026-10-19",
+   "summary": "Lida Li, Sr. Staff Software Engineer, Product ML Infra Introduction Modern recommendation systems, including those used for ads ranking and content discovery, have grown substantially in scale and complexity. This growth stems from both increasingly large model architectures. The resulting memory footprint often…",
+   "categories": [
+    "search",
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "bf513e249970",
+   "url": "https://booking.ai/from-static-help-content-to-a-rag-based-onboarding-agent-for-partners-f7d5a789c4f7",
+   "title": "From Static Help Content to a RAG-Based Onboarding Agent for Partners",
+   "company": "Booking.com",
+   "published": "2026-10-19",
+   "summary": "Authors: Anastasiia Barchukova , Antonio Castelli , Artem Alimov, Kate Rasskazimova, Niels Ranzijn, Susanna Agababyan Every property on Booking.com is listed by a partner — the person or business that owns or manages the place to stay. Some partners are self-managed: they sign up, list their property, and run it…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "435adb508ee9",
+   "url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm",
+   "title": "Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM",
+   "company": "Spotify",
+   "published": "2026-10-16",
+   "summary": "At Spotify, every surface and interaction is personalized to you as a user: the content on the Home page, the... The post Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM appeared first on Spotify Engineering .",
+   "categories": [
+    "genrec",
+    "recsys",
+    "llm",
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "081a8c34a658",
+   "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs",
+   "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+   "company": "Google Research",
+   "published": "2026-10-16",
+   "summary": "General Science",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ed5131a76407",
+   "url": "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb",
+   "title": "Integrating Netflix’s Foundation Model into Personalization applications",
+   "company": "Netflix",
+   "published": "2026-10-14",
+   "summary": "Authors: Divya Gadde , Ko-Jen Hsiao , Dhaval Patel and Moumita Bhattacharya The motivation for building the Netflix Foundation Model for personalization was laid out in this previous blog post. The Netflix homepage is powered by several specialized models and it requires significant time and resources to maintain and…",
+   "categories": [
+    "recsys",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "d50f8b873d03",
+   "url": "https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96",
+   "title": "Measuring the Impact of Personalized Recommendations",
+   "company": "Netflix",
+   "published": "2026-10-14",
+   "summary": "By Kevin Zielnicki, Guy Aridor, Aurélien Bibaut, Allen Tran, Winston Chou, and Nathan Kallus Introduction Personalization is everywhere on the internet. It shapes the products we discover, the stories we read, the music we hear, and the movies and TV shows we watch. At Netflix, personalization has been central to the…",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "09a39f2629eb",
+   "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges",
+   "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+   "company": "Google Research",
+   "published": "2026-10-14",
+   "summary": "Earth AI",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "09678c4af343",
+   "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review",
+   "title": "Analyzing technical documents with Deep Review",
+   "company": "Google Research",
+   "published": "2026-10-14",
+   "summary": "General Science",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "18b611693deb",
+   "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity",
+   "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+   "company": "Google Research",
+   "published": "2026-10-14",
+   "summary": "General Science",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b697cd068e66",
+   "url": "https://medium.com/airbnb-engineering/castle-training-natural-language-search-before-the-first-real-query-3818ef8b4828",
+   "title": "CASTLE: training natural language search before the first real query",
+   "company": "Airbnb",
+   "published": "2026-10-13",
+   "summary": "How we addressed the cold-start problem for Airbnb’s natural language search by jointly generating synthetic training data — queries and relevance labels — from de-identified booking and search signals. By : Wendy Ran Wei , Hao Li , Weiwei Guo , Xiaowei Liu , Xueyin Chen , Chun How Tan , Malay Haldar , Soumyadip…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e05f5dfb850c",
+   "url": "https://www.amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
+   "title": "Can we change an AI model’s architecture without retraining it from scratch?",
+   "company": "Amazon Science",
+   "published": "2026-10-12",
+   "summary": "“Priming” reuses pretrained Transformer weights to build models with more efficient architectures at less than 1% of the original training cost and with throughputs up to twice as high.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "25e99eae10c8",
+   "url": "https://engineering.zalando.com/posts/2026/10/structure-automating-data-ingestion-with-a-rag-flywheel.html",
+   "title": "Automating Data Ingestion with a RAG Flywheel",
+   "company": "Zalando",
+   "published": "2026-10-11",
+   "summary": "Automating schema mapping for diverse supplier data using a RAG Flywheel and LLMs.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ea8bd858f1d2",
+   "url": "https://medium.com/pinterest-engineering/from-activity-to-intent-generating-user-journeys-with-llms-9652b9417626",
+   "title": "From Activity to Intent: Generating User Journeys with LLMs",
+   "company": "Pinterest",
+   "published": "2026-10-09",
+   "summary": "Lin Zhu | Sr. Staff Machine Learning Engineer; Manan Kalra | Machine Learning Engineer II; Byung Eun Jeon | Sr. Machine Learning Engineer; Ye Liu | Staff Machine Learning Engineer; Xiangyi Chen | Sr. Machine Learning Engineer; Jaewon Yang | Principal Machine Learning Engineer; Jinwen Xu | Manager II, Machine Learning…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "5b37e56ce043",
+   "url": "https://research.google/blog/does-better-work-always-mean-better-workers",
+   "title": "Does better work always mean better workers?",
+   "company": "Google Research",
+   "published": "2026-10-07",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "dec4559e734e",
+   "url": "https://engineering.grab.com/price-sensitivity-profiling-using-llm",
+   "title": "Smarter personalization: How property data helps us understand user price sensitivity",
+   "company": "Grab",
+   "published": "2026-10-06",
+   "summary": "Introduction Existing systems estimate user price sensitivity primarily from spending behavior or demographic proxies. They do not systematically account for residential property values, which can indicate a user’s financial circumstances. This omission creates three limitations: Limited property insights : Existing…",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2e0aae10ded8",
+   "url": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health",
+   "title": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+   "company": "Google Research",
+   "published": "2026-10-06",
+   "summary": "Earth AI",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "9c11b5f99174",
+   "url": "https://engineering.grab.com/powering-ai-led-research-through-simulation",
+   "title": "Powering AI-led research through simulation",
+   "company": "Grab",
+   "published": "2026-10-05",
+   "summary": "The short story Consider a Friday evening. A food order arrives from a mall in the city center. One driver is nearby; another is finishing a drop-off and will be available shortly; a second order from the same mall may or may not appear in the next two minutes. Dispatch the nearby driver now, or hold briefly for a…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "30a9fdda0d8d",
+   "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle",
+   "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+   "company": "Google Research",
+   "published": "2026-10-05",
+   "summary": "Generative AI",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "0d1266225e2d",
+   "url": "https://booking.ai/introducing-agenthub-booking-com-platform-for-modular-travel-ai-agents-68bc521a0f50",
+   "title": "Introducing AgentHub: Booking.com Platform for Modular Travel AI Agents",
+   "company": "Booking.com",
+   "published": "2026-10-02",
+   "summary": "Authors: Moran Beladev , Hadas Harush , Chana Ross At Booking.com we developed AgentHub, a platform to power intelligent, modular, and multi-modal travel experiences through LLM-driven agents. Our platform provides configurable agents capable of performing a wide range of tasks, along with out-of-the-box agent…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b7a4cac8ba63",
+   "url": "https://research.google/blog/toward-provably-private-learning-from-federated-data",
+   "title": "Toward provably private learning from federated data",
+   "company": "Google Research",
+   "published": "2026-10-02",
+   "summary": "Mobile Systems",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "853d99b4e783",
+   "url": "https://www.amazon.science/blog/graph-centric-agentic-intelligence",
+   "title": "Graph-centric agentic intelligence",
+   "company": "Amazon Science",
+   "published": "2026-10-01",
+   "summary": "Augmenting a network graph with agentic AI produces a “digital twin” that can help isolate network failures.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3e0abe705d1f",
+   "url": "https://medium.com/airbnb-engineering/personalization-without-user-identity-8e7891a1d486",
+   "title": "Personalization without user identity",
+   "company": "Airbnb",
+   "published": "2026-09-29",
+   "summary": "How Airbnb uses proximity signals to personalize without relying on individual user history. By : Wei Jiang , Bin Xu , Bharathi Thangamani , Weiwei Guo , Sundar Srinivasavaradhan , Tracy Yu , Huiji Gao , Swapnil Ghike , Michael Kinoti Great personalization starts with knowing your user. But what happens when the user…",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "1edc4c3ab866",
+   "url": "https://www.etsy.com/codeascraft/that-which-we-can-do-sustainability-in-a-world-of-ai",
+   "title": "That Which We CAN Do: Sustainability in a World of AI",
+   "company": "Etsy",
+   "published": "2026-09-29",
+   "summary": "As computing use grows, so does its environmental footprint. While hardware and software have become significantly more efficient, AI demand is growing even faster, outpacing those efficiency gains and increasing the overall environmental impact of computing. What’s more, measurement standards are still playing catch…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "9884f309faf9",
+   "url": "https://booking.ai/a-problem-well-defined-is-half-solved-measuring-hypothesis-quality-at-booking-com-a85e845178a3",
+   "title": "A problem well-defined is half solved: Measuring Hypothesis Quality at Booking.com",
+   "company": "Booking.com",
+   "published": "2026-09-29",
+   "summary": "Even after an experiment (or A/B test) ends, it may not be clear what action to take or what was learned. The test may be properly powered, run for the right amount of time, and produce a statistically clear result. But if the hypothesis never made the original problem, reasoning for the change, or decision criteria…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "f60d451f7e99",
+   "url": "https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native",
+   "title": "Evolving our calendar assistant Reclaim to be AI-native without starting over",
+   "company": "Dropbox",
+   "published": "2026-09-29",
+   "summary": "How we redesigned Reclaim for AI and natural-language requests while preserving the scheduling experience people rely on.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "663c72fb0ad3",
+   "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation",
+   "title": "How Diffusion Controller unifies and simplifies AI image generation",
+   "company": "Google Research",
+   "published": "2026-09-29",
+   "summary": "Algorithms & Theory",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "aacac6ff6e8d",
+   "url": "https://research.atspotify.com/2026/9/bootstrapping-conversational-recommendation-agents-at-spotify-synthetic-data-generation-and-self-improvement-loops",
+   "title": "Bootstrapping Conversational Recommendation Agents at Spotify: Synthetic Data Generation and Self-Improvement Loops",
+   "company": "Spotify Research",
+   "published": "2026-09-25",
+   "summary": "Imagine asking Spotify to “play some fresh indie soul I might like” and then, mid-session, saying “I love... The post Bootstrapping Conversational Recommendation Agents at Spotify: Synthetic Data Generation and Self-Improvement Loops appeared first on Spotify Engineering .",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "4dfafaa726ef",
+   "url": "https://www.amazon.science/blog/a-kernel-centric-path-to-real-time-video-generation-on-trainium",
+   "title": "A kernel-centric path to real-time video generation on Trainium",
+   "company": "Amazon Science",
+   "published": "2026-09-25",
+   "summary": "Using the Neuron Kernel Interface, a Reactor–AWS collaboration tackled the dynamic shapes, memory access patterns, and cache management that make real-time autoregressive diffusion hard—building techniques that generalize across models.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "97e64618c0b2",
+   "url": "https://research.google/blog/coherent-long-form-video-generation",
+   "title": "Automating coherent long-form video generation",
+   "company": "Google Research",
+   "published": "2026-09-24",
+   "summary": "Generative AI",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "dd57e9d9a837",
+   "url": "https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale",
+   "title": "Dropbox CTO Ali Dasdan on moving from AI adoption to transformation",
+   "company": "Dropbox",
+   "published": "2026-09-23",
+   "summary": "Meaningful AI gains depend on rethinking workflows, measuring real outcomes, and keeping human judgment at the center of how work gets done.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "5a08b72a7700",
+   "url": "https://research.atspotify.com/2026/9/from-ir-to-recsys-evaluating-llm-based-judges-in-cranfield-style-recommendation-collections",
+   "title": "From IR to RecSys: Evaluating LLM-based Judges in Cranfield-style Recommendation Collections",
+   "company": "Spotify Research",
+   "published": "2026-09-22",
+   "summary": "How do you know which recommender system is actually best? The standard approach of holding out some user... The post From IR to RecSys: Evaluating LLM-based Judges in Cranfield-style Recommendation Collections appeared first on Spotify Engineering .",
+   "categories": [
+    "recsys",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "eb4a84031631",
+   "url": "https://research.atspotify.com/2026/9/hypothesis-driven-shelf-generation-for-personalised-recommendation",
+   "title": "Hypothesis-Driven Shelf Generation for Personalised Recommendation",
+   "company": "Spotify Research",
+   "published": "2026-09-22",
+   "summary": "TL;DR: We investigate whether personalised shelf concepts can be generated from listener profiles and... The post Hypothesis-Driven Shelf Generation for Personalised Recommendation appeared first on Spotify Engineering .",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "304d85c5651c",
+   "url": "https://research.atspotify.com/2026/9/who-are-we-recommending-to-recommender-systems-in-the-agentic-web",
+   "title": "Who Are We Recommending To? Recommender Systems in the Agentic Web",
+   "company": "Spotify Research",
+   "published": "2026-09-22",
+   "summary": "TL;DR: Recommender systems have always assumed a human recipient but AI agents break that assumption. In our... The post Who Are We Recommending To? Recommender Systems in the Agentic Web appeared first on Spotify Engineering .",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ce9b2bcfc49b",
+   "url": "https://medium.com/expedia-group-tech/building-the-operating-model-for-agentic-ai-at-expedia-group-f7555fcce506",
+   "title": "Building the Operating Model for Agentic AI at Expedia Group",
+   "company": "Expedia",
+   "published": "2026-09-22",
+   "summary": "Expedia Group Technology — Innovation How Expedia Group is getting organizationally and operationally ready for agents Photo by Willian Justen de Vasconcellos on Unsplash At Expedia Group ™, agents are showing up across the business: traveler-facing trip planners, partner tools, internal copilots, log readers, and a…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "22dc264339f3",
+   "url": "https://www.amazon.science/news/amazon-launches-research-initiative-with-stanford-university-to-advance-ai-and-science",
+   "title": "Amazon launches research initiative with Stanford University to advance AI and science",
+   "company": "Amazon Science",
+   "published": "2026-09-21",
+   "summary": "The collaboration aims to advance research while broadening participation and translating discovery into real-world solutions.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "390b17852f3a",
+   "url": "https://www.amazon.science/blog/advancing-ai-for-biology-teaching-models-to-design-and-characterize-antibodies",
+   "title": "Advancing AI for biology: Teaching models to design and characterize antibodies",
+   "company": "Amazon Science",
+   "published": "2026-09-21",
+   "summary": "Three new papers from Amazon Bio Discovery address bottlenecks in AI-driven antibody engineering, from benchmarking binding predictors to experimentally validating de novo design.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "c2855615ec11",
+   "url": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics",
+   "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
+   "company": "Google Research",
+   "published": "2026-09-18",
+   "summary": "Algorithms & Theory",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a4bb42634f95",
+   "url": "https://medium.com/airbnb-engineering/the-guest-journey-updated-in-real-time-extending-airbnbs-sequence-recommender-with-chronon-8f1582578553",
+   "title": "The guest journey, updated in real time: extending Airbnb’s sequence recommender with Chronon",
+   "company": "Airbnb",
+   "published": "2026-09-17",
+   "summary": "How two new Chronon capabilities, Push Mode and NRT Model Transform, allows us to provide more relevant search results instantly as a guest explores, rather than waiting for the next batch run. By : Pengyu Hou , Yuli Han , Daochen Zha , Haozhen Ding , Xin Liu , Sophie Wang , Pallavi Adusumilli , Sherry Li , Henry…",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "6173cb1f2790",
+   "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui",
+   "title": "The future of practice: Enabling teachers to create learning interactives with generative UI",
+   "company": "Google Research",
+   "published": "2026-09-17",
+   "summary": "Education Innovation",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8d4eb8945a2f",
+   "url": "https://engineeringblog.yelp.com/2026/09/ml-ranking-with-nrtsearch.html",
+   "title": "ML based ranking using Nrtsearch",
+   "company": "Yelp",
+   "published": "2026-09-16",
+   "summary": "We’ve extended Nrtsearch with the Inference Plugin, which embeds ML-based ranking directly in the search layer — eliminating the need for a standalone scoring service. We use Nrtsearch (read more information on the blog post), a Lucene-based open-source search engine built by Yelp, to power a variety of applications…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "27c3e1c66455",
+   "url": "https://medium.com/airbnb-engineering/beyond-the-model-engineering-ai-infra-with-scientific-judgement-371316d43261",
+   "title": "Beyond the model: Engineering AI infra with scientific judgement",
+   "company": "Airbnb",
+   "published": "2026-09-15",
+   "summary": "How Airbnb’s agent harness transforms unstructured data exploration by encoding scientific methodology into scalable, reproducible, and audit-ready infrastructure. By : Wren Dougherty Ask a coding agent to analyze 100,000 customer support conversations and within minutes you’ll have a polished taxonomy, precise…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "883ac55269fa",
+   "url": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train",
+   "title": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+   "company": "Google Research",
+   "published": "2026-09-15",
+   "summary": "Algorithms & Theory",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "126dc4cd21c7",
+   "url": "https://medium.com/pinterest-engineering/evolving-pinterests-embedding-retrieval-platform-aede4e831e01",
+   "title": "Evolving Pinterest’s Embedding Retrieval Platform",
+   "company": "Pinterest",
+   "published": "2026-09-11",
+   "summary": "Authors: Bowen Zhou | Staff Software Engineer; Shan Gao | Senior Software Engineer; Jingwen Hu | Software Engineer II; Wenjiang Chu | Staff Software Engineer The Billion-Embedding Challenge At Pinterest, the “signal” is our lifeblood. Whether it’s a home decor enthusiast finding the perfect rug or a fashion seeker…",
+   "categories": [
+    "search",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "822d4f35b50f",
+   "url": "https://research.google/blog/toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients",
+   "title": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
+   "company": "Google Research",
+   "published": "2026-09-10",
+   "summary": "Machine Intelligence",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "df1c0beb84f2",
+   "url": "https://www.amazon.science/blog/why-dont-machine-learning-research-agents-overfit",
+   "title": "Why don’t machine learning research agents overfit?",
+   "company": "Amazon Science",
+   "published": "2026-09-10",
+   "summary": "New research indicates that AI agents learn compressible models of data, which don’t have enough space to enable memorization.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "4833ded4fcaf",
+   "url": "https://tech.instacart.com/agentic-machine-learning-modeling-at-instacart-fb3ecd295ee7",
+   "title": "Agentic Machine Learning Modeling at Instacart",
+   "company": "Instacart",
+   "published": "2026-09-03",
+   "summary": "Tilman Drerup, Moe Moazzami, Shih-Ting Lin, Greg Reda (and many more) Introduction At Instacart, artificial intelligence is fundamentally changing the way our machine learning engineers operate. In a prior blog post , we used one of our teams as a case study to illustrate how the emergence of agents has reshaped what…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "d0233605c78a",
+   "url": "https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations",
+   "title": "Transfer learning for genomic prediction in underrepresented populations",
+   "company": "Google Research",
+   "published": "2026-09-03",
+   "summary": "General Science",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "0e376728d283",
+   "url": "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain",
+   "title": "A connectomics milestone: Mapping the complete male fruit fly brain",
+   "company": "Google Research",
+   "published": "2026-09-03",
+   "summary": "General Science",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ef819e996850",
+   "url": "https://research.google/blog/mapping-global-methane-emissions-from-space-with-deep-learning",
+   "title": "Mapping global methane emissions from space with deep learning",
+   "company": "Google Research",
+   "published": "2026-09-01",
+   "summary": "Climate & Sustainability",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8fec62ad51a5",
+   "url": "https://engineering.zalando.com/posts/2026/09/scaling-reliable-experimentation-in-two-sided-adtech-marketplace.html",
+   "title": "Scaling Reliable Experimentation in a Two-Sided AdTech Marketplace: ZMS Budget Split",
+   "company": "Zalando",
+   "published": "2026-08-31",
+   "summary": "Budget Split and Orthogonal Concurrency reduce budget cannibalization bias and enable reliable concurrent experiments in two-sided AdTech marketplaces.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "43a66fb75b74",
+   "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting",
+   "title": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+   "company": "Google Research",
+   "published": "2026-08-31",
+   "summary": "Data Management",
+   "categories": [
+    "llm",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ce45511cbae0",
+   "url": "https://www.amazon.science/blog/developing-provably-correct-rust-code-with-verus",
+   "title": "Developing provably correct Rust code with Verus",
+   "company": "Amazon Science",
+   "published": "2026-08-31",
+   "summary": "How the Verus \"program verifier\", which automatically checks code against a mathematical specification of its functionality, helps increase security assurance in software projects.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "6ece7d97166e",
+   "url": "https://research.google/blog/planetary-prediction-engine-automating-global-models-via-earth-ai",
+   "title": "Planetary prediction engine: Automating global models via Earth AI",
+   "company": "Google Research",
+   "published": "2026-08-27",
+   "summary": "Earth AI",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "730ac67f8d3d",
+   "url": "https://research.google/blog/glucofm-foundation-model-for-continuous-glucose-monitoring",
+   "title": "GlucoFM: Foundation model for continuous glucose monitoring",
+   "company": "Google Research",
+   "published": "2026-08-26",
+   "summary": "Health & Bioscience",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "fae876fac883",
+   "url": "https://www.amazon.science/blog/when-llm-judges-agree-should-we-believe-them",
+   "title": "When LLM judges agree, should we believe them?",
+   "company": "Amazon Science",
+   "published": "2026-08-26",
+   "summary": "Discounting the opinions of LLM judges with highly correlated outputs ensures that panels of judges reflect a true diversity of perspectives.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "d77e515deef8",
+   "url": "https://research.google/blog/agenthands-generating-interactive-hand-gestures-for-spatially-grounded-agent-conversations-in-xr",
+   "title": "AgentHands: Generating interactive hand gestures for spatially grounded agent conversations in XR",
+   "company": "Google Research",
+   "published": "2026-08-25",
+   "summary": "Human-Computer Interaction and Visualization",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "327948d9f6c1",
+   "url": "https://research.google/blog/an-ai-tool-for-prioritizing-candidate-biomarkers-from-wearable-sensor-data",
+   "title": "An AI tool for prioritizing candidate biomarkers from wearable sensor data",
+   "company": "Google Research",
+   "published": "2026-08-21",
+   "summary": "Generative AI",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "4955ff14f06f",
+   "url": "https://research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place",
+   "title": "How mobility gives language models a deeper understanding of place",
+   "company": "Google Research",
+   "published": "2026-08-21",
+   "summary": "Algorithms & Theory",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a4852a70380b",
+   "url": "https://www.amazon.science/blog/sop-bench-a-new-benchmark-for-evaluating-ai-agents-on-real-business-procedures",
+   "title": "SOP-Bench: A new benchmark for evaluating AI agents on real business procedures",
+   "company": "Amazon Science",
+   "published": "2026-08-21",
+   "summary": "Extendable framework enables testing agents on the full set of capabilities required to successfully complete a procedure, not isolated proxy tasks.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "5c5a142a32c7",
+   "url": "https://shopify.engineering/gisting",
+   "title": "Gisting: Compressing LLM Agent context to ↑ throughput and ↓ cost",
+   "company": "Shopify",
+   "published": "2026-08-19",
+   "summary": "Gisting compresses context into a set of learned tokens, preserving its quality while making the model faster and cheaper.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "d8b7352eec05",
+   "url": "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai",
+   "title": "Improving infrastructure efficiency for growing demand in the age of AI",
+   "company": "Dropbox",
+   "published": "2026-08-18",
+   "summary": "As demand for AI continues to grow, so does the infrastructure needed to support it.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "bb063c389197",
+   "url": "https://research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery",
+   "title": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
+   "company": "Google Research",
+   "published": "2026-08-17",
+   "summary": "General Science",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "067c31e6e8fd",
+   "url": "https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality",
+   "title": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+   "company": "Google Research",
+   "published": "2026-08-12",
+   "summary": "Generative AI",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "15cdf82a5e0f",
+   "url": "https://booking.ai/how-we-selected-the-next-vector-database-at-booking-com-1e738a5e3bb0",
+   "title": "How we selected the next vector database at Booking.com",
+   "company": "Booking.com",
+   "published": "2026-08-11",
+   "summary": "This work was done in collaboration with Klaus Schaefers. Over the past few years, embeddings and vector search have become an important capability in many of our machine learning and GenAI systems at Booking.com. We initially started with a handful of use cases and experiments, and later this capability has grown…",
+   "categories": [
+    "mlsys",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3a6f120d2876",
+   "url": "https://medium.com/expedia-group-tech/how-keras-3-helped-modernise-expedia-groups-lodging-ranking-stack-7fec96f052fd",
+   "title": "How Keras 3 Helped Modernise Expedia Group’s Lodging Ranking Stack",
+   "company": "Expedia",
+   "published": "2026-08-11",
+   "summary": "Expedia Group Technology — Data What happened when we treated a framework migration as an architecture modernisation — and cut P99 inference latency by two-thirds St Paul’s and millennium bridge, London Expedia Group ™ has always been a market leader in providing personalised search experiences for travellers. As our…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "03db5f82486d",
+   "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations",
+   "title": "Advancing AMIE towards expert-level audio-visual clinical consultations",
+   "company": "Google Research",
+   "published": "2026-08-11",
+   "summary": "Health & Bioscience",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "5463e0092b4e",
+   "url": "https://www.amazon.science/blog/a-decade-of-mathematical-certainty-reflections-on-the-automated-reasoning-group",
+   "title": "A decade of mathematical certainty: Reflections on the Automated Reasoning Group",
+   "company": "Amazon Science",
+   "published": "2026-08-11",
+   "summary": "Ten years after we founded the Automated Reasoning Group, mathematical logic has moved from academic research into production services that secure millions of customer workloads — demonstrating that systems can be provably correct, not just probably correct.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "18c005f6e1fe",
+   "url": "https://www.amazon.science/news/aws-trainium-frontier-competition-co-design-models-and-kernels-on-purpose-built-ai-chips",
+   "title": "AWS Trainium Frontier competition: Co-design models and kernels on purpose-built AI chips",
+   "company": "Amazon Science",
+   "published": "2026-08-10",
+   "summary": "A competition with a finalist ceremony during NeurIPS 2026, challenging researchers to train language models from scratch on Trainium, exploring what optimal architectures look like when the hardware changes.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2b32efdb25db",
+   "url": "https://www.amazon.science/research-awards/latest-news/34-amazon-research-awards-build-on-trainium-recipients-announced",
+   "title": "34 Amazon Research Awards Build on Trainium recipients announced",
+   "company": "Amazon Science",
+   "published": "2026-08-05",
+   "summary": "Amazon announces 34 recipients of the Build on Trainium program, a $110 million credit initiative supporting AI research at 30 universities including Stanford, UC Berkeley, UIUC, UCLA, CMU, and MIT, with a focus on Responsible AI.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "606109352793",
+   "url": "https://blog.flipkart.tech/llms-for-relevance-automating-high-quality-product-relevance-labeling-in-flipkart-search-ddd5ca50b584",
+   "title": "LLMs for Relevance: Automating High-Quality Product Relevance Labeling in Flipkart Search",
+   "company": "Flipkart",
+   "published": "2026-08-03",
+   "summary": "Amey Patil , Shreya Malani · November 2025 Every product you see on a Flipkart search results page is there because a system decided it was relevant to what you typed. But how do we know those decisions are good? Someone — or something — has to look at a query and a product and judge: is this a good match or not? That…",
+   "categories": [
+    "search",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "577972301429",
+   "url": "https://medium.com/expedia-group-tech/focus-on-the-feature-not-the-fixture-genai-powered-graphql-mocks-ea069670af02",
+   "title": "Focus on the Feature, Not the Fixture: GenAI powered GraphQL mocks",
+   "company": "Expedia",
+   "published": "2026-07-31",
+   "summary": "Expedia Group Technology — Engineering Combine a GraphQL schema, hints and a LLM to generate contextual GraphQL mock responses Photo by Samuel Vazquez somewhere in New Zealand A product developer on our navigation header team spent an afternoon hand-typing a 200-line GraphQL JSON mock response so they could keep…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "18321dc95cc5",
+   "url": "https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence",
+   "title": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+   "company": "Google Research",
+   "published": "2026-07-30",
+   "summary": "General Science",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "85a488ce5132",
+   "url": "https://www.amazon.science/blog/how-controllers-from-industrial-machinery-can-coordinate-multitask-machine-learning",
+   "title": "How controllers from industrial machinery can coordinate multitask machine learning",
+   "company": "Amazon Science",
+   "published": "2026-07-30",
+   "summary": "Instead of compromising among parameter updates dictated by different training objectives, ControlG allocates computational capacity to objectives sequentially and dynamically.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b10dd4687184",
+   "url": "https://www.amazon.science/blog/a-new-benchmark-for-evaluating-patient-facing-health-ai-agents",
+   "title": "A new benchmark for evaluating patient-facing health AI agents",
+   "company": "Amazon Science",
+   "published": "2026-07-29",
+   "summary": "PatientAgentBench generates a synthetic patient health record, a realistic clinical vignette, and a patient agent that converses with the AI system under evaluation, to capture what a patient-facing agent actually has to do.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "35521e387156",
+   "url": "https://eng.snap.com/casper",
+   "title": "Casper: Snap’s fleet of friendly AI teammates",
+   "company": "Snap",
+   "published": "2026-07-28",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "fd68f6f036ab",
+   "url": "https://www.amazon.science/news/amazon-is-investing-in-the-lean-focused-research-organization",
+   "title": "Amazon is investing in the Lean Focused Research Organization",
+   "company": "Amazon Science",
+   "published": "2026-07-26",
+   "summary": "As AI agents take on higher-stakes decisions, Lean programming language makes it possible to mathematically prove they will behave safely.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "adbe7b1c6753",
+   "url": "https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment",
+   "title": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+   "company": "Google Research",
+   "published": "2026-07-22",
+   "summary": "General Science",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "1fb27f68e42a",
+   "url": "https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors",
+   "title": "Towards a quantum computer that learns from its errors",
+   "company": "Google Research",
+   "published": "2026-07-22",
+   "summary": "Machine Intelligence",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e9e103bdfdcc",
+   "url": "https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond",
+   "title": "How our universal content processing platform Riviera evolved for AI and beyond",
+   "company": "Dropbox",
+   "published": "2026-07-20",
+   "summary": "Riviera is the Dropbox content processing platform that’s been iteratively improving content transformation in our products for roughly a decade.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8767e1614fc6",
+   "url": "https://booking.ai/a-recap-of-the-2026-experimentation-conference-at-booking-com-f43d48698fcd",
+   "title": "A Recap of the 2026 Experimentation Conference at Booking.com",
+   "company": "Booking.com",
+   "published": "2026-07-16",
+   "summary": "By Kevin Anderson , Angelica Goetzen , Jorden Lentze , and Melanie Mueller On May 18, 2026, we hosted the third annual Experimentation Conference at Booking.com on our Amsterdam campus. What started in 2024 as an experiment itself — would large-scale experimentation practitioners come together to learn from each…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "dd743dda0e19",
+   "url": "https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models",
+   "title": "Towards demystifying the creativity of diffusion models",
+   "company": "Google Research",
+   "published": "2026-07-15",
+   "summary": "Algorithms & Theory",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8a35717131c3",
+   "url": "https://medium.com/expedia-group-tech/how-expedia-group-builds-ai-that-lasts-at-scale-434677770fe9",
+   "title": "How Expedia Group Builds AI That Lasts at Scale",
+   "company": "Expedia",
+   "published": "2026-07-14",
+   "summary": "Expedia Group Technology — Innovation A framework for how we build, deploy, and evolve AI systems for impact and scale Photo by Florian Wehde on Unsplash There’s an important distinction between Artificial Intelligence (AI) that just works today and AI that lasts at scale. Many companies optimize hard for the first…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3786ef9495ae",
+   "url": "https://engineeringblog.yelp.com/2026/07/training-orchestrator-unifying-model-training-at-yelp.html",
+   "title": "Training Orchestrator: Unifying Model Training at Yelp",
+   "company": "Yelp",
+   "published": "2026-07-14",
+   "summary": "At Yelp, we train many machine learning models on different schedules. Applied machine learning teams all have their own set of Spark-based training batches, scripts, and configurations. Over time, these diverged, leading to duplicated code, subtle inconsistencies, and a growing maintenance burden. Yelp’s Core Machine…",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "9111295bddf5",
+   "url": "https://booking.ai/from-traditional-ml-to-ai-agents-how-booking-com-scales-ai-observability-with-arize-ai-625ac3996c7e",
+   "title": "From Traditional ML to AI Agents: How Booking.com Scales AI Observability With Arize AI",
+   "company": "Booking.com",
+   "published": "2026-07-10",
+   "summary": "Building an AI-native observability stack for agentic AI and traditional ML at Booking.com Authors: Amir Bitaraf , Shahaf Veber Why AI Observability Matters at Booking.com At Booking.com, AI helps travellers and partners in every step of their journey, from how people discover destinations to the way we support them…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "02c45bffe430",
+   "url": "https://www.amazon.science/blog/amazon-and-university-of-michigan-give-robots-a-sense-of-touch",
+   "title": "Amazon and University of Michigan give robots a sense of touch",
+   "company": "Amazon Science",
+   "published": "2026-07-10",
+   "summary": "HydroShear, a new physics-based simulator, teaches robots how to use their sense of touch to perform complex manipulation tasks, in a way that transfers seamlessly to the real world.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ff9f8581ffa8",
+   "url": "https://research.google/blog/sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data",
+   "title": "SensorFM: Towards a general intelligence and interface for wearable health data",
+   "company": "Google Research",
+   "published": "2026-07-09",
+   "summary": "Generative AI",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b3f9f0ab138f",
+   "url": "https://research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion",
+   "title": "The power of collaboration: How we can reduce traffic congestion",
+   "company": "Google Research",
+   "published": "2026-07-07",
+   "summary": "Algorithms & Theory",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b29dc5ad82fd",
+   "url": "https://tech.instacart.com/variance-reduction-below-the-randomization-grain-31719f87a7d2",
+   "title": "Variance Reduction Below the Randomization Grain",
+   "company": "Instacart",
+   "published": "2026-07-01",
+   "summary": "Sergio Camelo, Caitlin Kearns, Matias Cersosimo, and Tilman Drerup As artificial intelligence increases the velocity of engineering and science teams, experimental throughput is set to become a bottleneck for many product decisions. Many companies can now build faster than they can experiment, with queues of good…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "69223c6fe00f",
+   "url": "https://booking.ai/outlier-handling-at-scale-in-experimentation-a8bb140e1ab8",
+   "title": "Outlier Handling at Scale in Experimentation",
+   "company": "Booking.com",
+   "published": "2026-07-01",
+   "summary": "At Booking.com, thousands of experiments run simultaneously across highly heterogeneous users, from individual travellers to large travel agencies. This means our experiment data regularly contains legitimate but extreme values. When these go unhandled, they distort the statistical conclusions we draw, leading us to…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "74c5c6cfd8ce",
+   "url": "https://medium.com/expedia-group-tech/using-llms-to-analyze-spark-sql-plans-a-practical-approach-to-debugging-long-running-jobs-35eace7eeec4",
+   "title": "Using LLMs to Analyze Spark SQL Plans: A Practical Approach to Debugging Long-Running Jobs",
+   "company": "Expedia",
+   "published": "2026-06-30",
+   "summary": "Expedia Group Technology — Innovation Using large language models to reveal bottlenecks in Spark SQL execution plans Photo by Luis del Río If you’ve ever stared at a 300-plus-node physical plan at 2 a.m. trying to spot a missing broadcast or one cursed skewed partition, this is for you. Spark makes it deceptively easy…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "f04fb5d1978c",
+   "url": "https://research.google/blog/expanding-our-heat-resilience-data-to-50-global-cities",
+   "title": "Expanding our Heat Resilience data to 50+ global cities",
+   "company": "Google Research",
+   "published": "2026-06-30",
+   "summary": "Climate & Sustainability",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "85db14fb2b0c",
+   "url": "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data",
+   "title": "Introducing TabFM: A zero-shot foundation model for tabular data",
+   "company": "Google Research",
+   "published": "2026-06-30",
+   "summary": "Data Management",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2df25c7e91d9",
+   "url": "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction",
+   "title": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
+   "company": "Google Research",
+   "published": "2026-06-26",
+   "summary": "Machine Intelligence",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7e6adbbf0173",
+   "url": "https://dropbox.tech/machine-learning/how-we-turned-ai-evaluations-into-better-responses-in-dash-chat",
+   "title": "How we used DSPy to turn AI evaluations into better responses in Dash chat",
+   "company": "Dropbox",
+   "published": "2026-06-25",
+   "summary": "We used DSPy to improve LLM judges and optimize our chat experience, creating an evaluation-driven feedback loop that produced better outputs.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e2b022148380",
+   "url": "https://research.google/blog/optimizing-cloud-economics-with-linear-elastic-caching",
+   "title": "Optimizing cloud economics with linear elastic caching",
+   "company": "Google Research",
+   "published": "2026-06-25",
+   "summary": "Algorithms & Theory",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "21352cf51e7e",
+   "url": "https://research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms",
+   "title": "Thinking to recall: How reasoning unlocks parametric knowledge in LLMs",
+   "company": "Google Research",
+   "published": "2026-06-24",
+   "summary": "Generative AI",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "81d85b230115",
+   "url": "https://shopify.engineering/catalog-clustering",
+   "title": "Clustering billions of products for agentic commerce with Catalog API",
+   "company": "Shopify",
+   "published": "2026-06-17",
+   "summary": "Building an LLM-powered pipeline to match product listings across millions of merchants into a unified catalog that AI agents can search.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "6929719d66d3",
+   "url": "https://medium.com/walmartglobaltech/metastealer-traffic-new-dgas-and-analyzing-the-tracker-backdoor-dga-with-ai-96ea63dc7c01",
+   "title": "MetaStealer traffic, new DGAs and analyzing the “tracker” backdoor DGA with AI",
+   "company": "Walmart",
+   "published": "2026-06-17",
+   "summary": "By: Jason Reaves and Joshua Platt In this blog we simply want to highlight a few new additions to what appears to be related to MetaStealer, one is a new wordlist based DGA used by MetaStealer. We also want to highlight that MetaStealer’s proxies or ‘gates’ don’t actually care what domain gets used as it’s just a…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ff05be4caf5b",
+   "url": "https://eng.snap.com/spatial_intelligence",
+   "title": "Measuring Spatial Intelligence in LLMs",
+   "company": "Snap",
+   "published": "2026-06-16",
+   "summary": "",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "82c79cea4cb3",
+   "url": "https://research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration",
+   "title": "From pixels to planning: Earth AI for nature restoration",
+   "company": "Google Research",
+   "published": "2026-06-16",
+   "summary": "Climate & Sustainability",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7a0e03d6ac4a",
+   "url": "https://shopify.engineering/sidekick-curation",
+   "title": "Teaching Sidekick to say no: automated data curation with LLM judge consensus",
+   "company": "Shopify",
+   "published": "2026-06-15",
+   "summary": "Production training data only captures successful queries; it can't teach a model when to say no. We built an automated curation pipeline using LLM judge consensus to close that gap.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7adc0028a86e",
+   "url": "https://shopify.engineering/quick",
+   "title": "Quick: An internal hosting platform for the AI era",
+   "company": "Shopify",
+   "published": "2026-06-10",
+   "summary": "Quick lets anyone at Shopify ship a site in seconds. It has changed the culture of how we build and share.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "1342e7814283",
+   "url": "https://eng.snap.com/codepal",
+   "title": "CodePal: How Snap Built an AI Code Reviewer for the Age of AI-Written Code",
+   "company": "Snap",
+   "published": "2026-06-05",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "48361687e4ff",
+   "url": "https://tech.instacart.com/from-scoring-to-spelling-rebuilding-ads-retrieval-at-instacart-cf36b4e8d1bb",
+   "title": "From Scoring to Spelling: Rebuilding Ads Retrieval at Instacart",
+   "company": "Instacart",
+   "published": "2026-06-02",
+   "summary": "Key Contributors: Karuna Ahuja, Marko Avdalovic, Soroush Sobhkhiz, Shrikar Archak, Xiyu Wang, Ji Chao Zhang, Hao Yan Introduction Every time a user opens Instacart, they see product recommendations: on the retailer home page, in search results, and alongside their cart. Many of these recommendations are sponsored…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "92ca363ac769",
+   "url": "https://tech.instacart.com/semantic-ids-product-understanding-at-scale-5283e0288f5a",
+   "title": "Semantic IDs: Product Understanding at Scale",
+   "company": "Instacart",
+   "published": "2026-06-02",
+   "summary": "Key Contributors: Shrikar Archak, Karuna Ahuja, Soroush Sobhkhiz, Marko Avdalovic, Xiyu Wang, JiChao Zhang, Hao Yan, Chris Hartley Introduction Operating a grocery catalog at Instacart’s scale means managing millions of products across thousands of categories. Every product is assigned to a category in our…",
+   "categories": [
+    "genrec",
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8f0c47f166ce",
+   "url": "https://engineeringblog.yelp.com/2026/05/beyond-menu-tree.html",
+   "title": "Beyond the Menu Tree: How Yelp Built a Smarter Customer Success Chatbot with AI",
+   "company": "Yelp",
+   "published": "2026-05-27",
+   "summary": "The Evolution of Support: From Fixed Phrases to Conversation At Yelp, delivering responsive and accurate customer support is a core priority. For years, our legacy Customer Success (CS) Chatbot provided support by guiding users through a static support experience. Users either navigated a 2-step menu tree or typed a…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "483207e37a85",
+   "url": "https://www.etsy.com/codeascraft/shaping-product-understanding-with-contrastive-reinforcement-learning",
+   "title": "Shaping Product Understanding with Contrastive Reinforcement Learning",
+   "company": "Etsy",
+   "published": "2026-05-26",
+   "summary": "Etsy’s marketplace is defined by the creativity and craftsmanship of our sellers and the hundreds of millions of highly diverse products they offer. You can find silversmiths who cold-forge recycled sterling silver, weavers who dye raw fleece with indigo and black walnut, and ceramicists who throw stoneware on a kick…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e427eed113f0",
+   "url": "https://tech.instacart.com/how-ai-changes-the-role-of-applied-scientists-895192d5e114",
+   "title": "How AI Changes the Role of Applied Scientists",
+   "company": "Instacart",
+   "published": "2026-05-22",
+   "summary": "Levi Boxell, Tilman Drerup, Alexandr Lenk The Economics Team at Instacart is an applied science team that operates at the intersection of machine learning engineering and economics. Similar to other applied science teams, our work involves a good chunk of engineering, steeped in statistics, math, theory, and strategy.…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "77ad5a9625de",
+   "url": "https://tech.instacart.com/scaling-personalized-marketing-for-multi-tenant-commerce-platforms-816f0c6a046b",
+   "title": "Scaling Personalized Marketing for Multi-Tenant Commerce Platforms",
+   "company": "Instacart",
+   "published": "2026-05-14",
+   "summary": "TL;DR Background: Marketing Across Marketplace and Storefront Instacart operates across two distinct commerce experiences: Instacart Marketplace, our first-party consumer marketplace Storefront Pro, our white-label e-commerce platform for retailers For years, our marketing automation infrastructure was built primarily…",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a01d06a84137",
+   "url": "https://tech.instacart.com/empowering-carrot-ads-with-domain-adaptive-learning-870730e6add5",
+   "title": "Empowering Carrot Ads with Domain Adaptive Learning",
+   "company": "Instacart",
+   "published": "2026-05-04",
+   "summary": "Authors: Trey Zhong, Xiyu Wang Contributors: Joseph Haraldson, Sharad Gupta, Sarah Lamacchia Introduction Carrot Ads is Instacart’s omnichannel retail media solution that allows retailer partners to build and scale their own advertising businesses on either their owned-and-operated (O&O) websites and apps or their…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "dbda17b1685a",
+   "url": "https://booking.ai/scaling-experimentation-quality-at-booking-com-726152ee4ef0",
+   "title": "Scaling Experimentation Quality at Booking.com",
+   "company": "Booking.com",
+   "published": "2026-03-24",
+   "summary": "Authors: Edgar Cano , Daisy Duursma, Nils Skotara , Melanie Mueller Figure 1. Three-pillar components of Booking.com’s Experimentation Quality Experimentation is at the core of product development in Booking.com, powered by our in-house platform, “ET” (Experiment Tool). At any given moment, we run approximately 1,000…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "99b25712a7b2",
+   "url": "https://www.etsy.com/codeascraft/making-ads-count-using-mmoe-and-auxiliary-tasks-to-better-connect-buyers--sellers",
+   "title": "Making Ads Count: Using MMoE and Auxiliary Tasks to Better Connect Buyers & Sellers",
+   "company": "Etsy",
+   "published": "2026-03-20",
+   "summary": "When buyers search on Etsy, they need to quickly and easily find the perfect item. At the same time, sellers need to be confident their unique products are being seen by the right customers. Our Ads Search ranking model, which is built on a multitask learning foundation, is the critical link in this connection.…",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "dbc2a733af77",
+   "url": "https://shopify.engineering/magic-mirror",
+   "title": "Building a Magic Mirror: AI retail experiences with Remix",
+   "company": "Shopify",
+   "published": "2026-03-19",
+   "summary": "The technical blueprint for an AI-powered mirror that sees customers, analyzes their appearance, and delivers personalized product recommendations in real-time.",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "05c6bb919df2",
+   "url": "https://eng.snap.com/snap-nvidia-gcp",
+   "title": "Inside Snap's Experimentation Platform: Leveraging NVIDIA GPUs for Accelerated Data Processing",
+   "company": "Snap",
+   "published": "2026-03-16",
+   "summary": "",
+   "categories": [
+    "mlsys",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8d11b5383bfd",
+   "url": "https://engineering.zalando.com/posts/2026/03/search-quality-assurance-with-llm-judge.html",
+   "title": "Search Quality Assurance with AI as a Judge",
+   "company": "Zalando",
+   "published": "2026-03-16",
+   "summary": "Deep dive into how Zalando builds a search quality assurance framework with LLM-as-a-judge to evaluate the search quality at scale with high coverage and multi-language support.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3a04f76489d7",
+   "url": "https://eng.snap.com/agent-format",
+   "title": "A Declarative Standard for AI Agents",
+   "company": "Snap",
+   "published": "2026-03-11",
+   "summary": "",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "6d1a446707c1",
+   "url": "https://blog.flipkart.tech/from-noise-to-insight-how-llms-are-transforming-threat-intelligence-analysis-17dae388808e",
+   "title": "From Noise to Insight: How LLMs Are Transforming Threat Intelligence Analysis",
+   "company": "Flipkart",
+   "published": "2026-03-03",
+   "summary": "A Story from the Frontlines of Threat Intelligence The identification of cyber threats in e-commerce is challenging because discussions on topics like gift cards and discounts, when found on underground forums, can signal fraud yet closely resemble normal customer behavior. For security teams, distinguishing a genuine…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3428608efaf5",
+   "url": "https://tech.instacart.com/our-early-journey-to-transform-instacarts-discovery-recommendations-with-llms-cf4591a8602b",
+   "title": "Our Early Journey to Transform Instacart’s Discovery Recommendations with LLMs",
+   "company": "Instacart",
+   "published": "2026-02-26",
+   "summary": "Key Contributors: Moein Hasani, Hamidreza Shahidi, Trace Levinson, Guanghua Shu Introduction At Instacart, we are laser-focused on improving the user experience by making shopping feel easy, engaging, and personalized. Our discovery surfaces play a central role in bringing this to life. Alongside explicit Search…",
+   "categories": [
+    "recsys",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ecf5d176abeb",
+   "url": "https://shopify.engineering/generative-recommendations",
+   "title": "The generative recommender behind Shopify's commerce engine",
+   "company": "Shopify",
+   "published": "2026-02-25",
+   "summary": "Treating buyer journeys as sequences instead of simplified signals, and building a model fast enough to serve at scale.",
+   "categories": [
+    "genrec",
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "5c8bad0c65e6",
+   "url": "https://booking.ai/shape-the-future-of-travel-join-our-2026-genai-ml-phd-research-internship-a36793c34fbc",
+   "title": "Shape the Future of Travel: Join our 2026 GenAI & ML PhD Research Internship!",
+   "company": "Booking.com",
+   "published": "2026-02-05",
+   "summary": "At Booking.com, we don’t just use Machine Learning — we use it to solve some of the most complex travel challenges in the world. We’re looking for the next generation of researchers to join our Machine Learning community in Amsterdam for a 3-month deep dive into cutting-edge AI. The Program As a Research Intern,…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7b2df02ae6e9",
+   "url": "https://shopify.engineering/skypilot",
+   "title": "SkyPilot at Shopify: Multi-cloud GPUs without the pain",
+   "company": "Shopify",
+   "published": "2026-01-26",
+   "summary": "GPUs are annoying. Shopify uses SkyPilot to make them less so: one YAML file, multiple clouds, clean development ergonomics.",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "550232f177ab",
+   "url": "https://www.etsy.com/codeascraft/how-etsy-uses-llms-to-improve-search-relevance",
+   "title": "How Etsy Uses LLMs to Improve Search Relevance",
+   "company": "Etsy",
+   "published": "2026-01-16",
+   "summary": "Ever searched for something specific, only to be met with results that are close, but not quite ? On Etsy’s Search Relevance team, that frustration is exactly what we are tackling. Our goal is simple yet ambitious: to help buyers find exactly what they’re looking for, and to help sellers reach the people seeking their…",
+   "categories": [
+    "search",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "9b60a20a652e",
+   "url": "https://engineering.zalando.com/posts/2026/01/publication-replenishment-engine.html",
+   "title": "Paper Announcement: A Practical Approach to Replenishment Optimization with Extended (R, s, Q) Policy and Probabilistic Models",
+   "company": "Zalando",
+   "published": "2026-01-14",
+   "summary": "Learn how the ZEOS replenishment optimization system achieves up to 22.1% GMV uplift by unifying probabilistic demand forecasting with risk-aware discrete event simulation.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8839f9e89028",
+   "url": "https://blog.flipkart.tech/triksha-securing-ai-with-ai-at-flipkart-5353da27dc33",
+   "title": "Triksha - Securing AI with AI at Flipkart",
+   "company": "Flipkart",
+   "published": "2025-12-15",
+   "summary": "Triksha — Securing AI with AI at Flipkart TL;DR GenAI apps introduce a new attack surface where prompts become the primary vector of exploitation , making generic application security ineffective for real-world, fine-tuned LLMs like e-commerce support bots. Triksha , Flipkart’s purpose-built contextual adversarial…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7f8bb8fe0ddd",
+   "url": "https://eng.snap.com/universal_user_modeling",
+   "title": "Universal User Modeling (UUM): A Foundation Model for User Understanding at Snapchat",
+   "company": "Snap",
+   "published": "2025-12-12",
+   "summary": "Prism is a Spark-powered platform at Snap that simplifies ML data processing, enhancing speed & consistency.",
+   "categories": [
+    "recsys",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "138a224466c2",
+   "url": "https://shopify.engineering/tangle",
+   "title": "Tangle: An open-source ML experimentation platform built at Shopify scale",
+   "company": "Shopify",
+   "published": "2025-12-05",
+   "summary": "Tangle saves months of compute time, makes every experiment automatically reproducible, and allows teammates to share computation without coordination.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "db3db68f3e7c",
+   "url": "https://www.etsy.com/codeascraft/reducing-experiment-duration-with-predicted-control-variates",
+   "title": "Reducing experiment duration with predicted control variates",
+   "company": "Etsy",
+   "published": "2025-11-25",
+   "summary": "I n 2021, we published a blog post titled “ Increasing experimentation accuracy and speed by using control variates ,” describing how we reduce the variance of metrics using CUPED in our experimentation platform. This is a follow-up on how CUPED has evolved at Etsy since then. Spoiler – It’s changed a lot, decreasing…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "abb5fc370b60",
+   "url": "https://shopify.engineering/world-class-product-search",
+   "title": "Building world-class product search at Shopify: Where C++ excellence meets ML innovation",
+   "company": "Shopify",
+   "published": "2025-11-12",
+   "summary": "Learn how we solved a major search engineering dilemma—running machine learning models at native C++ speed.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "6a1df9620ea6",
+   "url": "https://www.etsy.com/codeascraft/understanding-etsyas-vast-inventory-with-llms",
+   "title": "Understanding Etsy’s Vast Inventory with LLMs",
+   "company": "Etsy",
+   "published": "2025-10-13",
+   "summary": "For more than 20 years, Etsy has been the destination for human creativity online. Our marketplace is home to more than 100 million special items made, handpicked and designed by more than 5 million sellers. These items and the real people behind them are what set us apart. But while the huge variety of Etsy’s…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "f7b3d9b80896",
+   "url": "https://shopify.engineering/product-taxonomy-at-scale",
+   "title": "Beyond classification: How AI agents are evolving Shopify's product taxonomy at scale",
+   "company": "Shopify",
+   "published": "2025-10-09",
+   "summary": "Last year, over 875 million people bought items from Shopify merchants. Building on our prior Vision Language Model-based product classification, this post explores how AI agents are evolving the taxonomy itself.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a89bd3b990f7",
+   "url": "https://engineering.zalando.com/posts/2025/09/dead-ends-or-data-goldmines-ai-powered-postmortem-analysis.html",
+   "title": "Dead Ends or Data Goldmines? Investment Insights from Two Years of AI-Powered Postmortem Analysis",
+   "company": "Zalando",
+   "published": "2025-09-24",
+   "summary": "Your incidents hold the blueprint to your most strategic infrastructure wins — if you're listening correctly.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "6bde65ac0782",
+   "url": "https://eng.snap.com/prism",
+   "title": "Building a Spark-Powered Platform for ML Data Needs at Snap",
+   "company": "Snap",
+   "published": "2025-09-05",
+   "summary": "Prism is a Spark-powered platform at Snap that simplifies ML data processing, enhancing speed & consistency.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "5cb7b216fbaa",
+   "url": "https://www.etsy.com/codeascraft/building-etsy-buyer-profiles-with-llms",
+   "title": "Building Etsy Buyer Profiles with LLMs",
+   "company": "Etsy",
+   "published": "2025-09-03",
+   "summary": "Every day, shoppers from Etsy's community of nearly 90M buyers visit our marketplace to search for unique, handmade, and vintage items. But with over 100 million listings, how do we help each buyer find exactly what they're looking for? Traditional search and recommendation systems often fall short of capturing the…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "541ef13d6f76",
+   "url": "https://shopify.engineering/building-production-ready-agentic-systems",
+   "title": "Building production-ready agentic systems: Lessons from Shopify Sidekick",
+   "company": "Shopify",
+   "published": "2025-08-26",
+   "summary": "Learn how we evolved our AI assistant architecture and built robust evaluation frameworks for real-world deployment.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b7baa1a5e498",
+   "url": "https://www.etsy.com/codeascraft/context-engineering-case-studies-etsy-specific-question-answering",
+   "title": "Context engineering case studies: Etsy-specific question answering",
+   "company": "Etsy",
+   "published": "2025-08-19",
+   "summary": "This post investigates the benefits and limitations of prompt engineering in two instances of AI-assisted onboarding relying on large language model (LLM) technology. Of particular interest is how truthful (and therefore reliable) LLM-generated answers turn out to be in the context of Etsy-specific question answering.…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "298f405ce5b6",
+   "url": "https://shopify.engineering/leveraging-multimodal-llms",
+   "title": "Leveraging multimodal LLMs for Shopify’s global catalogue: Recap of expo talk at ICLR 2025",
+   "company": "Shopify",
+   "published": "2025-07-16",
+   "summary": "Our Global Catalogue demonstrates the impact of multimodal LLMs on one of commerce’s hardest problems: building a unified, structured, and continuously evolving understanding of billions of product listings created by millions of merchants.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "dfe2099c9149",
+   "url": "https://shopify.engineering/machine-learning-at-shopify",
+   "title": "Augmented commerce: Machine learning at Shopify",
+   "company": "Shopify",
+   "published": "2025-07-04",
+   "summary": "Commerce is a dynamic ecosystem where our mission is to empower every merchant to succeed. We optimize each step of their journey—from product creation to customer delivery—using advanced tools, infrastructure, and partnerships to solve a complex optimization challenge.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "698f9e4d8369",
+   "url": "https://shopify.engineering/remixing-admin",
+   "title": "Remixing Shopify's Admin: How We Made It 30% Faster and AI-Ready",
+   "company": "Shopify",
+   "published": "2025-06-30",
+   "summary": "Learn how we just made Shopify's Admin 30% faster while setting it up for AI superpowers. We overhauled admin.shopify.com, transforming the system that supports 67 million daily page views and empowers merchants in managing their businesses.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "fbdbafed460d",
+   "url": "https://engineering.zalando.com/posts/2025/06/inventory-optimisation-system.html",
+   "title": "Building a dynamic inventory optimisation system: A deep dive",
+   "company": "Zalando",
+   "published": "2025-06-29",
+   "summary": "This technical blog outlines how we built a scalable inventory optimization system to help partners maintain a profitable inventory.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3f78b05e5831",
+   "url": "https://shopify.engineering/introducing-roast",
+   "title": "Introducing Roast: Structured AI workflows made easy",
+   "company": "Shopify",
+   "published": "2025-06-18",
+   "summary": "Our Augmented Engineering DX team tackles developer productivity challenges like flaky tests and low test coverage using AI agents. We discovered breaking complex tasks into discrete steps was key to reliable AI performance, leading to the creation and open-sourcing of Roast, a tool designed to structure AI workflows…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b2b0978c48f1",
+   "url": "https://eng.snap.com/snap-ads-understanding",
+   "title": "Snap Ads Understanding: From Pixels to Words",
+   "company": "Snap",
+   "published": "2025-04-23",
+   "summary": "Our advertising platform at Snap receives a large volume of new ads every day. To maintain a high-quality and relevant ad ecosystem, we need to review these creatives at scale, to ensure they align with our policies, are safe for our community, and are shown to the right Snapchatters.",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "0f5fb82de59e",
+   "url": "https://engineering.zalando.com/posts/2025/02/llm-migration-ui-component-libraries.html",
+   "title": "LLM powered migration of UI component libraries",
+   "company": "Zalando",
+   "published": "2025-02-19",
+   "summary": "Sharing our approach and insights employing LLMs to migrate in-house UI component libraries at scale.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "97e54cec7b5d",
+   "url": "https://medium.com/myntra-engineering/size-recommendation-system-at-myntra-58cb4870caa5",
+   "title": "Size Recommendation System at Myntra",
+   "company": "Myntra",
+   "published": "2025-01-30",
+   "summary": "In recent years, online shopping has surged, revolutionizing how people purchase products and services. E-commerce’s convenience has reshaped consumer behaviour and the retail landscape. Unlike traditional stores, online shoppers often face sizing challenges, leading to hesitancy and missed sales. Myntra has been a…",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "719546c27c89",
+   "url": "https://eng.snap.com/introducing-bento",
+   "title": "Introducing Bento, Snap's ML Platform",
+   "company": "Snap",
+   "published": "2025-01-28",
+   "summary": "Building ML at scale: Discover how Snap's Bento ML Platform powers personalized user experiences through cutting-edge ML Ops",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "8abe7a4326f1",
+   "url": "https://engineering.zalando.com/posts/2024/12/gnn-recommendations-zalando.html",
+   "title": "Exploring the Potential of Graph Neural Networks to Transform Recommendations at Zalando",
+   "company": "Zalando",
+   "published": "2024-12-18",
+   "summary": "Delivering personalized recommendations is key to engaging Zalando’s customers, but traditional models can miss the complexity of user-content interactions. By integrating graph neural networks (GNNs), we’re exploring a cutting-edge approach to better predict clicks and enhance the shopping experience.",
+   "categories": [
+    "recsys",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "5f9fc73da7c0",
+   "url": "https://engineering.zalando.com/posts/2024/11/llm-as-a-judge-relevance-assessment-paper-announcement.html",
+   "title": "Paper Announcement: Leveraging Multimodal LLMs for Large-Scale Product Retrieval Evaluation",
+   "company": "Zalando",
+   "published": "2024-11-14",
+   "summary": "Sharing our latest research paper on leveraging LLM-as-a-Judge for scalable, multimodal relevance assessment in e-commerce product search.",
+   "categories": [
+    "search",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "eb99a0e7b503",
+   "url": "https://medium.com/coupang-engineering/accelerating-coupangs-ai-journey-with-llms-2817d55004d3",
+   "title": "Accelerating Coupang’s AI Journey with LLMs",
+   "company": "Coupang",
+   "published": "2024-10-14",
+   "summary": "By ML Platform Team Introduction In the last couple of years, Coupang has been using machine learning [ML/AI] heavily to improve customer experiences in areas like search, ads, catalog and recommendations. ML drives important decision making in pricing, transportation and logistics. Coupang’s ML engineer’s toolkit has…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b29e54555209",
+   "url": "https://engineering.zalando.com/posts/2024/09/content-creation-copilot-ai-assited-product-onboarding.html",
+   "title": "Content Creation Copilot - AI-assisted product onboarding",
+   "company": "Zalando",
+   "published": "2024-09-17",
+   "summary": "Explores how to improve the efficiency and effectiveness of the content creation process, the data quality and time-to-market using AI-based product attribute extraction.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "6356ec8efe04",
+   "url": "https://engineering.zalando.com/posts/2024/09/even-ad-spend-on-zalando-homepage.html",
+   "title": "Ensuring Even Ad Spend on the Zalando Homepage: How Our New Bidding Algorithm Maximizes Value for Advertisers and Shoppers",
+   "company": "Zalando",
+   "published": "2024-09-16",
+   "summary": "Learn how Zalando improved ad exposure while maintaining a seamless shopping experience for Zalando users through a new bidding algorithm.",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "7fb63f3d2d9c",
+   "url": "https://www.etsy.com/codeascraft/machine-learning-in-content-moderation-at-etsy",
+   "title": "Machine Learning in Content Moderation at Etsy",
+   "company": "Etsy",
+   "published": "2024-08-06",
+   "summary": "At Etsy, we’re focused on elevating the best of our marketplace to help creative entrepreneurs grow their businesses. We continue to invest in making Etsy a safe and trusted place to shop, so sellers’ extraordinary items can shine. Today, there are more than 100 million unique items available for sale on our…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "4afaa397aa71",
+   "url": "https://www.etsy.com/codeascraft/enhancing-cloud-usage-forecasting-monitoring--optimizing",
+   "title": "Enhancing Cloud Usage Forecasting, Monitoring & Optimizing",
+   "company": "Etsy",
+   "published": "2024-06-17",
+   "summary": "In 2020, Etsy concluded its migration from an on-premise data center to the Google Cloud Platform (GCP). During this transition, a dedicated team of program managers ensured the migration's success. Post-migration, this team evolved into the Etsy FinOps team, dedicated to maximizing the organization's cloud value by…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "b7759438ea59",
+   "url": "https://medium.com/coupang-engineering/%EC%BF%A0%ED%8C%A1%EC%9D%98-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%9D%84-%ED%86%B5%ED%95%9C-ml-%EA%B0%9C%EB%B0%9C-%EA%B0%80%EC%86%8D%ED%99%94-de29804148bb",
+   "title": "쿠팡의 머신러닝 플랫폼을 통한 ML 개발 가속화",
+   "company": "Coupang",
+   "published": "2023-11-23",
+   "summary": "쿠팡의 머신러닝 개발 속도를 높이는 쿠팡만의 ML 플랫폼에 대하여 By Hyun Jung Baek , Hara Ketha , Jaideep Ray , Justina Min , Mohamed Sabbah , Ronak Panchal , Seshu Adunuthula , Thimma Reddy Kalva , and Enhua Tan 본 포스트는 영문 으로도 제공됩니다. 소개 쿠팡은 고객이 앱을 켠 순간부터 주문한 상품이 문 앞에 도착하는 순간까지 최상의 쇼핑 및 배송 경험을 제공하기 위해 끊임없는 혁신을 이어가고 있습니다. 일반적인 전자 상거래 외에도, 쿠팡은 음식…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e00b560bad9a",
+   "url": "https://engblog.nextdoor.com/let-ai-entertain-you-increasing-user-engagement-with-generative-ai-and-rejection-sampling-50a402264f56",
+   "title": "Let AI Entertain You: Increasing User Engagement with Generative AI and Rejection Sampling",
+   "company": "Nextdoor",
+   "published": "2023-10-16",
+   "summary": "Generative AI (Gen AI) has demonstrated proficiency in content generation but does not consistently guarantee user engagement, mainly for two reasons. First, Gen AI generates content without considering user engagement feedback. While the content may be informative and well-written, it does not always translate to…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "af1c1adfbd85",
+   "url": "https://medium.com/coupang-engineering/meet-coupangs-machine-learning-platform-cd00e9ccc172",
+   "title": "Meet Coupang’s Machine Learning Platform",
+   "company": "Coupang",
+   "published": "2023-09-08",
+   "summary": "How Coupang’s ML Platform accelerates ML development for Coupang products By Hyun Jung Baek , Hara Ketha , Jaideep Ray , Justina Min , Mohamed Sabbah , Ronak Panchal , Seshu Adunuthula , Thimma Reddy Kalva , and Enhua Tan This post is also available in Korean . Introduction Coupang is reimagining the shopping and…",
+   "categories": [
+    "mlsys",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2b0fc23bf041",
+   "url": "https://engblog.nextdoor.com/from-pre-trained-to-fine-tuned-nextdoors-path-to-effective-embedding-applications-3a13b56d91aa",
+   "title": "From Pre-trained to Fine-tuned: Nextdoor’s Path to Effective Embedding Applications",
+   "company": "Nextdoor",
+   "published": "2023-09-07",
+   "summary": "Background The majority of ML models at Nextdoor are typically driven by a large number of features that are primarily either continuous or discrete in nature. The personalized features usually stem from historical aggregations or real-time summarization of interaction features, typically captured through logged…",
+   "categories": [
+    "recsys",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "5e36ddc1d5d0",
+   "url": "https://eng.snap.com/embedding-based-retrieval",
+   "title": "Embedding-based Retrieval with Two-Tower Models in Spotlight",
+   "company": "Snap",
+   "published": "2023-06-06",
+   "summary": "At Snap, we want to empower you to learn about the world and have fun with other Snapchatters. On Spotlight, Snap’s short-video platform, we personalize what you see based on your interests and previous watch history. This blog discusses the challenges we faced and techniques we applied for large-scale embedding-based…",
+   "categories": [
+    "recsys",
+    "search",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "f3b697b694a7",
+   "url": "https://medium.com/coupang-engineering/optimizing-the-inbound-process-with-a-machine-learning-model-2db48bbbc304",
+   "title": "Optimizing the inbound process with a machine learning model",
+   "company": "Coupang",
+   "published": "2023-03-09",
+   "summary": "How we predict the adequate number of delivery trucks needed for vendors to send their products to Coupang’s fulfillment centers By Austin Yang & JY Cho This post is also available in Korean . Coupang continuously strives to optimize the inbound logistics process. By minimizing the resources wasted while receiving…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "cf963bdde49d",
+   "url": "https://eng.snap.com/speed-up-feature-engineering",
+   "title": "Speed Up Feature Engineering for Recommendations",
+   "company": "Snap",
+   "published": "2022-09-29",
+   "summary": "At Snap, we have a strong focus on user experience and have built many ML applications to surface the right content to our users. We present Robusta: our in-house feature platform, built to streamline and accelerate ML iteration.",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "f7d7df641f7b",
+   "url": "https://eng.snap.com/synthetic-data-for-machine-learning",
+   "title": "Synthetic Data for Machine Learning",
+   "company": "Snap",
+   "published": "2022-09-01",
+   "summary": "At Snap we develop a large number of products and solutions powered by ML. Modern ML models require tons of high-quality data to be collected, labeled and processed. All these processes may frequently take a long time and lots of resources. In this post we talk about how we leverage synthetic data to boost the…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3a554a13a29b",
+   "url": "https://eng.snap.com/training-models-with-tpus",
+   "title": "Training Large-Scale Recommendation Models with TPUs",
+   "company": "Snap",
+   "published": "2022-03-28",
+   "summary": "This post describes how we leveraged Google’s Tensor Processing Units (TPU) for fast and efficient training.",
+   "categories": [
+    "recsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "0f9bfb84b259",
+   "url": "https://eng.snap.com/machine-learning-snap-ad-ranking",
+   "title": "Machine Learning for Snapchat Ad Ranking",
+   "company": "Snap",
+   "published": "2022-02-11",
+   "summary": "",
+   "categories": [
+    "search",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2d1df1c13db0",
+   "url": "https://eng.snap.com/applying_gpu_to_snap",
+   "title": "Applying GPU to Snap - Snap Engineering",
+   "company": "Snap",
+   "published": "2021-08-12",
+   "summary": "",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "892453991bc2",
+   "url": "https://eng.snap.com/gpu_transcoding_at_scale",
+   "title": "GPU Transcoding at Scale - Snap Engineering",
+   "company": "Snap",
+   "published": "2021-03-23",
+   "summary": "",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3b6cf658b90c",
+   "url": "https://eng.snap.com/device-distributed-machine-learning",
+   "title": "Device-Distributed Machine Learning - Snap Engineering",
+   "company": "Snap",
+   "published": "2020-07-08",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T10:41:35+00:00"
+  }
+ ]
+}

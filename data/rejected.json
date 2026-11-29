@@ -1,0 +1,1586 @@
+{
+ "006a53bbde64": {
+  "url": "https://engineering.zalando.com/posts/2024/07/end-to-end-test-probes-with-playwright.html",
+  "title": "End-to-end test probes with Playwright",
+  "company": "Zalando",
+  "published": "2024-07-18",
+  "summary": "Learn how we set up reliable automated end-to-end test probes for our Zalando website using Playwright",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "01d1ff1643dd": {
+  "url": "https://shopify.engineering/how-we-built-a-gamified-treadmill",
+  "title": "Run for your money: Engineering a treadmill that prints store credit",
+  "company": "Shopify",
+  "published": "2025-11-25",
+  "summary": "We combined FTMS sensors, Socket.IO, and POS UI extensions to turn a manual treadmill into a discount-printing machine.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "0258370529b0": {
+  "url": "https://tech.instacart.com/leveraging-pyfixest-for-high-cardinality-marketplace-modeling-at-instacart-3913df91a04b",
+  "title": "Leveraging PyFixest for High-Cardinality Marketplace Modeling at Instacart",
+  "company": "Instacart",
+  "published": "2026-06-29",
+  "summary": "Benjamin S. Knight Scaling Marketplace experiments requires specialized statistical techniques. We examine why standard ordinary least squares regression (OLS) becomes computationally intractable when",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "058017b4f1a9": {
+  "url": "https://eng.snap.com/inclusive_engineering_at_snap",
+  "title": "Inclusive Engineering At Snap - Snap Engineering",
+  "company": "Snap",
+  "published": "2021-05-03",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "06d76efbdcac": {
+  "url": "https://engineering.zalando.com/posts/2026/06/introducing-lightstep-uql-to-promql-translator.html",
+  "title": "Introducing Lightstep UQL to PromQL Translator",
+  "company": "Zalando",
+  "published": "2026-06-07",
+  "summary": "Automate telemetry query migration from Lightstep UQL to PromQL with this open-source Go SDK and Web UI.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "06ecd546dcf6": {
+  "url": "https://engineering.zalando.com/posts/2025/07/direct-data-sharing-using-delta-sharing.html",
+  "title": "Direct Data Sharing using Delta Sharing - Introduction: Our Journey to Empower Partners at Zalando",
+  "company": "Zalando",
+  "published": "2025-07-07",
+  "summary": "In this post, we explain how we transformed fragmented partner data sharing at Zalando by implementing Delta Sharing, evolving from a pilot solution to an organization-wide platform that enables real-",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "0714c84b2d98": {
+  "url": "https://engineering.zalando.com/posts/2024/10/building-modular-portal-with-webpack-module-federation.html",
+  "title": "Building a Modular Portal with Webpack Module Federation",
+  "company": "Zalando",
+  "published": "2024-10-16",
+  "summary": "In this post, we explore how Webpack Module Federation helped us build a scalable, modular portal. Learn how dynamic code sharing enabled independent development, how we managed shared dependencies, c",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "07337dac8ba1": {
+  "url": "https://medium.com/myntra-engineering/fact-evaluation-in-millions-scalable-rule-executor-service-921a2a19068e",
+  "title": "Fact Evaluation in Millions: Scalable Rule Executor Service",
+  "company": "Myntra",
+  "published": "2024-10-01",
+  "summary": "Overview The Rule Executor Service at Myntra stands out as a pivotal tool in the domain of rule engine. While, at a glance, one might wonder what sets it apart from the myriad of rule engines availabl",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "0867ca8a346b": {
+  "url": "https://engineeringblog.yelp.com/2026/08/migrating-a-large-flow-monorepo-to-typescript.html",
+  "title": "Migrating a Large Flow Monorepo to TypeScript",
+  "company": "Yelp",
+  "published": "2026-08-04",
+  "summary": "In early 2017, Webcore selected Flow as Yelp’s next-generation typechecker over TypeScript. At the time there was no clear frontrunner. Flow had better support for React, better performance, and a res",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "095bc48e3508": {
+  "url": "https://medium.com/myntra-engineering/revamping-myntra-app-analytics-persistence-with-kmp-and-sqlite-516751e24d63",
+  "title": "Revamping Myntra App Analytics persistence with KMP and SQLite",
+  "company": "Myntra",
+  "published": "2026-03-31",
+  "summary": "Introduction In the dynamic landscape of e-commerce, data is the bedrock of decision-making, and app stability is the foundation of user experience. At Myntra, where millions of users engage with our ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "0bd236f720ab": {
+  "url": "https://medium.com/airbnb-engineering/how-we-knew-covid-was-over-and-what-our-models-had-to-unlearn-c606b9bdb0ab",
+  "title": "How we knew COVID was over (and what our models had to unlearn)",
+  "company": "Airbnb",
+  "published": "2026-08-19",
+  "summary": "When we retrain, when we rebuild, and when we leave a model alone. By: Harrison Katz A forecast that carries weight The Forecasting Data Science team at Airbnb produces many of the forecasts the rest ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "0c80b790d70b": {
+  "url": "https://blog.flipkart.tech/high-risk-high-scale-guaranteeing-ad-budget-precision-at-1-million-events-second-cc23977796d7",
+  "title": "High-Risk, High-Scale: Guaranteeing Ad Budget Precision at 1 Million Events/Second",
+  "company": "Flipkart",
+  "published": "2026-01-22",
+  "summary": "Flipkart serves thousands of sponsored ads across various pages and with search queries. Advertisers are charged based on the impression views or clicks generated by their campaign content. In the hig",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "129f56814239": {
+  "url": "https://eng.snap.com/time_to_camera_ready",
+  "title": "Measuring ‘Time to Camera ready’ - Snap Engineering",
+  "company": "Snap",
+  "published": "2021-01-06",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "1426ffec280a": {
+  "url": "https://eng.snap.com/specs_experiences",
+  "title": "Building SPECS Experiences Faster",
+  "company": "Snap",
+  "published": "2026-08-20",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "19cfb71d7d23": {
+  "url": "https://engblog.nextdoor.com/scaling-nextdoors-datastores-part-4-c9d3d3edcd34",
+  "title": "Scaling Nextdoor’s Datastores: Part 4",
+  "company": "Nextdoor",
+  "published": "2025-03-19",
+  "summary": "In this part of the Scaling Nextdoor’s Datastores blog series, we will see how the Core-Services team at Nextdoor keeps its cache consistent with database updates and avoids stale writes to the cache.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "1a1c6119d95b": {
+  "url": "https://medium.com/myntra-engineering/enhancing-myntra-app-performance-transitioning-from-gifs-to-videos-2aa275a29c34",
+  "title": "Enhancing Myntra App performance: Transitioning from GIFs to Videos",
+  "company": "Myntra",
+  "published": "2025-08-30",
+  "summary": "Introduction In the fast-paced world of e-commerce, every millisecond and every pixel counts. At Myntra, where visual content drives discovery and engagement, we embarked on a critical mission: to rev",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "1a965f40d58d": {
+  "url": "https://medium.com/walmartglobaltech/how-bitsets-supercharged-our-backend-faster-string-overlap-checks-at-scale-412911bfc3d5",
+  "title": "How Bitsets Supercharged Our Backend: Faster String Overlap Checks at Scale",
+  "company": "Walmart",
+  "published": "2026-03-25",
+  "summary": "Introduction Ever wondered why your backend slows to a crawl when comparing massive sets of strings? Here’s how we turned a bottleneck into a lightning-fast operation using bitsets. Efficiently checki",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "1c931e7e68ae": {
+  "url": "https://engineering.zalando.com/posts/2024/06/failing-to-auto-scale-elasticsearch-in-kubernetes.html",
+  "title": "Failing to Auto Scale Elasticsearch in Kubernetes",
+  "company": "Zalando",
+  "published": "2024-06-20",
+  "summary": "A story of operational failure in large scale Elastisearch installation including the root cause analysis and mitigations that followed",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "1cac732689ea": {
+  "url": "https://medium.com/walmartglobaltech/shub-stealers-fake-crypto-apps-d5e2a65618b7",
+  "title": "Shub Stealers Fake Crypto Apps",
+  "company": "Walmart",
+  "published": "2026-04-06",
+  "summary": "By: Jason Reaves Shub Stealer[1] which looks very similar to MacSync also leveraged the same obfuscator on their shellscript[2] that is very popular lately. Shell script: fd674425d3fc0d95bbc90dcd598ea",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "20ef78abf6fb": {
+  "url": "https://eng.lyft.com/beyond-test-cards-a-fake-payment-provider-for-testing-at-scale-c69dddadb115",
+  "title": "Beyond Test Cards: A Fake Payment Provider for Testing at Scale",
+  "company": "Lyft",
+  "published": "2026-11-10",
+  "summary": "Image generated with Google Gemini, 2026 Written by Savelii Kolesnikov , Jay Patel , and Ivanna Sivak Background Lyft processes billions in payments annually, and that volume continues to grow. Agenti",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2184b7710231": {
+  "url": "https://engineering.zalando.com/posts/2024/04/enhancing-distributed-system-load-shedding-with-tcp-congestion-control-algorithm.html",
+  "title": "Enhancing Distributed System Load Shedding with TCP Congestion Control Algorithm",
+  "company": "Zalando",
+  "published": "2024-04-22",
+  "summary": "Load shedding is a common problem in event driven systems. But even more problematic when that load needs to be prioritized according to different priorities. Here we present how we solved this proble",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "22fa24cf4852": {
+  "url": "https://www.etsy.com/codeascraft/behind-the-scenes---a-glimpse-to-tax-calculations",
+  "title": "Behind the Scenes - A Glimpse into Tax Calculations",
+  "company": "Etsy",
+  "published": "2025-03-29",
+  "summary": "In the past, sellers were responsible for managing and fulfilling their own tax obligations. However, more and more jurisdictions are now requiring marketplaces such as Etsy to collect the tax from bu",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2315ec4bdad8": {
+  "url": "https://medium.com/walmartglobaltech/from-single-instance-to-split-brain-a-database-scaling-journey-8b6a27a65023",
+  "title": "From Single Instance to Split-Brain: A Database Scaling Journey",
+  "company": "Walmart",
+  "published": "2026-03-31",
+  "summary": "I used to think adding a ‘Read Replica’ was a magic button for scaling applications. I was wrong. While splitting read and write traffic is a standard system design pattern, implementing it introduces",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "23438f421351": {
+  "url": "https://www.etsy.com/codeascraft/adopting-jetpack-compose-for-etsy39s-android-app",
+  "title": "Adopting Jetpack Compose for Etsy’s Android App",
+  "company": "Etsy",
+  "published": "2025-01-28",
+  "summary": "One of our Guiding Principles at Etsy is that we “commit to our craft.” This means that we have a culture of learning, in which we’re constantly looking for opportunities to improve and learn, adopt i",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "249074b560fc": {
+  "url": "https://www.etsy.com/codeascraft/search-prefetching-performance",
+  "title": "Improving performance by prefetching product pages from Etsy Search",
+  "company": "Etsy",
+  "published": "2025-10-29",
+  "summary": "Rarely are there opportunities for big, bold, game-changing improvements in web performance. The Speculation Rules API (SRA) is a recent browser development that offers just such an opportunity. This ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "25674f03a762": {
+  "url": "https://eng.snap.com/differential-privacy-at-snap",
+  "title": "Differential Privacy at Snapchat",
+  "company": "Snap",
+  "published": "2022-12-15",
+  "summary": "At Snap, privacy is a central part of our product philosophy. We want Snapchatters to feel safe and secure interacting with their friends and exploring the world around them without worrying about the",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "269d6ba0a86d": {
+  "url": "https://eng.snap.com/code_search",
+  "title": "Code Search: How Agents search across Snap’s codebase",
+  "company": "Snap",
+  "published": "2026-07-01",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2852e4f93728": {
+  "url": "https://engineering.zalando.com/posts/2024/07/custom-navigational-transitions-ios.html",
+  "title": "Custom Navigational Transitions in iOS",
+  "company": "Zalando",
+  "published": "2024-07-03",
+  "summary": "Explores how our iOS App incorporates custom navigation in a backend-driven UI",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "29ed646d0f30": {
+  "url": "https://engineering.zalando.com/posts/2025/12/contributing-to-debezium.html",
+  "title": "Contributing to Debezium: Fixing Logical Replication at Scale",
+  "company": "Zalando",
+  "published": "2025-12-18",
+  "summary": "How we contributed two features to Debezium to solve WAL growth and enable safer logical replication for our event streaming infrastructure",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2a8881dbb81f": {
+  "url": "https://shopify.engineering/catalog-clustering-part-ii",
+  "title": "Cross-store product clustering across millions of stores",
+  "company": "Shopify",
+  "published": "2026-10-20",
+  "summary": "How we group product listings across millions of stores using tiered matching models, graph partitioning, and learned cluster merge decisions.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2ce6a9cdc209": {
+  "url": "https://eng.snap.com/shipping_two_apps_in_one_android",
+  "title": "Shipping Two Apps in One on Android - Snap Engineering",
+  "company": "Snap",
+  "published": "2020-07-27",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2e9466244efb": {
+  "url": "https://engineering.zalando.com/posts/2024/04/enhancing-the-mock-server-a-ui-approach.html",
+  "title": "Enhancing the Mock Server: A User Interface Approach",
+  "company": "Zalando",
+  "published": "2024-04-24",
+  "summary": "A summary of our experience using a mock server library in our frontend React application and how we leveraged a custom UI implementation to further enhance its flexibility during initial feature deve",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2fc9ce759279": {
+  "url": "https://eng.snap.com/performance_as_a_feature",
+  "title": "Performance as a Core Product Feature",
+  "company": "Snap",
+  "published": "2026-03-19",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "301f70903993": {
+  "url": "https://shopify.engineering/fine-tuning-agent-shopify-flow",
+  "title": "Flow generation through natural language: An agentic modeling approach",
+  "company": "Shopify",
+  "published": "2026-04-22",
+  "summary": "We fine-tuned Qwen3-32B into a tool-calling agent that generates Flow automations from natural language—faster, cheaper, and more accurate than the frontier model it replaced, with a weekly retraining",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "305a682245cf": {
+  "url": "https://shopify.engineering/webgpu-skia-web-graphics",
+  "title": "The Future of React Native Graphics: WebGPU, Skia, and Beyond",
+  "company": "Shopify",
+  "published": "2025-06-20",
+  "summary": "WebGPU is revolutionizing React Native graphics by enabling a unified backend architecture, leveraging web ecosystem giants like Three.js for 3D experiences, and facilitating general-purpose GPU compu",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "32e39b564806": {
+  "url": "https://medium.com/myntra-engineering/load-testing-without-touching-production-header-based-routing-with-linkerd-4d0442c27a73",
+  "title": "Load Testing Without Touching Production: Header-Based Routing with Linkerd",
+  "company": "Myntra",
+  "published": "2026-11-02",
+  "summary": "How we built a parallel load-test environment for 700+ independently-owned microservices, without standing up a second cluster This is the deep dive into our routing internals. If you haven’t read the",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "33d5b8d69ad4": {
+  "url": "https://www.etsy.com/codeascraft/unlocking-faster-insights-with-experimenter-defined-segmentations",
+  "title": "Unlocking Faster Insights with Experimenter-Defined Segmentations",
+  "company": "Etsy",
+  "published": "2025-10-08",
+  "summary": "Imagine you have a fabulous idea to drive more sales on Etsy by giving out free ice cream with every purchase. How would you know if it will actually work? One way to test this out is to run an experi",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "34ae62eaaa8e": {
+  "url": "https://eng.snap.com/kindness-in-engineering",
+  "title": "Kindness in engineering - Snap Engineering",
+  "company": "Snap",
+  "published": "2020-05-20",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "34f69fb1d4ef": {
+  "url": "https://medium.com/coupang-engineering/coupang-rocket-deliverys-spatial-index-based-delivery-management-system-26940eaaee63",
+  "title": "Coupang Rocket Delivery’s spatial index-based delivery management system",
+  "company": "Coupang",
+  "published": "2023-04-17",
+  "summary": "Our initiative to visualize delivery areas for an optimized and intuitive delivery system By Geo J Son & Sam HS Jeon This post is also available in Korean . Coupang’s Rocket Delivery service is the mo",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "35aa72680a0f": {
+  "url": "https://shopify.engineering/ucp",
+  "title": "Building the Universal Commerce Protocol",
+  "company": "Shopify",
+  "published": "2026-01-11",
+  "summary": "We built UCP to power agentic commerce. Here's the architecture behind it.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "3933c5090649": {
+  "url": "https://medium.com/walmartglobaltech/building-scalable-real-time-live-streaming-systems-9be510b75566",
+  "title": "Building Scalable Real-Time Live Streaming Systems",
+  "company": "Walmart",
+  "published": "2026-09-30",
+  "summary": "Synchronizing Video, Audio, Whiteboard Events, and Distributed Backends at Scale What happens when thousands of students join a live classroom, rewind a lecture by 30 seconds, and still expect the tea",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "3c7967e26e9e": {
+  "url": "https://engineering.zalando.com/posts/2025/01/automated-json-web-key-rotation.html",
+  "title": "JSON Web Keys (JWK): Rotating Cryptographic Keys at Zalando",
+  "company": "Zalando",
+  "published": "2025-01-20",
+  "summary": "Secret rotation is a vital security measure in many contexts. Learn how we automate this process using JSON Web Keys (JWKs) to enhance the security of our customer identity provider.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "3d57d8e08bba": {
+  "url": "https://engineering.zalando.com/posts/2024/01/tale-of-metadpata-the-revenge-of-the-supertools.html",
+  "title": "Tale of 'metadpata': the revenge of the supertools",
+  "company": "Zalando",
+  "published": "2024-01-22",
+  "summary": "One day in November 2022, we brought down our shop with a single character. This post recaps on the lessons we learned from this incident.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "3e07d9aae6f7": {
+  "url": "https://medium.com/airbnb-engineering/beyond-synthetic-testing-capturing-and-replaying-real-database-workloads-at-airbnb-cea7ee9b1ab2",
+  "title": "Beyond synthetic testing: Capturing and replaying real database workloads at Airbnb",
+  "company": "Airbnb",
+  "published": "2026-10-06",
+  "summary": "How we capture real production database traffic at Airbnb and replay it offline to load-test, plan capacity, and de-risk upgrades. By: Zuofei Wang , Erluo Li Introduction At Airbnb, MySQL-compatible d",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "3ea1f516af27": {
+  "url": "https://engineeringblog.yelp.com/2026/05/partition-access-visualizations.html",
+  "title": "How Partition Access Visualizations Reduced our Data Lake S3 Cost by 33%",
+  "company": "Yelp",
+  "published": "2026-05-21",
+  "summary": "Introduction In large analytics environments, data teams often struggle to answer deceptively simple questions, like who their stakeholders are and how their data is being used. At Yelp, we address th",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "3f453d9910c0": {
+  "url": "https://shopify.engineering/reflex",
+  "title": "Reflex: an architecture for building mobile apps with agents",
+  "company": "Shopify",
+  "published": "2026-11-05",
+  "summary": "Our architecture lets agents test mobile app behavior without an emulator and use one test suite to keep iOS and Android in sync.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "4249d780148e": {
+  "url": "https://shopify.engineering/shop-app-migration",
+  "title": "Migrating Shop app from React Native to native",
+  "company": "Shopify",
+  "published": "2026-09-10",
+  "summary": "We migrated the Shop app from React Native to Swift and Kotlin. Assisted by AI, the team was able to go from a proof of concept to a fully rebuilt native app published in the app stores in just 12 wee",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "43e910327415": {
+  "url": "https://engineering.zalando.com/posts/2026/06/client-side-load-balancing.html",
+  "title": "Client-Side Load Balancing at a Million Requests Per Second",
+  "company": "Zalando",
+  "published": "2026-06-22",
+  "summary": "How we built an in-process client-side load balancer for a million requests per second of internal fan-out traffic, what we layered on top (N-ring fade-in, occupancy-based bounded load, and AZ-aware r",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "442e4a3dc22c": {
+  "url": "https://blog.flipkart.tech/re-architecting-flipkarts-rate-card-engine-the-journey-to-building-a-high-scale-generic-rate-a27ba57d4087",
+  "title": "Re-architecting Flipkart’s Rate Card Engine: The Journey to Building a High-Scale, Generic Rate…",
+  "company": "Flipkart",
+  "published": "2026-02-24",
+  "summary": "Re-architecting Flipkart’s Rate Card Engine: The Journey to Building a High-Scale, Generic Rate Card Platform Introduction In the hyper-competitive world of e-commerce every cent matters. How marketpl",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "4499b9a1aac6": {
+  "url": "https://engineering.grab.com/shared-merchant-data-service",
+  "title": "How a shared merchant data service can degrade gracefully",
+  "company": "Grab",
+  "published": "2026-11-18",
+  "summary": "Introduction When a cache becomes unreliable, a shared read service can struggle in ways that spread to the systems that depend on it. We saw this pattern in our merchant data service (MDS). Cache rea",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "461b105148dc": {
+  "url": "https://medium.com/pinterest-engineering/partition-finalization-in-pinterests-next-generation-db-ingestion-framework-4c7da6e4cc8f",
+  "title": "Partition Finalization in Pinterest’s Next-Generation DB Ingestion Framework",
+  "company": "Pinterest",
+  "published": "2026-09-25",
+  "summary": "Qianrui Zhang | Sr Software Engineer, Logging Platform Kanchi Masalia | Software Engineer II, Stream Processing Platform Liang Mou | Sr Staff Software Engineer, Logging Platform Yi Pan | Principal Eng",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "46786ec487e5": {
+  "url": "https://engblog.nextdoor.com/tracing-cache-inconsistencies-to-their-root-cause-8f9c7f4a00e7",
+  "title": "Tracing Cache Inconsistencies to Their Root Cause",
+  "company": "Nextdoor",
+  "published": "2026-11-23",
+  "summary": "How Nextdoor added verification keys to its Valkey cache so every inconsistency with Postgres comes with a root cause, and the bugs they uncovered Keeping a cache consistent is only half the problem. ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "47b5653f0d3c": {
+  "url": "https://engineeringblog.yelp.com/2026/08/building-menu-vision-real-time-dish-recognition.html",
+  "title": "Building Menu Vision: Real-Time Dish Recognition",
+  "company": "Yelp",
+  "published": "2026-08-20",
+  "summary": "Menus aren’t just lists, they’re a window into a restaurant’s unique offerings, specialties, and personality, shaping where and what we choose to eat. But here’s the challenge: reading “Kung Pao Chick",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "482ec4572790": {
+  "url": "https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces",
+  "title": "Testing cookie behavior across hundreds of web surfaces with our in-house auditor",
+  "company": "Dropbox",
+  "published": "2026-08-31",
+  "summary": "Our cookie auditor acts like a privacy-conscious user by visiting web pages and checking that they only load cookies consistent with that user’s preferences.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "497306ca805c": {
+  "url": "https://shopify.engineering/open-model-task-experts",
+  "title": "How Shopify turns open models into task experts",
+  "company": "Shopify",
+  "published": "2026-10-21",
+  "summary": "Sidekick’s frontier model hands its most token-heavy work to open models that Shopify post-trains and serves itself. Here’s the loop we use to build them, and where NVIDIA’s models, software, and GPUs",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "4afce38d4bf0": {
+  "url": "https://eng.snap.com/ar-enabled-catalogs",
+  "title": "AR-Enabled Catalog",
+  "company": "Snap",
+  "published": "2022-11-11",
+  "summary": "Behind the lens: How supplemental feeds help advertisers bring the AR experience to Snap ads and reach millions of Snapchatters.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "4bd00b1d57ad": {
+  "url": "https://eng.snap.com/specs_gnss",
+  "title": "GNSS Tracking for Specs",
+  "company": "Snap",
+  "published": "2026-07-10",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5071b22b4f57": {
+  "url": "https://eng.lyft.com/from-day-1-to-production-building-lyfts-analytics-rides-intelligence-assistant-as-onboarding-5c5643c192d9",
+  "title": "From Day 1 to Production: Building Lyft’s Analytics & Rides Intelligence Assistant as Onboarding…",
+  "company": "Lyft",
+  "published": "2026-07-09",
+  "summary": "From Day 1 to Production: Building Lyft’s Analytics & Rides Intelligence Assistant as Onboarding Project Written by Sagar Baronia at Lyft. A Different Kind of Day One Most onboarding journeys follow a",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "51307d89ac19": {
+  "url": "https://www.etsy.com/codeascraft/efficient-visual-representation-learning-and-evaluation",
+  "title": "Efficient Visual Representation Learning And Evaluation",
+  "company": "Etsy",
+  "published": "2024-06-07",
+  "summary": "Etsy features a diverse marketplace of unique handmade and vintage items. It’s a visually diverse marketplace as well, and computer vision has become increasingly important to Etsy as a way of enhanci",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "544d566e99b0": {
+  "url": "https://eng.snap.com/ds_agent",
+  "title": "Page",
+  "company": "Snap",
+  "published": "2026-09-10",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "558d38336d55": {
+  "url": "https://eng.snap.com/spatial_interaction",
+  "title": "Building the Spatial Interaction and Interface Frameworks for Specs",
+  "company": "Snap",
+  "published": "2026-03-13",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "565c049e326d": {
+  "url": "https://engineering.atspotify.com/2026/10/introducing-spotify-technology-proven-at-spotify-now-yours",
+  "title": "Introducing: Spotify Technology. Proven at Spotify, now yours.",
+  "company": "Spotify",
+  "published": "2026-10-08",
+  "summary": "Introducing Spotify Technology. The post Introducing: Spotify Technology. Proven at Spotify, now yours. appeared first on Spotify Engineering .",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "56ca8429bd9a": {
+  "url": "https://shopify.engineering/shopgym",
+  "title": "ShopGym: Realistic, reproducible sandboxes for shopping agents",
+  "company": "Shopify",
+  "published": "2026-10-01",
+  "summary": "ShopGym creates realistic online stores and generates shopping tasks based on each store’s products and features. Developers can then repeatedly test shopping agents under consistent conditions.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5756a8cdc1f5": {
+  "url": "https://eng.lyft.com/how-we-built-a-smarter-pickup-experience-for-gated-communities-47416e9df029",
+  "title": "How We Built a Smarter Pickup Experience for Gated Communities",
+  "company": "Lyft",
+  "published": "2026-04-23",
+  "summary": "If you live in a gated community, you’ve been there: You request a ride from your apartment complex, expect your driver to come to you as usual, and then — your driver’s car icon just stops right at t",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "585cdbca5b7f": {
+  "url": "https://medium.com/myntra-engineering/how-we-load-test-700-independently-owned-services-without-touching-production-5a48f6bf89ce",
+  "title": "How We Load-Test 700+ Independently-Owned Services Without Touching Production",
+  "company": "Myntra",
+  "published": "2026-11-02",
+  "summary": "The problem with testing at scale, the routing trick that solved it, and the UI that made it something any team could use on their own At Myntra, reliability on a sale day is the priority. When marque",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "595ff48e0e16": {
+  "url": "https://eng.snap.com/values",
+  "title": "Values - Snap Engineering",
+  "company": "Snap",
+  "published": "2021-11-28",
+  "summary": "Our Snap Engineering Values are a reflection of what we believe in and how we work to achieve that, and we reward people who reflect our values.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "596a2bddabf6": {
+  "url": "https://engineering.zalando.com/posts/2026/08/agentic-engineering-at-zalando-a-snapshot.html",
+  "title": "Agentic Engineering at Zalando: a snapshot",
+  "company": "Zalando",
+  "published": "2026-08-13",
+  "summary": "We look back at our journey of agentic engineering at Zalando, sharing our learnings and approaches that worked well for us in the past 2.5 years.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "59702752c3e7": {
+  "url": "https://eng.snap.com/life-with-ar-landmarkers",
+  "title": "Bringing Locations to Life with AR",
+  "company": "Snap",
+  "published": "2022-03-31",
+  "summary": "Earlier this month, we launched a new feature called Custom Landmarkers in Lens Studio, which lets AR creators and developers anchor Lenses to local places they care about – from statues to storefront",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5ab23a0884bd": {
+  "url": "https://medium.com/walmartglobaltech/from-build-to-adoption-a-playbook-for-driving-platform-migration-a4a36709827f",
+  "title": "From Build to Adoption: A Playbook for Driving Platform Migration",
+  "company": "Walmart",
+  "published": "2026-06-02",
+  "summary": "What 18 months of building an internal platform — and driving tenant adoption — have taught me. The common mistakes, and six phases for doing it right. The strange quiet after launch Six months after ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5b6b264d7d4e": {
+  "url": "https://engineering.zalando.com/posts/2024/07/nodejs-tale-worker-threads.html",
+  "title": "Node.js and the tale of worker threads",
+  "company": "Zalando",
+  "published": "2024-07-24",
+  "summary": "Join me on a Friday night on-call investigation into a rogue Node.js service.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5b911a899ae1": {
+  "url": "https://engineeringblog.yelp.com/2026/07/migrating-to-graphql-codegen.html",
+  "title": "Migrating from Apollo Tooling to GraphQL Codegen at Yelp",
+  "company": "Yelp",
+  "published": "2026-07-16",
+  "summary": "Introduction At Yelp, we rely heavily on GraphQL and Apollo for data loading in our frontend React monorepo. When a developer writes a GraphQL query or mutation inside a React component, the shape of ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5c0888afd91b": {
+  "url": "https://engineering.zalando.com/posts/2025/10/accelerating-mobile-app-development-at-zalando-with-rendering-engine-and-react-native.html",
+  "title": "Accelerating Mobile App development at Zalando with Rendering Engine and React Native",
+  "company": "Zalando",
+  "published": "2025-10-02",
+  "summary": "We present how we combined our internal React-based UI composition framework Rendering Engine with React Native in a brownfield integration approach that enables us to gradually modernise our mobile a",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5c4b417b27b9": {
+  "url": "https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90",
+  "title": "Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes",
+  "company": "Netflix",
+  "published": "2026-10-23",
+  "summary": "By Roberto Perez Alcolea , Java Platform Team Quasar connects a proposed API change with observed references in consumer repositories, giving the producer evidence for a release decision At Netflix, s",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5c8111cc4482": {
+  "url": "https://medium.com/coupang-engineering/%EC%BF%A0%ED%8C%A1-scm-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B4%EA%B3%A0-%ED%99%95%EC%9E%A5-%EA%B0%80%EB%8A%A5%ED%95%9C-low-code-no-code-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EA%B0%9C%EB%B0%9C-7d997644d14",
+  "title": "쿠팡 SCM 워크플로우: 효율적이고 확장 가능한 low-code, no-code 플랫폼 개발",
+  "company": "Coupang",
+  "published": "2022-12-12",
+  "summary": "개발자, 비개발자 모두 쉽게 사용할 수 있는 데이터 구축 및 서비스 엔지니어링 플랫폼에 대하여 By Ryan Donghyun Jin ( @atinjin ) 본 포스트는 영문 으로도 제공됩니다. SCM(Supply Chain Management)은 상품 공급자, 운송 업체, 배송 서비스, 제품 등으로 이루어진 복잡한 네트워크를 데이터 흐름에 기반해 관리합니다",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5e2f4cbbb58b": {
+  "url": "https://shopify.engineering/flashlist-v2",
+  "title": "FlashList v2: A ground-up rewrite for React Native's New Architecture",
+  "company": "Shopify",
+  "published": "2025-07-31",
+  "summary": "FlashList v2 is a complete rewrite, delivering faster load times, improved scrolling performance, and precise rendering without requiring item size estimates. It powers thousands of lists in the Shopi",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5f4704447d03": {
+  "url": "https://engineering.grab.com/replaying-merged-changes-knowledge-base-coding-agents-better",
+  "title": "Replaying merged changes: how we test whether a knowledge base makes coding agents better",
+  "company": "Grab",
+  "published": "2026-11-23",
+  "summary": "Introduction Every session, you get a new teammate: a coding agent. It reads code faster than you and has seen more of it than your whole team put together. What it does not have is any memory of how ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5fb7f6834c31": {
+  "url": "https://shopify.engineering/2025-bfcm-live-globe",
+  "title": "Behind the build: 2025's BFCM globe in a pinball machine 🌎🕹️",
+  "company": "Shopify",
+  "published": "2025-12-03",
+  "summary": "Real-time merchant sales rendered on our globe, Easter eggs galore, and a pinball machine because... why not?",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5fbd181fed78": {
+  "url": "https://engineering.zalando.com/posts/2024/12/open-policy-agent-in-skipper-ingress.html",
+  "title": "Open Policy Agent in Skipper Ingress",
+  "company": "Zalando",
+  "published": "2024-12-05",
+  "summary": "Zalando has integrated Open Policy Agent (OPA) into Skipper, our open-source Ingress controller, to provide Authorization as a Service. It aims to simplify the developer experience and provides observ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "62425ac8cea2": {
+  "url": "https://eng.lyft.com/refreshing-the-travel-time-map-behind-lyfts-marketplace-rebuilding-neighborhood-reachability-5be3efbc82ea",
+  "title": "Refreshing the Travel-Time Map Behind Lyft’s Marketplace: Rebuilding Neighborhood Reachability…",
+  "company": "Lyft",
+  "published": "2026-09-10",
+  "summary": "Refreshing the Travel-Time Map Behind Lyft’s Marketplace: Rebuilding Neighborhood Reachability Signals Every time Lyft calculates pricing to balance a market, nudges a driver toward an under-served po",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "6334b4f0dff9": {
+  "url": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac",
+  "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
+  "company": "Meta",
+  "published": "2026-11-13",
+  "summary": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon. [...] Read More... The post Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "65095ee53480": {
+  "url": "https://www.etsy.com/codeascraft/macrame-untangling-the-knot-on-the-android-listing-screen",
+  "title": "Macramé: Untangling the Knot on the Etsy Android Listing Screen",
+  "company": "Etsy",
+  "published": "2024-03-18",
+  "summary": "Easily the most important and complex screen in the Buy on Etsy Android app is the listing screen, where all key information about an item for sale in the Etsy marketplace is displayed to buyers. Far ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "65453a32a1fd": {
+  "url": "https://medium.com/airbnb-engineering/flexible-authentication-reimagining-authentication-for-millions-of-users-at-airbnb-3a8a4c917137",
+  "title": "Flexible Authentication: Reimagining authentication for millions of users at Airbnb",
+  "company": "Airbnb",
+  "published": "2026-08-12",
+  "summary": "Rebuilding login and signup surfaced product insights, not just technical challenges. Here’s how we designed Flexible Authentication at the intersection of product intuition and technical architecture",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "6606587d7340": {
+  "url": "https://eng.snap.com/quic-at-snap",
+  "title": "QUIC at Snapchat - Snap Engineering",
+  "company": "Snap",
+  "published": "2021-06-24",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "6669889c8ef1": {
+  "url": "https://blog.flipkart.tech/plugging-node-js-memory-leaks-optimisation-insights-aa023114035a",
+  "title": "Plugging Node.js Memory Leaks: Optimisation Insights",
+  "company": "Flipkart",
+  "published": "2026-02-25",
+  "summary": "Brand Self Serve (BSS) is a core web application within Flipkart( https://advertising.flipkart.com/ ), designed for advertisers (Brands and Sellers) to create and manage advertisements in multiple for",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "6d1bafd63381": {
+  "url": "https://engineering.grab.com/app-stability-at-scale-with-a-layered-defense",
+  "title": "App stability at scale with a layered defense",
+  "company": "Grab",
+  "published": "2026-10-21",
+  "summary": "Introduction Artificial intelligence (AI) coding assistants have changed how fast we can ship. They have not changed how mobile users experience a crash. That gap is the pressure every mobile stabilit",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7028f0740bab": {
+  "url": "https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49",
+  "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
+  "company": "Netflix",
+  "published": "2026-10-26",
+  "summary": "Serdar Cellat , Yuchen Xie , Bernadette Marcu , Blaid Burgess , Cody Jarrett , Carlos Pereira , Qing Shi , Samuel Carvajal , Manuel Pamplona , Dorothy Jung , Feiko Ritsema , Benjamin Klein , Alex Woo ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7105bd563d9c": {
+  "url": "https://engineering.zalando.com/posts/2024/01/paper-warehouse-order-batching.html",
+  "title": "Paper Announcement: Joint Order Selection, Allocation, Batching and Picking for Large Scale Warehouses",
+  "company": "Zalando",
+  "published": "2024-01-28",
+  "summary": "Sharing our latest research paper on warehouse order batching.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7992ba3c6b38": {
+  "url": "https://engineering.zalando.com/posts/2024/05/appcraft.html",
+  "title": "Transitioning to Appcraft: Evolution of Zalando’s server-driven UI framework",
+  "company": "Zalando",
+  "published": "2024-05-15",
+  "summary": "This article outlines our server-driven UI framework utilised for mobile applications and delves into the reasons for retiring its predecessor.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7a0a28d4148b": {
+  "url": "https://eng.snap.com/snap_tool_kit",
+  "title": "A Developer Ecosystem for Snapchat - Snap Engineering",
+  "company": "Snap",
+  "published": "2021-02-03",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7bc111d5149e": {
+  "url": "https://eng.snap.com/improving_djinni",
+  "title": "Improving Djinni - Snap Engineering",
+  "company": "Snap",
+  "published": "2021-09-30",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7c33ad630ff8": {
+  "url": "https://eng.snap.com/cross_platform_messaging_experience",
+  "title": "Building a Cross-Platform Mobile Messaging Experience",
+  "company": "Snap",
+  "published": "2021-12-17",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7c49e17bfc10": {
+  "url": "https://eng.snap.com/eyeconnect",
+  "title": "Spectacles - EyeConnect",
+  "company": "Snap",
+  "published": "2026-01-27",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7eeb1aa3b733": {
+  "url": "https://eng.snap.com/build_a_reliable_system_in_a_microservices_world_at_snap",
+  "title": "Build a Reliable System in a Microservices World at Snap - Snap Engineering",
+  "company": "Snap",
+  "published": "2021-07-16",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "7ef61f2efe25": {
+  "url": "https://shopify.engineering/scaling-inventory-reservations",
+  "title": "We replaced Redis with MySQL for inventory reservations—and it scaled",
+  "company": "Shopify",
+  "published": "2026-05-12",
+  "summary": "How we used SKIP LOCKED, composite primary keys, and connection visibility to hit our scale targets.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "8093b840af37": {
+  "url": "https://engineering.zalando.com/posts/2025/12/we-hacked-ourselves-so-you-dont-have-to.html",
+  "title": "The Day Our Own Queries DoS’ed Us: Inside Zalando Search",
+  "company": "Zalando",
+  "published": "2025-12-16",
+  "summary": "Once upon a time, during a normal Sunday, our team ran into an unexpected challenge: an Elasticsearch cluster that suddenly became sluggish and unresponsive due to a self-inflicted Denial of Service (",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "830ca4565236": {
+  "url": "https://engineering.zalando.com/posts/2024/02/twelve-golden-signals-to-discover-anomalies-and-performance-issues-on-aws-rds.html",
+  "title": "12 Golden Signals To Discover Anomalies And Performance Issues on Your AWS RDS Fleet",
+  "company": "Zalando",
+  "published": "2024-02-19",
+  "summary": "Automate anomaly detection for AWS RDS at scale.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "835475c88169": {
+  "url": "https://engineering.zalando.com/posts/2024/07/opentelemetry-for-javascript-observability-at-zalando.html",
+  "title": "OpenTelemetry for JavaScript Observability at Zalando",
+  "company": "Zalando",
+  "published": "2024-07-28",
+  "summary": "How Zalando improved observability for Node.js and web applications using OpenTelemetry",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "8398cd7b3d0e": {
+  "url": "https://medium.com/coupang-engineering/cloud-expenditure-optimization-for-cost-efficiency-44e9bea3d91b",
+  "title": "Cloud expenditure optimization for cost efficiency",
+  "company": "Coupang",
+  "published": "2023-03-21",
+  "summary": "The roadmap and execution for cutting down cloud spending across Coupang engineering organizations By Luke Travers & Amit Arora This post is also available in Korean . In this post, we share how the f",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "84bd0b15293f": {
+  "url": "https://engineeringblog.yelp.com/2026/05/optimizing-our-build-times-by-migrating-from-webpack-to-rspack.html",
+  "title": "Optimizing Our Build Times by Migrating from Webpack to Rspack",
+  "company": "Yelp",
+  "published": "2026-05-20",
+  "summary": "Over the years, Webpack has remained the bundler of choice for many JS projects, including here at Yelp. While it has served us well, its speed has increasingly become a bottleneck as our monorepo con",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "8534c0b8eaa5": {
+  "url": "https://eng.snap.com/sema",
+  "title": "SEMA: Letting an Agent Run the Slow Ends of the Model-Improvement Loop",
+  "company": "Snap",
+  "published": "2026-11-10",
+  "summary": "SEMA, a self-evolving multi-agent system, decides which ideas Snap’s ads-ranking models should try next and proves them in live experiments, cutting active engineer time per model iteration by 21×.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "87e1567840f2": {
+  "url": "https://engineering.zalando.com/posts/2026/01/running-an-engineering-papers-reading-guild-at-zalando.html",
+  "title": "Running an Engineering Papers Reading Guild at Zalando",
+  "company": "Zalando",
+  "published": "2026-01-28",
+  "summary": "In September 2024, we started an Engineering Papers guild at Zalando to read and discuss research papers together. A year later, we reflect on our journey and share insights on organising and evolving",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "88570325b59f": {
+  "url": "https://dropbox.tech/developers/new-dropbox-api-documentation",
+  "title": "Introducing our new Dropbox API documentation",
+  "company": "Dropbox",
+  "published": "2026-09-21",
+  "summary": "Learn about the newly launched version of the Dropbox API documentation and its modern design and features.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "8c226614553c": {
+  "url": "https://medium.com/expedia-group-tech/beyond-the-prompt-engineering-the-loop-for-software-change-at-scale-9ac26e3b2706",
+  "title": "Beyond the Prompt: Engineering the Loop for Software Change at Scale",
+  "company": "Expedia",
+  "published": "2026-10-27",
+  "summary": "Expedia Group Technology — Engineering How Expedia Group compressed an estimated two years of iOS modularization into about three months while shipping weekly Photo by Queensland, Australia on Unsplas",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "8cc7b4343aff": {
+  "url": "https://engblog.nextdoor.com/securing-diversity-in-cybersecurity-6aa83dafb850",
+  "title": "Securing Diversity in Cybersecurity",
+  "company": "Nextdoor",
+  "published": "2023-05-02",
+  "summary": "Panelists from Left to Right: Ronit Polak (Moderator), Kathy Wang* , Lea Kissner, Rupa Parameswaran, Olivia Rose, Jameeka Green Aaron *Correction: Kathy Wang is the former, not current CISO of Discord",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "8f279d887784": {
+  "url": "https://blog.flipkart.tech/beyond-the-context-window-a-new-approach-to-summarizing-big-data-44b306a9608a",
+  "title": "Beyond the Context Window: A New Approach to Summarizing Big Data",
+  "company": "Flipkart",
+  "published": "2025-12-04",
+  "summary": "Image Source: Google Nano Banana TL;DR LLMs struggle to summarize the thousands of reviews for a single product because of context window limits and conflicting opinions. The proposed solution, XL-OPS",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "9007a7d049a4": {
+  "url": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf",
+  "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
+  "company": "Netflix",
+  "published": "2026-10-16",
+  "summary": "Prasanna Vijayanathan , Renzo Sanchez-Silva When Jake Paul and Mike Tyson stepped into the ring in November 2024, we delivered the fight to roughly 65 million concurrent streams. On an ordinary day ou",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "919da8476912": {
+  "url": "https://shopify.engineering/mcp-ui-breaking-the-text-wall",
+  "title": "MCP UI: Breaking the text wall with interactive components",
+  "company": "Shopify",
+  "published": "2025-08-05",
+  "summary": "MCP UI extends the Model Context Protocol to enable AI agents to return fully interactive UI components. It solves the critical challenge that commerce experiences require visual and interactive eleme",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "93cdb1652837": {
+  "url": "https://eng.snap.com/snap-video-compression",
+  "title": "Snap Video Compression",
+  "company": "Snap",
+  "published": "2022-06-30",
+  "summary": "Compression is broadly used across web and mobile applications, and Snap is no exception. Video compression is one of the core technical considerations at Snap. It enables our users to share and enjoy",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "95138510b585": {
+  "url": "https://eng.snap.com/gaussian_splatting",
+  "title": "Bringing Real People into Your World: Animated Gaussian Splatting on Specs AR Glasses",
+  "company": "Snap",
+  "published": "2026-11-18",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "965233e5efc6": {
+  "url": "https://engineering.zalando.com/posts/2023/11/migrating-from-elasticsearch-7-to-8-learnings.html",
+  "title": "Migrating From Elasticsearch 7.17 to Elasticsearch 8.x: Pitfalls and Learnings",
+  "company": "Zalando",
+  "published": "2023-11-19",
+  "summary": "With Elasticsearch, moving from one major version to another is a big jump. Usually, it is updated in gradual increments, minor to minor version. It is difficult to make a big move. There's no officia",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "974a460aa5ba": {
+  "url": "https://engineering.zalando.com/posts/2026/04/skipper-validating-admission-webhook.html",
+  "title": "Rejecting Invalid Ingress Routes at Apply Time",
+  "company": "Zalando",
+  "published": "2026-04-08",
+  "summary": "How Zalando used Skipper as a validating admission webhook to reject invalid filters and predicates at apply time, and what it took to make that safe on the Kubernetes control-plane path.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "9b42f7696976": {
+  "url": "https://engineering.zalando.com/posts/2023/11/mastering-testing-efficiency-in-spring-boot-optimization-strategies-and-best-practices.html",
+  "title": "Mastering Testing Efficiency in Spring Boot: Optimization Strategies and Best Practices",
+  "company": "Zalando",
+  "published": "2023-11-13",
+  "summary": "Unlock the secrets to supercharging your Spring Boot tests! Explore how we utilized specific techniques, resulting in a 60% reduction in test runtime!",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "9d5db1bbb206": {
+  "url": "https://engineeringblog.yelp.com/2026/11/zero-copy-cassandra-kubernetes-migration.html",
+  "title": "Zero-Copy Migration: How Yelp Moved Its Cassandra Fleet Between Kubernetes Clusters",
+  "company": "Yelp",
+  "published": "2026-11-09",
+  "summary": "Introduction How do you move a large Cassandra fleet of around 1000 Kubernetes Pods and a petabyte of data across Kubernetes clusters without anyone noticing? Apache Cassandra powers many of Yelp’s co",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "9f61c5979bc1": {
+  "url": "https://shopify.engineering/secure-agentic-apps",
+  "title": "Building secure mobile apps in the agentic era",
+  "company": "Shopify",
+  "published": "2026-11-18",
+  "summary": "How we scale our security with attack surface maps, focused AI reviews, and checks that improve with every vulnerability fixed.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "a05ce9213978": {
+  "url": "https://booking.ai/the-causality-gap-measuring-the-true-impact-of-voluntary-adoption-in-digital-marketplaces-ea68b5a35120",
+  "title": "The Causality Gap: Measuring the True Impact of Voluntary Adoption in Digital Marketplaces",
+  "company": "Booking.com",
+  "published": "2026-05-22",
+  "summary": "by Lin Jia , Kexin Fei The Content of this post has been presented at Pydata Amsterdam 2026 and the slides can be found here TL; DR Whenever a feature requires voluntary adoption, standard A/B testing",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "a16c148b97ce": {
+  "url": "https://medium.com/coupang-engineering/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%82%AC%EC%9A%A9%EB%9F%89-%EA%B4%80%EB%A6%AC%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%9A%B4%EC%98%81-%EB%B9%84%EC%9A%A9-%EC%B5%9C%EC%A0%81%ED%99%94-1521565c64ec",
+  "title": "클라우드 서비스 사용량 관리를 통한 운영 비용 최적화",
+  "company": "Coupang",
+  "published": "2023-03-27",
+  "summary": "쿠팡 엔지니어링 조직들이 클라우드 비용을 줄이기 위해 들인 노력과 그 결과에 대하여 By Luke Travers & Amit Arora 본 포스트는 영문 으로도 제공됩니다. 쿠팡의 파이낸스 및 엔지니어링 팀들은 지난 몇 분기 동안 로드맵을 바탕으로 서로 협력하며 클라우드 서비스에 지출되는 온디맨드(on-demand) 비용을 관리하고 최적화해왔습니다. 여러 ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "a703ae1adbc7": {
+  "url": "https://dropbox.tech/security/dropbox-mcp-dash-design-code-security",
+  "title": "How Dropbox uses MCP and Dash to close the design-to-code security gap",
+  "company": "Dropbox",
+  "published": "2026-06-12",
+  "summary": "Using an agentic AI system to surface threat models during code review and spot gaps between security requirements and implementation.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "a773f02b1c36": {
+  "url": "https://shopify.engineering/river-vulnerability-remediation",
+  "title": "How River takes security work from a fix to merge",
+  "company": "Shopify",
+  "published": "2026-09-02",
+  "summary": "River, Shopify’s AI agent in Slack, enables autonomous vulnerability remediation, not just detection.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "a8bfe6770725": {
+  "url": "https://shopify.engineering/overexposed",
+  "title": "Building Overexposed: understanding application exposure",
+  "company": "Shopify",
+  "published": "2026-10-19",
+  "summary": "Our first scanner read config files and missed what was running. We rebuilt it with the cloud inventory, a careful probe, and honest results.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "a99e706cba16": {
+  "url": "https://shopify.engineering/simgym",
+  "title": "2,000 robots walk into a shop...",
+  "company": "Shopify",
+  "published": "2026-02-27",
+  "summary": "SimGym infrastructure for synthetic customers at scale. A Shopify + NVIDIA collaboration.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "a9e543c8eb9b": {
+  "url": "https://medium.com/airbnb-engineering/skipper-airbnbs-embedded-workflow-engine-is-now-open-source-78dd354f472b",
+  "title": "Skipper, Airbnb’s embedded workflow engine, is now open source",
+  "company": "Airbnb",
+  "published": "2026-11-10",
+  "summary": "Durable workflows, running inside your service with no separate orchestration cluster. By : Ricardo Gamba , Andriy Sergiyenko Skipper , an embedded workflow engine used in production by teams all acro",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "aa0302316fa3": {
+  "url": "https://eng.lyft.com/rerouting-the-stream-how-lyft-moved-to-the-apache-flink-operator-36f20246d250",
+  "title": "Rerouting the Stream: How Lyft Moved to the Apache Flink Kubernetes Operator",
+  "company": "Lyft",
+  "published": "2026-08-31",
+  "summary": "Written by Maheep Myneni , Arda Kuyumcu , and Prem Santosh Udaya Shankar at Lyft. Why We Migrated : Technical Debt Meets Modern Streaming Demands Over the past several quarters, Lyft’s Streaming Compu",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "aa537bc32683": {
+  "url": "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html",
+  "title": "Theming the Zalando Design System",
+  "company": "Zalando",
+  "published": "2024-05-13",
+  "summary": "The journey of introducing theming to the Zalando Design System, and the challenges faced along the way.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "ad82bfb1078a": {
+  "url": "https://www.etsy.com/codeascraft/kafka-app-thereas-a-skill-for-that",
+  "title": "Kafka App? There’s a Skill for That",
+  "company": "Etsy",
+  "published": "2026-07-31",
+  "summary": "Etsy is home to over 100 million listings from 5.6 million active sellers. Because the items for sale are unique and creative, there is no standard product catalog that tells us what they are. When so",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "ad97fdb7912c": {
+  "url": "https://eng.snap.com/flowrida",
+  "title": "From Monolith to Multi-Cluster",
+  "company": "Snap",
+  "published": "2026-03-17",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "adb03f20b8cf": {
+  "url": "https://medium.com/myntra-engineering/unlock-aks-potential-master-control-plane-and-node-pools-0f7bf2eccb00",
+  "title": "Unlock AKS Potential: Master Control Plane and Node Pools",
+  "company": "Myntra",
+  "published": "2024-12-12",
+  "summary": "Introduction In this guide, we’ll explore the intricacies of configuring Azure Kubernetes Service (AKS) for optimal performance and scalability. As a fully managed container orchestration service by M",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "adfb9360e382": {
+  "url": "https://engineering.grab.com/grabmart-data-for-faster-disease-outbreak-detection",
+  "title": "GrabMart data for faster disease outbreak detection",
+  "company": "Grab",
+  "published": "2026-10-13",
+  "summary": "Abstract Retail purchases can supplement clinical surveillance because changes in demand for some over-the-counter (OTC) products may appear before confirmed case reports. This article describes an ea",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "af520051dbc1": {
+  "url": "https://shopify.engineering/mobile-e2e-testing",
+  "title": "How we raised mobile end-to-end test stability to 98%",
+  "company": "Shopify",
+  "published": "2026-08-12",
+  "summary": "We rebuilt our mobile end-to-end testing framework with a strict API and computer vision, raising test stability drastically.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "afade2dbdd60": {
+  "url": "https://medium.com/expedia-group-tech/the-context-tax-of-agentic-development-0bb9de03237c",
+  "title": "The Context Tax of Agentic Development",
+  "company": "Expedia",
+  "published": "2026-08-25",
+  "summary": "Expedia Group Technology — Engineering Missing context used to slow a team down, with agents in the loop it speeds up the wrong work instead Photo by Harley-Davidson on Unsplash When we started using ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "afbfc004931f": {
+  "url": "https://engineering.zalando.com/posts/2023/12/using-modules-for-testcontainers-with-golang.html",
+  "title": "Using modules for Testcontainers with Golang",
+  "company": "Zalando",
+  "published": "2023-12-18",
+  "summary": "In this post, we explain how to use modules for Testcontainers with Golang and how to fix common issues.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "b33d43a9e255": {
+  "url": "https://engblog.nextdoor.com/scaling-nextdoors-datastores-part-2-513922e4b4b1",
+  "title": "Scaling Nextdoor’s Datastores: Part 2",
+  "company": "Nextdoor",
+  "published": "2025-03-19",
+  "summary": "In the second installment of Nextdoor’s “Scaling Nextdoor’s Datastores” blog series, the Core-Services team discusses challenges faced after implementing database read replicas. Adding read replicas t",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "b3416d17b65f": {
+  "url": "https://shopify.engineering/sidekicks-continual-learning-loop",
+  "title": "Sidekick's continual learning loop",
+  "company": "Shopify",
+  "published": "2026-08-05",
+  "summary": "How we compress production failures into model weights every day, beat frontier-model quality, and cut serving costs 96%.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "b5201ac6338f": {
+  "url": "https://engineering.zalando.com/posts/2024/06/next-level-customer-experience-with-http3-traffic-engineering.html",
+  "title": "Next level customer experience with HTTP/3 traffic engineering",
+  "company": "Zalando",
+  "published": "2024-06-17",
+  "summary": "HTTP/3 addresses key challenges such as latency reduction, concurrent access, and low-latency content delivery.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "b68b1313f381": {
+  "url": "https://medium.com/pinterest-engineering/metrics-board-building-an-agent-ready-metrics-layer-2c8fefe68756",
+  "title": "Metrics Board: Building an Agent-ready Metrics Layer",
+  "company": "Pinterest",
+  "published": "2026-10-06",
+  "summary": "Michele Ceccacci; Software Engineer I | Jason Coffman; Sr. Software Engineer | Colm O’Shaughnessy; Software Engineer II | Laura Palmer; Staff Product Manager | Adam Podraza; Manager, Engineering | Sur",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "b92c3cde1abe": {
+  "url": "https://eng.lyft.com/from-chaos-to-clarity-2ab50856d0c8",
+  "title": "From Chaos to Clarity: How We Built a Unified, Self-Routing Support Ops Ticketing System at Lyft",
+  "company": "Lyft",
+  "published": "2026-06-09",
+  "summary": "Written by Atul Gupta , Analytics Manager — LUS Support Ops, Lyft At Lyft, getting operators and riders connected quickly and reliably depends on more than technology — it depends on the teams working",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "b92efd8023fe": {
+  "url": "https://eng.snap.com/dont-rewrite-your-app-unless-you-have-to",
+  "title": "Don't Rewrite Your App, Unless You Have To - Snap Engineering",
+  "company": "Snap",
+  "published": "2020-05-07",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "b95b3be9b5cb": {
+  "url": "https://eng.lyft.com/hiring-junior-engineers-1edc53e0fd5f",
+  "title": "Hiring Junior Engineers",
+  "company": "Lyft",
+  "published": "2026-11-10",
+  "summary": "Several people have asked me what the qualifications are for junior software engineers to be hired these days. This level is often referred to as “new grad,” but people with lots of different backgrou",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "ba69a65221dd": {
+  "url": "https://netflixtechblog.com/datajunction-as-netflixs-answer-to-the-missing-piece-of-the-modern-data-stack-92af926b40a5",
+  "title": "DataJunction as Netflix’s answer to the missing piece of the modern data stack",
+  "company": "Netflix",
+  "published": "2026-10-14",
+  "summary": "by Olek Gorajek , Samuel Redai , Yian Shang Intro Our Netflix journey from data to dashboards, particularly within the space of the experimentation platform, always presented a unique set of challenge",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "bb478ac7b0f8": {
+  "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+  "title": "September 29 Outage Incident Report: What we learnt",
+  "company": "Spotify",
+  "published": "2026-11-27",
+  "summary": "On September 29, Spotify experienced an outage that disrupted users’ access to the platform. This outage was... The post September 29 Outage Incident Report: What we learnt appeared first on Spotify E",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "bd443b75c484": {
+  "url": "https://engineering.zalando.com/posts/2025/02/scaling-beyond-limits-harnessing-route-server-for-a-stable-cluster.html",
+  "title": "Scaling Beyond Limits: Harnessing Route Server for a Stable Cluster",
+  "company": "Zalando",
+  "published": "2025-02-16",
+  "summary": "A proxy server contributing to a stable Kubernetes cluster and scaling ingress controller.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "bd64a1a75af1": {
+  "url": "https://blog.flipkart.tech/apache-spark-optimisations-c3464f71bd38",
+  "title": "APACHE SPARK OPTIMISATIONS",
+  "company": "Flipkart",
+  "published": "2025-12-09",
+  "summary": "Context Ambitious goal and the scope of the problem We were chasing a critical, futuristic business requirement for our big data pipelines achieving “1-day planning,” defined as a total execution wind",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "bf239305b589": {
+  "url": "https://www.etsy.com/codeascraft/the-ar-measuring-box-etsys-answer-to-big-tape-measure",
+  "title": "The AR Measuring Box: Etsy's answer to Big Tape Measure",
+  "company": "Etsy",
+  "published": "2023-09-18",
+  "summary": "A little while ago, Etsy introduced a new feature in its iOS app that could place Etsy sellers' artwork on a user's wall using Apple's Augmented Reality (AR) tools. It let them visualize how a piece w",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c071bbde24e3": {
+  "url": "https://eng.snap.com/privacy_at_snap",
+  "title": "Privacy at Snap - Snap Engineering",
+  "company": "Snap",
+  "published": "2020-12-02",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c0a46e783cdd": {
+  "url": "https://medium.com/walmartglobaltech/mapping-ottercookie-infrastructure-1c49f0cd3883",
+  "title": "Mapping Ottercookie Infrastructure",
+  "company": "Walmart",
+  "published": "2026-04-06",
+  "summary": "By: Jason Reaves A lot of focus specifically surrounding DPRK has been on IT workers but there are multiple entities performing various schemes. One of the more prolific ones being interviewing develo",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c24e85ea373e": {
+  "url": "https://medium.com/myntra-engineering/from-kubectl-and-slack-threads-to-one-click-building-a-self-serve-nfr-environment-b1b3c42b173b",
+  "title": "From kubectl and Slack Threads to One Click: Building a Self-Serve NFR Environment",
+  "company": "Myntra",
+  "published": "2026-11-02",
+  "summary": "How we turned a manual, easy-to-break load-test setup into a UI any engineering manager can run themselves Part 1 covers why the old kubectl-and-Slack process for NFR testing didn’t scale. This piece ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c2e7ee4e76f3": {
+  "url": "https://engineering.zalando.com/posts/2026/03/jackson-money-migration-zalando-style.html",
+  "title": "Migrating jackson-datatype-money to FasterXML: A Case Study in Open Source Consolidation",
+  "company": "Zalando",
+  "published": "2026-03-08",
+  "summary": "How we integrated jackson-datatype-money into the official FasterXML Jackson ecosystem.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c31e1b6eedac": {
+  "url": "https://engineering.zalando.com/posts/2026/09/agentic-platform-open-sourcing-agentic-identity-broker.html",
+  "title": "Agentic Platform: Open-Sourcing the Agentic Identity Broker",
+  "company": "Zalando",
+  "published": "2026-09-24",
+  "summary": "As part of our agentic platform initiative, we are open-sourcing the Agentic Identity Broker, a central component for user-to-agent delegation, consent, and token exchange that lets agents act on beha",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c55428061578": {
+  "url": "https://eng.lyft.com/metric-semantic-layer-how-lyft-governs-and-scales-key-data-definitions-56bee3643c29",
+  "title": "Metric Semantic Layer: How Lyft Governs and Scales Key Data Definitions",
+  "company": "Lyft",
+  "published": "2026-06-10",
+  "summary": "Written by Rohit Channe and Simran Mirchandani at Lyft. Motivation At Lyft, data isn’t just a resource — it’s woven into everything we do. Metrics drive key forecasts, steer operational decisions, and",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c5dcdd33c176": {
+  "url": "https://engineering.zalando.com/posts/2024/06/hosting-an-internal-engineering-conference.html",
+  "title": "Hosting an internal Engineering Conference",
+  "company": "Zalando",
+  "published": "2024-06-02",
+  "summary": "In August 2023 we hosted our first internal Engineering Conference. This post summarizes the experience and provides some tips for those who want to organize a similar event.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c64d6dc97088": {
+  "url": "https://engineering.zalando.com/posts/2026/07/migrating-ad-event-processing-to-flink.html",
+  "title": "From Homegrown to Flink: Migrating a Stateful Ad Event Join at Scale",
+  "company": "Zalando",
+  "published": "2026-07-23",
+  "summary": "We replaced a homegrown in-memory stream join with Apache Flink, halved our infrastructure cost, and eliminated in-memory state loss on restarts.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c7575ff83361": {
+  "url": "https://shopify.engineering/helix",
+  "title": "Helix: The internal tool powering our Shopify app's native migration",
+  "company": "Shopify",
+  "published": "2026-09-21",
+  "summary": "We built Helix to help LLMs rebuild the Shopify app in Swift and Kotlin, using small checkpoints and strict quality gates to keep the code shippable.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c8164b198c96": {
+  "url": "https://eng.snap.com/making-the-most-of-a-rewrite",
+  "title": "Making The Most of a Rewrite - Snap Engineering",
+  "company": "Snap",
+  "published": "2020-06-24",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c82d8eea1e99": {
+  "url": "https://eng.snap.com/spectacles_supabase",
+  "title": "Snap Cloud: A Backend for Spectacles, Powered by Supabase",
+  "company": "Snap",
+  "published": "2026-04-17",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c9fc25b7ade2": {
+  "url": "https://eng.snap.com/playcanvas-backend-infrastructure",
+  "title": "Modernizing the PlayCanvas Backend Infrastructure",
+  "company": "Snap",
+  "published": "2022-04-14",
+  "summary": "PlayCanvas is the leading HTML5 game engine powering 3D experiences and games on many of the world’s most popular websites. PlayCanvas joined Snap in 2017 to help build Snap Games, Snapchat’s multipla",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "ca443aca81db": {
+  "url": "https://tech.instacart.com/blueberry-force-multiplier-for-the-on-call-engineer-98c446dfcc12",
+  "title": "Blueberry: Force Multiplier For The On-Call Engineer",
+  "company": "Instacart",
+  "published": "2026-07-14",
+  "summary": "How we built a Slack-native on-call reasoning harness at Instacart that shortens time to first insight, speeds up theory testing, and turns tribal knowledge into reusable infrastructure. Key Contribut",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "ce5bdac70122": {
+  "url": "https://medium.com/coupang-engineering/%EC%BF%A0%ED%8C%A1-%EB%A1%9C%EC%BC%93%EB%B0%B0%EC%86%A1-%EA%B3%B5%EA%B0%84-%EC%83%89%EC%9D%B8-%EA%B8%B0%EB%B0%98%EC%9D%98-%EB%B0%B0%EC%86%A1-%EC%98%81%EC%97%AD-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-a59006bc4b6e",
+  "title": "쿠팡 로켓배송: 공간 색인 기반의 새로운 배송 영역 관리 시스템",
+  "company": "Coupang",
+  "published": "2023-04-18",
+  "summary": "배송 영역 시각화 프로젝트를 통해 구축한 직관적이고 최적화된 배송 시스템에 대해 By Geo J Son & Sam HS Jeon 본 포스트는 영문 으로도 제공됩니다. 로켓배송 은 쿠팡의 가장 중요하고 매력적인 서비스들 중 하나입니다. 고객들이 “쿠팡 없이 어떻게 살았을까?”라고 생각하게 만들고 고객들의 삶이 더 나아질 수 있도록, 저희는 최적화된 배송 시스",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "cefc711d5cb8": {
+  "url": "https://shopify.engineering/resilient-import-maps",
+  "title": "Resilient Import Maps - Better Theme Development and Beyond",
+  "company": "Shopify",
+  "published": "2025-05-28",
+  "summary": "Import maps are great for both performance and developer experience, but their original limitations made them hard to use, especially at Shopify’s scale. We stepped up and pushed changes across the HT",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d34848e982ca": {
+  "url": "https://shopify.engineering/faster-breadth-first-graphql-execution",
+  "title": "Shopify’s journey to faster breadth-first GraphQL execution",
+  "company": "Shopify",
+  "published": "2026-03-12",
+  "summary": "Conventional GraphQL execution uses depth-first traversal that incurs many hidden costs. We questioned why, rewrote it in a faster breadth-first manner, and saw dramatic results.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d436f4ca400f": {
+  "url": "https://shopify.engineering/upgrading-checkout-blocks-app-to-polaris-web-components",
+  "title": "Upgrading Checkout Blocks app to Polaris web components",
+  "company": "Shopify",
+  "published": "2026-07-16",
+  "summary": "We moved five high-traffic checkout extensions to remote-dom and Polaris web components, cutting bundle sizes drastically and making checkout faster.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d4f2516f96f0": {
+  "url": "https://engineering.zalando.com/posts/2025/05/adapting-to-change.html",
+  "title": "Adapting to Change: Returning to Work in a Fast-Moving Tech World",
+  "company": "Zalando",
+  "published": "2025-05-18",
+  "summary": "This article discusses the challenges of returning to work in a fast-paced tech environment and how to navigate them.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d545f7b0616a": {
+  "url": "https://medium.com/walmartglobaltech/kafka-inconsistencies-and-the-silent-failures-behind-real-time-decision-platforms-f6db55156286",
+  "title": "Kafka Inconsistencies and the Silent Failures Behind Real-Time Decision Platforms",
+  "company": "Walmart",
+  "published": "2026-09-30",
+  "summary": "A field guide to the duplicate events, stale state, rebalances, and deployment traps that quietly distort real-time decisions — told through one decision that should have fired and didn’t. Note: This ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d5a825a0c6ee": {
+  "url": "https://medium.com/pinterest-engineering/beyond-two-towers-launching-the-3-tower-engagement-co-train-model-part-2-0b96167d2c14",
+  "title": "Beyond Two Towers: Launching the 3-Tower Engagement Co-Train Model (Part 2)",
+  "company": "Pinterest",
+  "published": "2026-09-17",
+  "summary": "Authors: Longyu Zhao (Staff Machine Learning Engineer), Gwendolyn Zhao (Staff Machine Learning Engineer), Peng Yan (Senior Machine Learning Engineer), Yuanlu Bai (Senior Machine Learning Engineer), Yu",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d63d7aa389d8": {
+  "url": "https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model",
+  "title": "Building an agentic harness that outlasts the model",
+  "company": "Shopify",
+  "published": "2026-07-29",
+  "summary": "We built an agentic code review and test oracle harness that discovers vulnerabilities, proves them with real tests, and provides Shopify-tuned fixes.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d84ccf5f7b48": {
+  "url": "https://engineering.zalando.com/posts/2025/03/event-driven-to-api.html",
+  "title": "From Event-Driven Chaos to a Blazingly Fast Serving API",
+  "company": "Zalando",
+  "published": "2025-03-06",
+  "summary": "In this post, we explain how we replaced an event-driven system with a high performance API capable of serving millions of requests per second with single-digit-millisecond latency at P99",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d89a7ac56eb6": {
+  "url": "https://medium.com/myntra-engineering/from-products-to-inspiration-inside-the-engine-of-occasion-based-outfit-visualiser-a09f494d43ae",
+  "title": "From Products to Inspiration: Inside the Engine of Occasion-based outfit visualiser",
+  "company": "Myntra",
+  "published": "2026-04-23",
+  "summary": "Ankit Kumar | Oct 2025 · 6 min read The “Why”: Moving Beyond the Grid Picture this: A white background. A shirt. Fabric details. Fit specs. A price tag. For decades, this has been the status quo of on",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d92fa5c6d6e3": {
+  "url": "https://shopify.engineering/hack-days",
+  "title": "Inside Shopify Hack Days: Building a prototype for music-playing pages",
+  "company": "Shopify",
+  "published": "2026-07-14",
+  "summary": "How a Hack Days team built a music player, custom GLSL visualizers, and an artist toolkit for storefronts, all in three days.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "daa573a9714a": {
+  "url": "https://engineering.grab.com/automated-merchant-review-summary-system-with-integrated-feedback",
+  "title": "Automated merchant review summary system with integrated feedback",
+  "company": "Grab",
+  "published": "2026-09-25",
+  "summary": "Introduction Merchant reviews contain useful details about food quality, portion size, packaging, and value. Finding these details often requires reading many comments. Aggregate ratings simplify comp",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "dd8a5c97a1e6": {
+  "url": "https://engineering.zalando.com/posts/2026/10/thundering-herd-of-circuit-breakers.html",
+  "title": "Thundering herd of circuit breakers",
+  "company": "Zalando",
+  "published": "2026-10-07",
+  "summary": "A client-side circuit breaker stays open for hours, blocking 95% of traffic, and won't close. Our service shows no sign of being unhealthy. To understand the anomaly, we build a custom span visualizer",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e0bea100c91b": {
+  "url": "https://shopify.engineering/back-to-native",
+  "title": "Native is now the future of mobile at Shopify",
+  "company": "Shopify",
+  "published": "2026-09-10",
+  "summary": "Coding agents changed what it costs to build mobile apps twice. Here’s why Shopify is moving from React Native back to Swift and Kotlin.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e0f6d23d73e1": {
+  "url": "https://shopify.engineering/bfcm-readiness-2025",
+  "title": "How we prepare Shopify for BFCM",
+  "company": "Shopify",
+  "published": "2025-11-20",
+  "summary": "From March to October we simulated traffic tsunamis, injected chaos, and fixed every bottleneck before our merchants needed us most.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e268c131bdbe": {
+  "url": "https://medium.com/pinterest-engineering/rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-platform-to-modern-infrastructure-56e45ee8f471",
+  "title": "Rebuilding Guardian: How Pinterest Upgraded Its Real-Time Abuse Platform to Modern Infrastructure…",
+  "company": "Pinterest",
+  "published": "2026-11-16",
+  "summary": "Rebuilding Guardian: How Pinterest Upgraded Its Real-Time Abuse Platform to Modern Infrastructure at Scale Authors : Sharon Xie, Sr. Staff Software Engineer | Zhenxiao Luo, Sr Staff Software Engineer ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e45502f48b70": {
+  "url": "https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163",
+  "title": "Single-tenant Titus: VM-level isolation on a multi-tenant container platform",
+  "company": "Netflix",
+  "published": "2026-10-22",
+  "summary": "Samartha Chandrashekar & Nick Parker You click play on a Friday night, and in the second that follows, dozens of services answer in milliseconds. Most of them run on Titus, our internal container plat",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e4b85c852276": {
+  "url": "https://medium.com/coupang-engineering/%EA%B8%B0%EA%B3%84-%ED%95%99%EC%8A%B5-%EB%AA%A8%EB%8D%B8%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%AC%BC%EB%A5%98-%EC%9E%85%EA%B3%A0-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EC%B5%9C%EC%A0%81%ED%99%94-fe4490e44514",
+  "title": "기계 학습 모델을 활용한 물류 입고 프로세스 최적화",
+  "company": "Coupang",
+  "published": "2023-03-13",
+  "summary": "쿠팡 풀필먼트 센터로의 제품 입고 시 필요한 운송 트럭의 적정 수량을 데이터에 기반해 예측하기 By Austin Yang & JY Cho 본 포스트는 영문 으로도 제공됩니다. 쿠팡은 물류 입고 프로세스의 최적화를 위해 끊임없이 노력하고 있습니다. 풀필먼트 센터로의 제품 입고과정에서 낭비되는 자원을 최소화하면, 적기에 제품을 판매하고 더 많은 고객들에게 더 ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e5671b5e561b": {
+  "url": "https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2",
+  "title": "How Pinterest Improved Analytics Agent Compliance with Loop Engineering",
+  "company": "Pinterest",
+  "published": "2026-11-12",
+  "summary": "Skyler Zheng | Software Engineer II; Chris Moradi | Staff Data Scientist; Lu Liu | Staff Software Engineer; Aman Gairola | Manager II; Michael Chau | Manager II The Compliance Problem Compliance means",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e5c4af473e4e": {
+  "url": "https://medium.com/walmartglobaltech/stop-reacting-to-data-problems-heres-the-architecture-that-prevents-them-a274d54f624b",
+  "title": "Stop Reacting to Data Problems. Here’s the Architecture That Prevents Them.",
+  "company": "Walmart",
+  "published": "2026-08-25",
+  "summary": "Coauthored by Satyajeet Coordinating Data Evolution at Enterprise Scale When you operate data platforms on a global enterprise scale, hundreds of engineering teams ship improvements every week, each m",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e7f8779c2f05": {
+  "url": "https://engineeringblog.yelp.com/2026/09/the-making-of-the-yelp-assistant-ui.html",
+  "title": "The making of the Yelp Assistant UI",
+  "company": "Yelp",
+  "published": "2026-09-29",
+  "summary": "As simple as it may look, a chat application is made up of thousands of small decisions that we make along the way, all with the goal to build a delightful experience for users. But each decision come",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "e8d90c445d87": {
+  "url": "https://shopify.engineering/autoresearch",
+  "title": "Autoresearch isn’t just for training models",
+  "company": "Shopify",
+  "published": "2026-04-15",
+  "summary": "Tobi and I generalized Karpathy’s Autoresearch to improve 40+ metrics across Shopify, then we open-sourced our project.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "eaa48c294e28": {
+  "url": "https://engblog.nextdoor.com/scaling-nextdoors-datastores-part-3-e9b4dd8a9393",
+  "title": "Scaling Nextdoor’s Datastores: Part 3",
+  "company": "Nextdoor",
+  "published": "2025-03-19",
+  "summary": "In this part of the Scaling Nextdoor’s Datastores blog series, we’ll explore how the Core-Services team at Nextdoor serializes database data for caching while ensuring forward and backward compatibili",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "eb13159b45ac": {
+  "url": "https://shopify.engineering/commerce-payments-protocol",
+  "title": "Introducing the commerce payments protocol",
+  "company": "Shopify",
+  "published": "2025-06-12",
+  "summary": "Learn how we partnered with Coinbase to bring payments onchain at scale with a new smart contract protocol to meet the complex requirements of commerce.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "ebb1c84dca6a": {
+  "url": "https://eng.lyft.com/predicting-rider-conversion-in-sparse-data-environments-with-bayesian-trees-07227ff92789",
+  "title": "Predicting Rider Conversion in Sparse Data Environments with Bayesian Trees",
+  "company": "Lyft",
+  "published": "2026-03-30",
+  "summary": "At Lyft, understanding how riders go through our user experience is fundamental to operating a healthy marketplace. Specifically, it is important to have a robust model determining if a rider will act",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "ef7ad5836557": {
+  "url": "https://engineering.zalando.com/posts/2026/03/why-we-ditched-flink-table-api-joins-cutting-state.html",
+  "title": "Why We Ditched Flink Table API Joins: Cutting State by 75% with DataStream Unions",
+  "company": "Zalando",
+  "published": "2026-03-03",
+  "summary": "The beauty of a high-level abstraction is that it lets you focus on the \"what\" rather than the \"how.\" In the world of Apache Flink, the Table API is a powerful tool that abstracts away the complexitie",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "efe80a301d60": {
+  "url": "https://engblog.nextdoor.com/scaling-nextdoors-datastores-part-1-234d0cf67665",
+  "title": "Scaling Nextdoor’s Datastores: Part 1",
+  "company": "Nextdoor",
+  "published": "2025-03-19",
+  "summary": "At Nextdoor, the Core-Services team is responsible for the primary set of databases and caches that power the Nextdoor platform. This blog series explores our 2024 initiatives to enhance the scalabili",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f19a700c19ff": {
+  "url": "https://engineering.zalando.com/posts/2025/01/otelcollector-lightstep-receiver-oss.html",
+  "title": "Introducing Lightstep Receiver for OpenTelemetry Collector",
+  "company": "Zalando",
+  "published": "2025-01-20",
+  "summary": "OpenTelemetry Lightstep Receiver helps you ingest traces generated by legacy Lightstep tracers in a simple way.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f2007eda2316": {
+  "url": "https://blog.flipkart.tech/the-race-against-the-clock-optimizing-supply-chain-capacity-for-faster-deliveries-part-1-01b867c400de",
+  "title": "The Race Against the Clock: Optimizing Supply Chain Capacity for Faster Deliveries — Part 1…",
+  "company": "Flipkart",
+  "published": "2026-04-15",
+  "summary": "The Race Against the Clock: Optimizing Supply Chain Capacity for Faster Deliveries — Part 1 (Capacity Management Series) In the hyper-competitive landscape of online retail, delivery speed is often th",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f26d1ed6761e": {
+  "url": "https://medium.com/walmartglobaltech/spectrepaste-b20bc2f6ded8",
+  "title": "SpectrePaste",
+  "company": "Walmart",
+  "published": "2026-07-06",
+  "summary": "by Joshua Platt and Jason Reaves [TLP:CLEAR] Earlier this year, Google Threat Intelligence[1] reported threat actors are increasingly deploying novel, AI-enabled malware in active operations[2]. While",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f36eb025eea4": {
+  "url": "https://medium.com/myntra-engineering/future-proof-your-aks-cluster-with-strategic-ip-address-planning-01e4ea04e197",
+  "title": "Future-Proof Your AKS Cluster with Strategic IP Address Planning",
+  "company": "Myntra",
+  "published": "2024-06-25",
+  "summary": "Scaling Kubernetes efficiently is an art that blends strategic planning with technical expertise. In Azure Kubernetes Service (AKS) , mastering the allocation of IP addresses is crucial for ensuring s",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f546912bc5ba": {
+  "url": "https://shopify.engineering/shopify-app-rebuild",
+  "title": "How we rebuilt the Shopify app in 12 weeks",
+  "company": "Shopify",
+  "published": "2026-11-10",
+  "summary": "What changed when agents started writing our mobile code, and how we redesigned our architecture, tooling, and workflow around validation.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f59f895bf9e0": {
+  "url": "https://blog.flipkart.tech/the-pulse-of-indias-supply-chain-how-flipkart-plans-for-500-million-customers-part-1-50d241ca494f",
+  "title": "The Pulse of India’s Supply Chain: How Flipkart Plans for 500 Million Customers — Part 1",
+  "company": "Flipkart",
+  "published": "2026-05-05",
+  "summary": "In the world of e-commerce, a click of a “Buy Now” button starts an invisible race. Across India (metro cities or remote villages) millions of customers expect their packages to arrive with a speed th",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f68726e1a807": {
+  "url": "https://www.etsy.com/codeascraft/how-we-built-the-deals-tab-in-swift-ui",
+  "title": "How We Built The Deals Tab in Swift UI",
+  "company": "Etsy",
+  "published": "2024-03-05",
+  "summary": "Balancing Engineering Ambition with Product Realism Introduction In July of 2023, Etsy’s App Updates team, responsible for the Updates feed in Etsy’s mobile apps, set off with an ambitious goal: to re",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f7059052e5ed": {
+  "url": "https://shopify.engineering/under-the-river",
+  "title": "Under the River",
+  "company": "Shopify",
+  "published": "2026-05-28",
+  "summary": "What it took to ship our Slack-native agent River, lessons learned, and the substrate that runs beneath it. Co-authored by River.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f76653c888a8": {
+  "url": "https://eng.snap.com/stomp-out-bad-metrics",
+  "title": "STOMP Out Bad Metrics",
+  "company": "Snap",
+  "published": "2022-05-12",
+  "summary": "How do we ensure consistency, accuracy, and relevancy? And more importantly, how do we ensure operating measures - metrics - already in use are trustworthy and measuring as intended? Social Technology",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "f8ac224bde79": {
+  "url": "https://eng.lyft.com/smooth-cruiser-at-lyft-built-for-safety-and-transparency-b6a461e16f2a",
+  "title": "Smooth Cruiser at Lyft: Built for Safety and Transparency",
+  "company": "Lyft",
+  "published": "2026-11-17",
+  "summary": "At Lyft, we want to ensure everyone on the Lyft platform is supported by smart, fair tools to improve their experience. This is the guiding principle behind Smooth Cruiser, our feature that provides D",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "fa2887964438": {
+  "url": "https://engblog.nextdoor.com/scaling-nextdoors-datastores-part-5-5221da60f374",
+  "title": "Scaling Nextdoor’s Datastores: Part 5",
+  "company": "Nextdoor",
+  "published": "2025-03-19",
+  "summary": "In this final installment of the Scaling Nextdoor’s Datastores blog series, we detail how the Core-Services team at Nextdoor solved cache consistency challenges as part of a holistic approach to impro",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "fab6f8a46f5e": {
+  "url": "https://www.etsy.com/codeascraft/migrating-etsyas-database-sharding-to-vitess",
+  "title": "Migrating Etsy’s database sharding to Vitess",
+  "company": "Etsy",
+  "published": "2026-03-19",
+  "summary": "Etsy has maintained a sharded MySQL architecture since around 2010. This database cluster contains most of Etsy’s online data and is made up of ~1,000 tables distributed across ~1,000 shards. Over the",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "fc02589f60ff": {
+  "url": "https://medium.com/airbnb-engineering/project-lighthouse-part-3-introducing-project-lighthouse-anonymize-74f8b26653fb",
+  "title": "Project Lighthouse — Part 3: Introducing project-lighthouse-anonymize",
+  "company": "Airbnb",
+  "published": "2026-08-25",
+  "summary": "Project Lighthouse — Part 3: Introducing project-lighthouse-anonymize The data in Project Lighthouse is powered by privacy-preserving anonymization code. We’ve put this code into open source, and publ",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "fc204bc669f2": {
+  "url": "https://eng.snap.com/mcp-gateway",
+  "title": "MCP Gateway: How Snap Checks Both the Person and the Agent",
+  "company": "Snap",
+  "published": "2026-11-23",
+  "summary": "How Snap's MCP Gateway makes every call from an AI agent pass as both the person and the agent: agent identities, attestation tokens, reviewed per-tool grants and central audit.",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "fd5976f59959": {
+  "url": "https://shopify.engineering/react-native-new-architecture",
+  "title": "Migrating to React Native's New Architecture",
+  "company": "Shopify",
+  "published": "2025-09-05",
+  "summary": "",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "fed01a1440b3": {
+  "url": "https://engblog.nextdoor.com/catching-anomalies-early-in-mobile-app-releases-ac95adf9da81",
+  "title": "Catching Anomalies Early in Mobile App Releases",
+  "company": "Nextdoor",
+  "published": "2023-01-11",
+  "summary": "How Nextdoor catches mobile app release anomalies at 1% adoption At Nextdoor, our mobile applications on iOS and Android serve content to tens of millions of weekly active users. At this scale, we run",
+  "first_seen": "2026-11-29T10:41:35+00:00"
+ }
+}
