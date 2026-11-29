@@ -139,3 +139,22 @@ def test_main_end_to_end(root, monkeypatch):
     # second run fetches nothing new
     assert backfill.main(["--since", "2018-01-01"]) == 0
     assert len(load_json(root / "data" / "articles.json", None)["articles"]) == 1
+
+
+def test_medium_json_fallback(monkeypatch):
+    import json
+    monkeypatch.setattr(backfill, "_months", lambda since: [(2019, 1)])
+    base = "https://medium.com/acme-eng"
+    payload = {"payload": {"references": {"Post": {
+        "p1": {"title": "Ranking at Acme", "uniqueSlug": "ranking-at-acme-1a2b3c4d5e6f",
+               "firstPublishedAt": 1547000000000, "content": {"subtitle": "Learning to rank"}},
+        "p2": {"title": "Draft", "uniqueSlug": "draft-abcdef123456"}}}}}
+    f = FakeFetcher({f"{base}/archive/2019/01": "<html><script>app()</script></html>",  # JS shell, no links
+                     f"{base}/archive/2019/01?format=json": "])}while(1);</x>" + json.dumps(payload)})
+    stats = {}
+    cands = backfill.discover_medium(f, {"name": "Acme", "url": "https://medium.com/feed/acme-eng"}, {},
+                                     date(2018, 1, 1), stats)
+    assert stats["mode"] == "json" and len(cands) == 1
+    p = cands[0].post
+    assert (p.url, p.title, p.published[:7], p.summary) == (f"{base}/ranking-at-acme-1a2b3c4d5e6f",
+                                                             "Ranking at Acme", "2019-01", "Learning to rank")
