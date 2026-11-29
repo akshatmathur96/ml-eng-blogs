@@ -1,6 +1,6 @@
 # ML Eng Blogs
 
-A weekly-updated, filterable list of **machine learning posts from company engineering blogs** (Netflix, Pinterest, Meta, Airbnb, Spotify, Uber, Google Research and ~20 more), plus an optional weekly email digest.
+A weekly-updated, filterable list of **machine learning posts from company engineering blogs** (Netflix, Pinterest, Meta, Airbnb, Spotify, Google Research and ~20 more), plus an optional weekly email digest.
 
 Useful for keeping up with how companies build ML systems, and for **ML system design interview prep** (filter by *Recommender Systems*, *Generative Recommenders*, *Search, Ads & Ranking*, *ML Systems & Infra*, *LLMs & GenAI*, *A/B Testing & Experimentation*, *Causal Inference*, *Applied ML*).
 
@@ -82,7 +82,9 @@ python -m pytest -q
 ## Known limitations
 
 - **Medium-hosted blogs (Netflix, Pinterest, Airbnb, Lyft, Instacart, Booking, Expedia, Walmart, Flipkart, Myntra, Nextdoor, Coupang) and Etsy** allow their RSS feeds but block everything else from GitHub's servers, so they work weekly but **can't be backfilled**: their history starts at the first crawl. Add classic older posts (PinSage, Netflix's recommender series, and so on) through `overrides.yaml` with `title`, `company` and `published`.
-- **DoorDash and X** block GitHub's servers entirely, **LinkedIn**'s robots.txt forbids crawling, and **Swiggy** doesn't answer GitHub's servers. All four are disabled; use `overrides.yaml` for their key posts.
+- **DoorDash and X** block GitHub's servers entirely, **LinkedIn**'s robots.txt forbids crawling, and **Swiggy** doesn't answer GitHub's servers. **Uber** builds its blog index with JavaScript and stops serving readable pages after a few requests. All five are disabled; use `overrides.yaml` for their key posts.
+- **Dropbox** works weekly but stops serving readable pages after a few requests, so only part of its history was backfilled.
+- Research-lab blogs (Google Research, Amazon Science, Spotify Research) make up most of the 2018–2025 archive, and without an LLM key most of their posts land in *Applied ML*. Use the company filter, or add `ANTHROPIC_API_KEY` and run the backfill workflow with *reclassify* ticked for much sharper categories.
 - Categories are automatic and sometimes wrong. The LLM classifier is far better than keywords.
 
 ## Design notes (why it's built this way)

@@ -82,7 +82,7 @@ sources:
   - name: Dropbox
     type: rss
     url: https://dropbox.tech/feed
-    archive: {type: sitemap, url: 'https://dropbox.tech/sitemap.xml', pattern: '^https://dropbox\.tech/[a-z-]+/[a-z0-9-]+$'}
+    # no archive: dropbox.tech stops serving readable pages to automated clients after a few requests
   - name: Walmart
     type: rss
     url: https://medium.com/feed/walmartglobaltech
@@ -137,11 +137,9 @@ sources:
     type: html
     list_url: https://www.uber.com/en-US/blog/engineering/
     link_pattern: '^https://www\.uber\.com/[a-zA-Z-]+/blog/[a-z0-9-]+/?$'
-    archive:
-      # Engineering posts lived at eng.uber.com until ~2021 (now redirects), then uber.com/blog/
-      - {type: wayback, prefix: 'eng.uber.com/', pattern: '^https://eng\.uber\.com/[a-z0-9-]+$'}
-      - {type: wayback, prefix: 'www.uber.com/blog/', pattern: '^https://www\.uber\.com/blog/[a-z0-9-]+$'}
-      - {type: wayback, prefix: 'www.uber.com/en-US/blog/', pattern: '^https://www\.uber\.com/en-US/blog/[a-z0-9-]+$'}
+    # Disabled: the index page is built by JavaScript (no links to read), and uber.com stops
+    # serving readable pages to automated clients after a few requests.
+    enabled: false
   - name: LinkedIn
     type: html
     list_url: https://www.linkedin.com/blog/engineering
