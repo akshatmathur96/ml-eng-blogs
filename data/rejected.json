@@ -15,6 +15,14 @@
   "summary": "We’ve just open sourced , Spotify’s framework for adding effects to audio in Python. Pedalboard makes it easy to use studio-quality audio effects in your code, rather than just in your digital audio w",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "003e26b925c1": {
+  "url": "https://dropbox.tech/frontend/measuring-ttvc-web-performance-metric-open-source-library",
+  "title": "We’re using TTVC to measure performance on the web—and now you can too",
+  "company": "Dropbox",
+  "published": "2022-08-31",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "006a53bbde64": {
   "url": "https://engineering.zalando.com/posts/2024/07/end-to-end-test-probes-with-playwright.html",
   "title": "End-to-end test probes with Playwright",
@@ -598,6 +606,14 @@
   "published": "2019-05-06",
   "summary": "This blog post describes Grab’s post-mortem findings for the outage caused by the Redis Cluster failure.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "0ddf7378a0ba": {
+  "url": "https://dropbox.tech/machine-learning/machine-intelligence-at-dropbox-an-update-from-our-dbxi-team",
+  "title": "Machine intelligence at Dropbox: An update from our DBXi team",
+  "company": "Dropbox",
+  "published": "2018-09-13",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "0dfb281eb742": {
   "url": "https://engineering.fb.com/2026/05/11/security/labyrinth-1-1-end-to-end-encrypted-e2ee-backups-more-reliable",
@@ -1303,6 +1319,14 @@
   "summary": "Image generated with Google Gemini, 2026 Written by Savelii Kolesnikov , Jay Patel , and Ivanna Sivak Background Lyft processes billions in payments annually, and that volume continues to grow. Agenti",
   "first_seen": "2026-11-29T10:41:35+00:00"
  },
+ "210d9ce94e62": {
+  "url": "https://www.uber.com/blog/2018-uber-interns",
+  "title": "Out of the Classroom: A Snapshot of Uber's Summer 2018 Interns",
+  "company": "Uber",
+  "published": "2018-08-14",
+  "summary": "A few of Uber's over 200 engineering interns from this year's summer program talk about the projects they worked on and what their experiences in the office were like.",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "211bce138b2c": {
   "url": "https://shopify.engineering/understanding-graphql-for-beginners-part-three",
   "title": "Understanding GraphQL for Beginners–Part Three",
@@ -1470,6 +1494,14 @@
   "published": "2025-10-29",
   "summary": "Rarely are there opportunities for big, bold, game-changing improvements in web performance. The Speculation Rules API (SRA) is a recent browser development that offers just such an opportunity. This ",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2496b9f1b350": {
+  "url": "https://dropbox.tech/frontend/on-working-with-designers",
+  "title": "On working with designers",
+  "company": "Dropbox",
+  "published": "2019-03-06",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "24dd14a9f77f": {
   "url": "https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2",
@@ -1999,6 +2031,14 @@
   "summary": "We’re celebrating International Women in Engineering Day by talking to three senior Zalando Women in Tech.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "32581bf02c04": {
+  "url": "https://dropbox.tech/machine-learning/vp-josh-clemm-knowledge-graphs-mcp-and-dspy-dash",
+  "title": "Engineering VP Josh Clemm on how we use knowledge graphs, MCP, and DSPy in Dash",
+  "company": "Dropbox",
+  "published": "2026-01-28",
+  "summary": "Engineering VP Josh Clemm deep-dives into how we think about knowledge graphs, indexes, MCP, and prompt optimization using tools like DSPy.",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "32e39b564806": {
   "url": "https://medium.com/myntra-engineering/load-testing-without-touching-production-header-based-routing-with-linkerd-4d0442c27a73",
   "title": "Load Testing Without Touching Production: Header-Based Routing with Linkerd",
@@ -2238,6 +2278,14 @@
   "published": "2023-03-01",
   "summary": "Watch Justin and Fiona speak about ‘’ at the Spotify Engineering Conference in 2022.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "37bb1c642932": {
+  "url": "https://dropbox.tech/frontend/the-software-engineering-lifecycle--how-we-built-the-new-dropbox",
+  "title": "The software engineering lifecycle: How we built the new Dropbox Plus",
+  "company": "Dropbox",
+  "published": "2020-09-15",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "37cb0ff93be3": {
   "url": "https://engineering.zalando.com/posts/2018/07/utilizing-finite-state-machine.html",
@@ -2759,6 +2807,14 @@
   "summary": "We have spoken with our Director Customer Conversion, Pascal Hahn to find out more about their Product and to understand what the teams are looking for in the upcoming Hiring Sprint Event",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "440159df3570": {
+  "url": "https://dropbox.tech/machine-learning/architecture-of-nautilus-the-new-dropbox-search-engine",
+  "title": "Architecture of Nautilus, the new Dropbox search engine",
+  "company": "Dropbox",
+  "published": "2018-09-27",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "442e4a3dc22c": {
   "url": "https://blog.flipkart.tech/re-architecting-flipkarts-rate-card-engine-the-journey-to-building-a-high-scale-generic-rate-a27ba57d4087",
   "title": "Re-architecting Flipkart’s Rate Card Engine: The Journey to Building a High-Scale, Generic Rate…",
@@ -3054,6 +3110,14 @@
   "published": "2024-04-01",
   "summary": "As engineers working at Spotify, we frequently find ourselves explaining our robust data platform to fellow professionals who are contemplating embarking on a similar venture within their organization",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "4c6446b13b3b": {
+  "url": "https://www.uber.com/blog/2019-mlb-opening-day",
+  "title": "Driving during MLB season",
+  "company": "Uber",
+  "published": "2019-03-20",
+  "summary": "Baseball season has arrived—that means fans will need your help getting home safely after games. Check out our pro tips for your city.",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "4cff6be06025": {
   "url": "https://engineering.fb.com/2019/02/07/data-center-engineering/los-lunas-data-center",
@@ -3351,6 +3415,14 @@
   "summary": "Every day, thousands of developers at Meta are working in repositories with millions of files. Those developers need tools that help them at every stage of the workflow while working at extreme scale.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "53f4ad8d93c0": {
+  "url": "https://dropbox.tech/frontend/investigating-the-impact-of-http3-on-network-latency-for-search",
+  "title": "Investigating the impact of HTTP3 on network latency for search",
+  "company": "Dropbox",
+  "published": "2023-05-16",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "544d566e99b0": {
   "url": "https://eng.snap.com/ds_agent",
   "title": "Page",
@@ -3438,6 +3510,14 @@
   "published": "2023-08-08",
   "summary": "Meta is developing new privacy-enhancing technologies (PETs) to innovate and solve problems with less data. These technologies enable teams to build and launch privacy-enhanced products in a way that’",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "5627da1588cc": {
+  "url": "https://dropbox.tech/frontend/edison-webserver-a-faster-more-powerful-dropbox-on-the-web",
+  "title": "How Edison is helping us build a faster, more powerful Dropbox on the web",
+  "company": "Dropbox",
+  "published": "2023-04-11",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "56357afddcfa": {
   "url": "https://shopify.engineering/leveraging-go-worker-pools",
@@ -4311,6 +4391,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "699742f51caf": {
+  "url": "https://dropbox.tech/machine-learning/bye-bye-bye-evolution-of-repeated-token-attacks-on-chatgpt-models",
+  "title": "Bye Bye Bye...: Evolution of repeated token attacks on ChatGPT models",
+  "company": "Dropbox",
+  "published": "2024-03-19",
+  "summary": "Building on prior prompt injection research, we recently discovered a new training data extraction vulnerability involving OpenAI’s chat completion models.",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "69bed2270ff6": {
   "url": "https://engineering.fb.com/2025/11/20/security/key-transparency-comes-to-messenger",
   "title": "Key Transparency Comes to Messenger",
@@ -4334,6 +4422,14 @@
   "published": "2020-04-01",
   "summary": "Podcasts are exploding in popularity. Since 2015, we’ve added hundreds of thousands of shows, and users are listening more and more. With the additions of acquisitions including Gimlet and Parcast, we",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "6a0f062776a4": {
+  "url": "https://dropbox.tech/machine-learning/validating-performance-and-reliability-of-the-new-dropbox-search-engine",
+  "title": "Validating performance and reliability of the new Dropbox search engine",
+  "company": "Dropbox",
+  "published": "2018-10-02",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "6a1840605372": {
   "url": "https://shopify.engineering/brief-history-tls-certificates-shopify",
@@ -4382,6 +4478,14 @@
   "published": "2021-08-13",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "6b473e468d22": {
+  "url": "https://dropbox.tech/frontend/what-we-learned-at-our-first-js-guild-summit",
+  "title": "What we learned at our first JS Guild Summit",
+  "company": "Dropbox",
+  "published": "2018-10-31",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "6bc1d146d41a": {
   "url": "https://engineering.fb.com/2021/03/28/connectivity/echo-bifrost",
@@ -4879,6 +4983,14 @@
   "summary": "How to set a reasonable timeout for your microservices to achieve maximum performance and resilience.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "780fab20ba6c": {
+  "url": "https://dropbox.tech/machine-learning/mobius-labs-aana-dropbox-multimodal-understanding",
+  "title": "With Mobius Labs' Aana models, we're bringing deeper multimodal understanding to Dropbox Dash",
+  "company": "Dropbox",
+  "published": "2025-10-23",
+  "summary": "Dropbox welcomes Mobius Labs to advance Dash’s multimodal AI, integrating Aana’s efficient architecture to enhance photo and video understanding at Dropbox scale.",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "783dfaab79f4": {
   "url": "https://engineering.grab.com/bubble-tea-craze-on-grabfood",
   "title": "Bubble Tea Craze on GrabFood!",
@@ -5246,6 +5358,14 @@
   "published": "2024-08-23",
   "summary": "Insight into how Shopify created a seamless one-click manual testing experience (known as \"tophatting\") for mobile applications by creating a macOS app.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "81af00e7e543": {
+  "url": "https://www.uber.com/blog/2019-highlights",
+  "title": "Year in Review: 2019 Highlights from the Uber Engineering Blog",
+  "company": "Uber",
+  "published": "2019-12-19",
+  "summary": "To cap off 2019, the Uber Engineering Blog editors present a selection of popular articles covering a range of topics, from AI to mobile development.",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "8277c7acf497": {
   "url": "https://engineering.fb.com/2019/02/22/open-source/react-hooks",
@@ -6159,6 +6279,14 @@
   "summary": "Sapling is a new Git-compatible source control client. Sapling emphasizes usability while also scaling to the largest repositories in the world. ReviewStack is a demonstration code review UI for GitHu",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "939fbf2c4a28": {
+  "url": "https://dropbox.tech/frontend/redux-with-code-splitting-and-type-checking",
+  "title": "Redux with Code-Splitting and Type Checking",
+  "company": "Dropbox",
+  "published": "2019-07-16",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "93cdb1652837": {
   "url": "https://eng.snap.com/snap-video-compression",
   "title": "Snap Video Compression",
@@ -6471,6 +6599,14 @@
   "summary": "In 2022, Shopify's Bug Bounty Program is doubling the maximum reward to $100,000 and moving key services into the highest severity level.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "9a9b67cb6aea": {
+  "url": "https://dropbox.tech/frontend/the-programmer-mindset-main-debug-loop",
+  "title": "The Programmer Mindset: Main Debug Loop",
+  "company": "Dropbox",
+  "published": "2019-07-02",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "9adde224cf8b": {
   "url": "https://engineering.zalando.com/posts/2022/02/principal-engineering-at-zalando.html",
   "title": "Principal Engineering at Zalando",
@@ -6758,6 +6894,14 @@
   "published": "2023-01-01",
   "summary": "At Spotify, change is a constant, and our agile coaches are here to help teams and leaders thrive as we evolve. With agile principles famously part of our DNA, Spotify doesn’t need “transformation coa",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "a0598e6d1efa": {
+  "url": "https://dropbox.tech/frontend/migrating-from-underscore-to-lodash",
+  "title": "Migrating from Underscore to Lodash",
+  "company": "Dropbox",
+  "published": "2018-09-05",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "a08ceb2d192a": {
   "url": "https://engineering.atspotify.com/2023/05/fleet-management-at-spotify-part-3-fleet-wide-refactoring",
@@ -7702,6 +7846,14 @@
   "published": "2020-12-22",
   "summary": "Learn how Grab stores driver locations and how these locations are used to find nearby drivers around you.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "b69496e7d1fe": {
+  "url": "https://dropbox.tech/frontend/how-we-reduced-the-size-of-our-javascript-bundles-by-33-percent",
+  "title": "How we reduced the size of our JavaScript bundles by 33%",
+  "company": "Dropbox",
+  "published": "2023-08-16",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "b6f7e42737f9": {
   "url": "https://engineering.fb.com/2024/03/21/networking-traffic/threads-has-entered-the-fediverse",
@@ -8879,6 +9031,14 @@
   "summary": "Import maps are great for both performance and developer experience, but their original limitations made them hard to use, especially at Shopify’s scale. We stepped up and pushed changes across the HT",
   "first_seen": "2026-11-29T10:41:35+00:00"
  },
+ "cf216d5b3530": {
+  "url": "https://www.uber.com/blog/2-features-to-help-make-pickups-smoother-2",
+  "title": "2 features to help make pickups smoother",
+  "company": "Uber",
+  "published": "2018-07-16",
+  "summary": "You’ve told us that pickups can be the most stressful part of driving. So we’re introducing 2 new ways to make it easier to coordinate with riders.",
+  "first_seen": "2026-11-29T13:31:00+00:00"
+ },
  "cfd9e449aca3": {
   "url": "https://engineering.fb.com/2020/05/08/web/facebook-redesign",
   "title": "Rebuilding our tech stack for the new Facebook.com",
@@ -9022,6 +9182,14 @@
   "published": "2026-03-12",
   "summary": "Conventional GraphQL execution uses depth-first traversal that incurs many hidden costs. We questioned why, rewrote it in a faster breadth-first manner, and saw dramatic results.",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "d348adbfc5c4": {
+  "url": "https://dropbox.tech/frontend/the-great-coffeescript-to-typescript-migration-of-2017",
+  "title": "The Great CoffeeScript to Typescript Migration of 2017",
+  "company": "Dropbox",
+  "published": "2020-05-13",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "d39b406d2d85": {
   "url": "https://engineering.fb.com/2018/08/17/connectivity/open-sourcing-facebooks-solar-powered-aircraft-design-tools",
@@ -10374,6 +10542,14 @@
   "published": "2018-10-24",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "f46065f1fd62": {
+  "url": "https://dropbox.tech/machine-learning/how-image-search-works-at-dropbox",
+  "title": "How image search works at Dropbox",
+  "company": "Dropbox",
+  "published": "2021-05-11",
+  "summary": "",
+  "first_seen": "2026-11-29T13:31:00+00:00"
  },
  "f4909c5f0f3a": {
   "url": "https://engineering.atspotify.com/2019/09/techbytes-typescript-from-assess-to-use",

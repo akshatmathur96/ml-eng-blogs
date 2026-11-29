@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T13:02:19+00:00",
+ "updated_at": "2026-11-29T13:31:00+00:00",
  "articles": [
   {
    "id": "4f12c489dc5e",
@@ -3825,6 +3825,20 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "7d84109a29d1",
+   "url": "https://dropbox.tech/machine-learning/llm-human-labeling-improving-search-relevance-dropbox-dash",
+   "title": "Using LLMs to amplify human labeling and improve Dash search relevance",
+   "company": "Dropbox",
+   "published": "2026-02-26",
+   "summary": "How we train Dash's search ranking models with a mix of human and LLM-assisted labeling.",
+   "categories": [
+    "search",
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
+  },
+  {
    "id": "3428608efaf5",
    "url": "https://tech.instacart.com/our-early-journey-to-transform-instacarts-discovery-recommendations-with-llms-cf4591a8602b",
    "title": "Our Early Journey to Transform Instacart’s Discovery Recommendations with LLMs",
@@ -3916,6 +3930,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "472d1c28beee",
+   "url": "https://dropbox.tech/machine-learning/how-low-bit-inference-enables-efficient-ai",
+   "title": "How low-bit inference enables efficient AI",
+   "company": "Dropbox",
+   "published": "2026-02-12",
+   "summary": "Making products like Dropbox Dash accessible to individuals and businesses means tackling new challenges around efficiency and resource use.",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "8fd262687875",
@@ -4295,6 +4322,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "ae8ccef35962",
+   "url": "https://dropbox.tech/machine-learning/feature-store-powering-realtime-ai-in-dropbox-dash",
+   "title": "Inside the feature store powering real-time AI in Dropbox Dash",
+   "company": "Dropbox",
+   "published": "2025-12-18",
+   "summary": "The feature store is a critical part of how we rank and retrieve the right context across your work.",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "c912995ee636",
@@ -4688,6 +4728,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "7021a1dee75e",
+   "url": "https://dropbox.tech/machine-learning/how-dash-uses-context-engineering-for-smarter-ai",
+   "title": "How Dash uses context engineering for smarter AI",
+   "company": "Dropbox",
+   "published": "2025-11-17",
+   "summary": "Building effective, agentic AI isn’t just about adding more; it’s about helping the model focus on what matters most.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
+  },
+  {
    "id": "e5988fadeccc",
    "url": "https://research.google/blog/a-new-quantum-toolkit-for-optimization",
    "title": "A new quantum toolkit for optimization",
@@ -4979,6 +5032,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "3aaa6e794471",
+   "url": "https://dropbox.tech/machine-learning/halfquadratic-quantization-of-large-machine-learning-models",
+   "title": "Half-Quadratic Quantization of large machine learning models",
+   "company": "Dropbox",
+   "published": "2025-10-22",
+   "summary": "Learn how Half-Quadratic Quantization (HQQ) makes it easy to compress large AI models without sacrificing accuracy—no calibration data required.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
+  },
+  {
    "id": "d6315448309d",
    "url": "https://research.google/blog/a-verifiable-quantum-advantage",
    "title": "A verifiable quantum advantage",
@@ -5251,6 +5317,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "fc6660086d92",
+   "url": "https://dropbox.tech/machine-learning/practical-blueprint-evaluating-conversational-ai-at-scale-dash",
+   "title": "A practical blueprint for evaluating conversational AI at scale",
+   "company": "Dropbox",
+   "published": "2025-10-02",
+   "summary": "Building Dropbox Dash taught us that in the foundation-model era, AI evaluations matter just as much as model training.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "396e245d8eee",
@@ -6888,6 +6967,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "a5c3bbc52120",
+   "url": "https://dropbox.tech/machine-learning/building-dash-rag-multi-step-ai-agents-business-users",
+   "title": "Building Dash: How RAG and AI agents help us meet the needs of businesses",
+   "company": "Dropbox",
+   "published": "2025-04-24",
+   "summary": "To meet the challenges of modern work in data-intensive environments, we ultimately turned to retrieval-augmented generation and AI agents.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
+  },
+  {
    "id": "03a8c92c5957",
    "url": "https://research.google/blog/improving-brain-models-with-zapbench",
    "title": "Improving brain models with ZAPBench",
@@ -7593,6 +7685,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "6a32eb123bf5",
+   "url": "https://dropbox.tech/machine-learning/selecting-model-semantic-search-dropbox-ai",
+   "title": "Selecting a model for semantic search at Dropbox scale",
+   "company": "Dropbox",
+   "published": "2024-12-11",
+   "summary": "Nautilus is our search engine for finding documents and other files in Dropbox. Here's how it created the foundation for us to build better search functionality to understand more nuanced queries.",
+   "categories": [
+    "search"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "b50bc6f62a19",
@@ -8982,6 +9087,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "acd7cfbd6187",
+   "url": "https://dropbox.tech/machine-learning/bringing-ai-powered-answers-and-summaries-to-file-previews-on-the-web",
+   "title": "Bringing AI-powered answers and summaries to file previews on the web",
+   "company": "Dropbox",
+   "published": "2024-07-11",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "bdcfb7bd9b43",
@@ -10984,6 +11102,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "2f6bec81b96a",
+   "url": "https://dropbox.tech/machine-learning/smart-move-ml-ai-file-organization-automation",
+   "title": "Putting everything in its right place with ML-powered file organization",
+   "company": "Dropbox",
+   "published": "2023-10-31",
+   "summary": "Smart move uses machine learning to analyze a user’s existing subfolder structure and suggest folders where they might want to move their files. Here's how the feature was built.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
+  },
+  {
    "id": "b86245e0fe56",
    "url": "https://www.amazon.science/blog/better-foundation-models-for-video-representation",
    "title": "Better foundation models for video representation",
@@ -11359,6 +11490,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "abec094b0d68",
+   "url": "https://dropbox.tech/machine-learning/using-ml-to-identify-date-formats-in-file-names",
+   "title": "Is this a date? Using ML to identify date formats in file names",
+   "company": "Dropbox",
+   "published": "2023-09-26",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "5622eed4cf54",
@@ -12082,6 +12226,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "4487a937b066",
+   "url": "https://dropbox.tech/machine-learning/prompt-injection-with-control-characters-openai-chatgpt-llm",
+   "title": "Don't you (forget NLP): Prompt injection with control characters in ChatGPT",
+   "company": "Dropbox",
+   "published": "2023-07-19",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "8aa810428b21",
@@ -14106,6 +14263,20 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "7282d707b81e",
+   "url": "https://dropbox.tech/machine-learning/accelerating-our-a-b-experiments-with-machine-learning-xr",
+   "title": "Accelerating our A/B experiments with machine learning",
+   "company": "Dropbox",
+   "published": "2023-01-24",
+   "summary": "",
+   "categories": [
+    "abtest",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "27616d55cd85",
@@ -20447,6 +20618,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "ebb85c1f9157",
+   "url": "https://dropbox.tech/machine-learning/optimizing-payments-with-machine-learning",
+   "title": "Optimizing payments with machine learning",
+   "company": "Dropbox",
+   "published": "2021-05-17",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
+  },
+  {
    "id": "bb352c457913",
    "url": "https://research.google/blog/learning-to-manipulate-deformable-objects",
    "title": "Learning to Manipulate Deformable Objects",
@@ -21437,6 +21621,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "2ff2e09dc03a",
+   "url": "https://dropbox.tech/machine-learning/cannes--how-ml-saves-us--1-7m-a-year-on-document-previews",
+   "title": "Cannes: How ML saves us $1.7M a year on document previews",
+   "company": "Dropbox",
+   "published": "2021-01-27",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "8bf563d9678f",
@@ -25409,6 +25606,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "34a1dabf893d",
+   "url": "https://dropbox.tech/machine-learning/using-machine-learning-to-predict-what-file-you-need-next-part-2",
+   "title": "Using machine learning to predict what file you need next, Part 2",
+   "company": "Dropbox",
+   "published": "2019-10-02",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
+  },
+  {
    "id": "dafa0dc3d0a9",
    "url": "https://research.google/blog/releasing-paws-and-paws-x-two-new-datasets-to-improve-natural-language-understanding-models",
    "title": "Releasing PAWS and PAWS-X: Two New Datasets to Improve Natural Language Understa",
@@ -26541,6 +26751,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "788a8469c5a8",
+   "url": "https://dropbox.tech/machine-learning/content-suggestions-machine-learning",
+   "title": "Using machine learning to predict what file you need next",
+   "company": "Dropbox",
+   "published": "2019-05-02",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "ece4b0c23ddd",
@@ -28221,6 +28444,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "1c903df70eca",
+   "url": "https://dropbox.tech/machine-learning/using-machine-learning-to-index-text-from-billions-of-images",
+   "title": "Using machine learning to index text from billions of images",
+   "company": "Dropbox",
+   "published": "2018-10-09",
+   "summary": "",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-11-29T13:31:00+00:00"
   },
   {
    "id": "1dfcd64774b7",

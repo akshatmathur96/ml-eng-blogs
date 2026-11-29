@@ -1,41 +1,8 @@
 {
  "since": "2018-01-01",
  "probe": false,
- "started": "2026-11-29T13:02:19+00:00",
+ "started": "2026-11-29T13:31:00+00:00",
  "sources": [
-  {
-   "source": "Amazon Science",
-   "strategies": [
-    {
-     "type": "sitemap",
-     "sitemaps_read": 112,
-     "urls_in_sitemaps": 18381,
-     "sample_unmatched": [
-      "https://www.amazon.science/publications/dynamo-amazons-highly-available-key-value-store",
-      "https://www.amazon.science/publications/accurate-endpointing-with-expected-pause-duration",
-      "https://www.amazon.science/publications/scalable-distributed-dnn-training-using-commodity-gpu-cloud-computing",
-      "https://www.amazon.science/publications/amazon-redshift-and-the-case-for-simpler-data-warehouses",
-      "https://www.amazon.science/publications/on-challenges-in-machine-learning-model-management"
-     ],
-     "found": 653,
-     "seconds": 111.1
-    }
-   ],
-   "candidates": 653,
-   "errors": 0,
-   "complete": true,
-   "new_candidates": 632,
-   "sample_urls": [
-    "https://www.amazon.science/blog/alexa-scientists-address-challenges-of-end-pointing",
-    "https://www.amazon.science/blog/alexa-scientists-present-two-new-techniques-that-improve-wake-word-performance",
-    "https://www.amazon.science/blog/making-alexa-more-friction-free",
-    "https://www.amazon.science/blog/amazon-and-university-of-sheffield-researchers-make-large-scale-fact-extraction-and-verification-dataset-publicly-available",
-    "https://www.amazon.science/blog/amazon-scientist-outlines-multilayer-system-for-smart-speaker-echo-cancellation-and-voice-enhancement"
-   ],
-   "seconds": 743.3,
-   "fetched": 632,
-   "added_ml": 632
-  },
   {
    "source": "Dropbox",
    "strategies": [
@@ -51,13 +18,13 @@
       "https://dropbox.tech/machine-learning"
      ],
      "found": 712,
-     "seconds": 0.5
+     "seconds": 0.3
     }
    ],
    "candidates": 712,
    "errors": 0,
    "complete": true,
-   "new_candidates": 702,
+   "new_candidates": 658,
    "sample_urls": [
     "https://dropbox.tech/application/crash-reporting-in-desktop-python-applications",
     "https://dropbox.tech/application/how-we-rolled-out-one-of-the-largest-python-3-migrations-ever",
@@ -65,235 +32,59 @@
     "https://dropbox.tech/application/scaling-mongodb-at-mailbox",
     "https://dropbox.tech/application/adding-ipv6-connectivity-support-to-the-dropbox-desktop-client"
    ],
-   "seconds": 702.2,
-   "fetched": 23,
-   "added_ml": 0
-  },
-  {
-   "source": "Google Research",
-   "strategies": [
-    {
-     "type": "sitemap",
-     "sitemaps_read": 3,
-     "urls_in_sitemaps": 21083,
-     "sample_unmatched": [
-      "https://research.google/",
-      "https://research.google/pubs/",
-      "https://research.google/pubs/bidding-languages-for-combinatorial-auctions/",
-      "https://research.google/pubs/de-rendering-the-worlds-revolutionary-artefacts/",
-      "https://research.google/pubs/expert-and-non-expert-attitudes-towards-secure-instant-messaging/"
-     ],
-     "found": 1636,
-     "seconds": 9.0
-    }
-   ],
-   "candidates": 1636,
-   "errors": 0,
-   "complete": true,
-   "new_candidates": 1586,
-   "sample_urls": [
-    "https://research.google/blog/summary-report-optimization-in-the-privacy-sandbox-attribution-reporting-api/",
-    "https://research.google/blog/improving-simulations-of-clouds-and-their-effects-on-climate/",
-    "https://research.google/blog/open-sourcing-project-guideline-a-platform-for-computer-vision-accessibility-technology/",
-    "https://research.google/blog/emerging-practices-for-society-centered-ai/",
-    "https://research.google/blog/responsible-ai-at-google-research-adversarial-testing-for-generative-ai-safety/"
-   ],
-   "seconds": 1605.1,
-   "fetched": 1029,
-   "added_ml": 1029
-  },
-  {
-   "source": "Grab",
-   "strategies": [
-    {
-     "type": "sitemap",
-     "sitemaps_read": 1,
-     "urls_in_sitemaps": 292,
-     "sample_unmatched": [
-      "https://engineering.grab.com/skills/pre-publishing-blog-tone-checker/SKILL",
-      "https://engineering.grab.com/",
-      "https://engineering.grab.com/categories/engineering/",
-      "https://engineering.grab.com/categories/design/",
-      "https://engineering.grab.com/categories/data-science/"
-     ],
-     "found": 225,
-     "seconds": 0.2
-    }
-   ],
-   "candidates": 225,
-   "errors": 0,
-   "complete": true,
-   "new_candidates": 215,
-   "sample_urls": [
-    "https://engineering.grab.com/dealing-with-the-meltdown-patch-at-grab",
-    "https://engineering.grab.com/deep-dive-into-database-timeouts-in-rails",
-    "https://engineering.grab.com/experiment-chat-booking-cancellations",
-    "https://engineering.grab.com/introducing-grab-kit",
-    "https://engineering.grab.com/building-grab-s-experimentation-platform"
-   ],
-   "seconds": 215.2,
-   "fetched": 213,
-   "added_ml": 42
-  },
-  {
-   "source": "Meta",
-   "strategies": [
-    {
-     "type": "paged_feed",
-     "stopped": "page 66: older than since",
-     "pages": 66,
-     "found": 594,
-     "seconds": 65.4
-    }
-   ],
-   "candidates": 594,
-   "errors": 0,
-   "complete": true,
-   "new_candidates": 585,
-   "sample_urls": [
-    "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
-    "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/",
-    "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
-    "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
-    "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/"
-   ],
-   "seconds": 65.4,
-   "fetched": 570,
-   "added_ml": 186
-  },
-  {
-   "source": "Shopify",
-   "strategies": [
-    {
-     "type": "paged_feed",
-     "stopped": "page 2: no new items",
-     "pages": 2,
-     "found": 441,
-     "seconds": 1.3
-    },
-    {
-     "type": "sitemap",
-     "sitemaps_read": 1,
-     "urls_in_sitemaps": 441,
-     "sample_unmatched": [],
-     "found": 378,
-     "seconds": 0.8
-    }
-   ],
-   "candidates": 441,
-   "errors": 0,
-   "complete": true,
-   "new_candidates": 391,
-   "sample_urls": [
-    "https://shopify.engineering/secure-agentic-apps",
-    "https://shopify.engineering/cyber-chaos-monkey",
-    "https://shopify.engineering/generative-discovery",
-    "https://shopify.engineering/shopify-app-rebuild",
-    "https://shopify.engineering/reflex"
-   ],
-   "seconds": 2.1,
-   "fetched": 328,
-   "added_ml": 17
-  },
-  {
-   "source": "Snap",
-   "strategies": [
-    {
-     "type": "sitemap",
-     "sitemaps_read": 1,
-     "urls_in_sitemaps": 55,
-     "sample_unmatched": [
-      "https://eng.snap.com/",
-      "https://eng.snap.com/blog"
-     ],
-     "found": 53,
-     "seconds": 0.2
-    }
-   ],
-   "candidates": 53,
-   "errors": 0,
-   "complete": true,
-   "new_candidates": 3,
-   "sample_urls": [
-    "https://eng.snap.com/agent-format",
-    "https://eng.snap.com/alchemist",
-    "https://eng.snap.com/applying_gpu_to_snap",
-    "https://eng.snap.com/ar-enabled-catalogs",
-    "https://eng.snap.com/build_a_reliable_system_in_a_microservices_world_at_snap"
-   ],
-   "seconds": 3.2,
-   "fetched": 3,
-   "added_ml": 0
-  },
-  {
-   "source": "Spotify",
-   "strategies": [
-    {
-     "type": "wayback",
-     "captured_urls": 2009,
-     "matched": 294,
-     "sample_unmatched": [
-      "https://engineering.atspotify.com/2013",
-      "https://engineering.atspotify.com/2013/01/28/finding-the-right-needle-in-the-kernel-haystack",
-      "https://engineering.atspotify.com/2013/01/28/rock-the-night",
-      "https://engineering.atspotify.com/2013/02",
-      "https://engineering.atspotify.com/2013/02/15/organizing-a-hack-week"
-     ],
-     "found": 294,
-     "seconds": 50.8
-    }
-   ],
-   "candidates": 294,
-   "errors": 20,
-   "complete": true,
-   "new_candidates": 291,
-   "sample_urls": [
-    "https://engineering.atspotify.com/2013/01/finding-the-right-needle-in-the-kernel-haystack",
-    "https://engineering.atspotify.com/2013/01/rock-the-night",
-    "https://engineering.atspotify.com/2013/02/15",
-    "https://engineering.atspotify.com/2013/02/in-praise-of-boring-technology",
-    "https://engineering.atspotify.com/2013/02/organizing-a-hack-week"
-   ],
-   "seconds": 350.4,
-   "fetched": 192,
-   "added_ml": 38
-  },
-  {
-   "source": "Spotify Research",
-   "strategies": [
-    {
-     "type": "wayback",
-     "captured_urls": 2490,
-     "matched": 144,
-     "sample_unmatched": [
-      "https://research.atspotify.com/",
-      "https://research.atspotify.com/",
-      "https://research.atspotify.com/",
-      "https://research.atspotify.com/",
-      "https://research.atspotify.com/"
-     ],
-     "found": 144,
-     "seconds": 122.0
-    }
-   ],
-   "candidates": 144,
-   "errors": 4,
-   "complete": true,
-   "new_candidates": 140,
-   "sample_urls": [
-    "https://research.atspotify.com/2018/07/understanding-and-evaluating-user-satisfaction-with-music-discovery",
-    "https://research.atspotify.com/2018/10/towards-a-fair-marketplace-trade-off-between-relevance-fairness-satisfaction-in-recsys",
-    "https://research.atspotify.com/2019/05/deriving-user-and-content-specific-rewards-for-contextual-bandits",
-    "https://research.atspotify.com/2019/07/environmental-changes-and-the-dynamics-of-musical-identity",
-    "https://research.atspotify.com/2019/10/spotify-at-recsys-2019"
-   ],
-   "seconds": 261.9,
-   "fetched": 101,
-   "added_ml": 101
+   "seconds": 658.1,
+   "skip_reasons": {
+    "before_since": 8,
+    "unparseable_or_robots": 614
+   },
+   "skip_samples": {
+    "before_since": [
+     "https://dropbox.tech/frontend/creating-a-culture-of-accessibility",
+     "https://dropbox.tech/machine-learning/augmented-camera-previews-for-the-dropbox-android-document-scanner",
+     "https://dropbox.tech/machine-learning/creating-a-modern-ocr-pipeline-using-computer-vision-and-deep-learning",
+     "https://dropbox.tech/machine-learning/fast-document-rectification-and-enhancement"
+    ],
+    "unparseable_or_robots": [
+     "https://dropbox.tech/machine-learning/optimizing-dropbox-dash-relevance-judge-with-dspy",
+     "https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents",
+     "https://dropbox.tech/developers/dbx-platform-launches-with-three-new-apis",
+     "https://dropbox.tech/developers/api-v1-shutdown-details"
+    ]
+   },
+   "fetched": 36,
+   "added_ml": 18
   },
   {
    "source": "Uber",
    "strategies": [
+    {
+     "type": "wayback",
+     "captured_urls": 16685,
+     "matched": 655,
+     "sample_unmatched": [
+      "https://eng.uber.com/",
+      "https://eng.uber.com/2018-uber-interns/embed",
+      "https://eng.uber.com/2018-uber-interns/feed",
+      "https://eng.uber.com/2019-highlights/feed",
+      "https://eng.uber.com/3d-tiles-loadersgl/feed"
+     ],
+     "found": 549,
+     "seconds": 75.6
+    },
+    {
+     "type": "wayback",
+     "captured_urls": 23242,
+     "matched": 2470,
+     "sample_unmatched": [
+      "https://www.uber.com/blog",
+      "https://www.uber.com/blog/%22,%22openInNewTab%22:false,%22text%22:%22%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A5%89%E0%A4%97%22,%22data-tracking-name%22:%22_eec9ad33-2623-400f-8403-f7e01c3c18d4_group1.childNodes%5B4%5D.link_cta9%22%7D%7D,%7B%22link%22:%7B%22ariaLabel%22:",
+      "https://www.uber.com/blog/%22,%22openInNewTab%22:false,%22text%22:%22Blog%22,%22data-tracking-name%22:%22_eec9ad33-2623-400f-8403-f7e01c3c18d4_group1.childNodes%5B4%5D.link_cta9%22%7D%7D,%7B%22link%22:%7B%22ariaLabel%22:",
+      "https://www.uber.com/blog/%22,%22openInNewTab%22:false,%22text%22:%22Blogg%22,%22data-tracking-name%22:%22_eec9ad33-2623-400f-8403-f7e01c3c18d4_group1.childNodes%5B4%5D.link_cta9%22%7D%7D,%7B%22link%22:%7B%22ariaLabel%22:",
+      "https://www.uber.com/blog/%22,%22openInNewTab%22:false,%22text%22:%22Blogi%22,%22data-tracking-name%22:%22_eec9ad33-2623-400f-8403-f7e01c3c18d4_group1.childNodes%5B4%5D.link_cta9%22%7D%7D,%7B%22link%22:%7B%22ariaLabel%22:"
+     ],
+     "found": 2227,
+     "seconds": 68.2
+    },
     {
      "type": "wayback",
      "captured_urls": 553,
@@ -306,83 +97,42 @@
       "https://www.uber.com/en-US/blog/business/page/2"
      ],
      "found": 412,
-     "seconds": 107.0
+     "seconds": 7.3
     }
    ],
-   "candidates": 412,
-   "errors": 1,
+   "candidates": 3188,
+   "errors": 556,
    "complete": true,
-   "new_candidates": 412,
+   "new_candidates": 3169,
    "sample_urls": [
-    "https://www.uber.com/en-US/blog/1-833-use-uber",
-    "https://www.uber.com/en-US/blog/5-star-rider",
-    "https://www.uber.com/en-US/blog/5-virtual-gift-ideas",
-    "https://www.uber.com/en-US/blog/5-ways-to-build-customer-loyalty-delivery-and-pickup",
-    "https://www.uber.com/en-US/blog/6-spring-cleaning-tips-online-offerings"
+    "https://eng.uber.com/2017-highlights",
+    "https://eng.uber.com/2017-open-source",
+    "https://eng.uber.com/2018-highlights",
+    "https://eng.uber.com/2018-uber-interns",
+    "https://eng.uber.com/2019-highlights"
    ],
-   "seconds": 518.7,
-   "fetched": 13,
-   "added_ml": 1
-  },
-  {
-   "source": "Yelp",
-   "strategies": [
-    {
-     "type": "wayback",
-     "captured_urls": 0,
-     "matched": 0,
-     "sample_unmatched": [],
-     "found": 0,
-     "seconds": 98.1
-    }
-   ],
-   "candidates": 0,
-   "errors": 0,
-   "complete": true,
-   "new_candidates": 0,
-   "sample_urls": [],
-   "seconds": 98.1,
-   "fetched": 0,
+   "seconds": 3159.6,
+   "skip_reasons": {
+    "before_since": 4,
+    "unparseable_or_robots": 2435
+   },
+   "skip_samples": {
+    "before_since": [
+     "https://www.uber.com/blog/180-days-change-ratings-experience",
+     "https://www.uber.com/blog/180-days-of-change-earn-more-for-your-time-on-the-road",
+     "https://www.uber.com/blog/2017-in-the-rearview",
+     "https://www.uber.com/blog/2017-open-source"
+    ],
+    "unparseable_or_robots": [
+     "https://www.uber.com/blog/2019-pride-test-2",
+     "https://www.uber.com/blog/2021-changing-travel-manager-role",
+     "https://www.uber.com/blog/2022-earnings-trends",
+     "https://www.uber.com/blog/227972"
+    ]
+   },
+   "fetched": 4,
    "added_ml": 0
-  },
-  {
-   "source": "Zalando",
-   "strategies": [
-    {
-     "type": "feed_full",
-     "found": 100,
-     "seconds": 1.1
-    },
-    {
-     "type": "wayback",
-     "captured_urls": 1885,
-     "matched": 548,
-     "sample_unmatched": [
-      "https://engineering.zalando.com/posts/2014/03/images/0fb4c99a59145ef077c4d805220862284028db37_screen-shot-2015-05-27-at-18.09.48.png",
-      "https://engineering.zalando.com/posts/2014/03/images/4bf7f80bf07916a574eb6b7dd57880c0c51ecc7b_screen-shot-2015-05-27-at-18.09.57.png",
-      "https://engineering.zalando.com/posts/2014/03/images/4d626efc50d4a787d20c885a43d98e1731969bc1_screen-shot-2015-05-27-at-18.10.12.png",
-      "https://engineering.zalando.com/posts/2014/03/images/7df93b6e0eb3405eba9fb1b6bfdaa2d184405f9c_screen-shot-2015-05-27-at-18.22.40.png",
-      "https://engineering.zalando.com/posts/2014/03/images/84ba25146db5854d6463e1e5727fd352db1f8b57_screen-shot-2015-05-27-at-18.10.29.png"
-     ],
-     "found": 548,
-     "seconds": 23.3
-    }
-   ],
-   "candidates": 549,
-   "errors": 0,
-   "complete": true,
-   "new_candidates": 499,
-   "sample_urls": [
-    "https://engineering.zalando.com/posts/2026/10/upgrading-mlflow-pipelines.html",
-    "https://engineering.zalando.com/posts/2026/10/structure-automating-data-ingestion-with-a-rag-flywheel.html",
-    "https://engineering.zalando.com/posts/2026/10/thundering-herd-of-circuit-breakers.html",
-    "https://engineering.zalando.com/posts/2026/09/agentic-platform-open-sourcing-agentic-identity-broker.html",
-    "https://engineering.zalando.com/posts/2026/09/scaling-reliable-experimentation-in-two-sided-adtech-marketplace.html"
-   ],
-   "seconds": 472.9,
-   "fetched": 133,
-   "added_ml": 15
   }
  ],
- "finished": "2026-11-29T13:29:05+00:00"
+ "finished": "2026-11-29T14:23:39+00:00"
 }
