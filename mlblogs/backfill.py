@@ -267,6 +267,27 @@ def discover(f: Fetcher, src: dict, since: date, probe: bool = False) -> tuple[l
 
 # ------------------------------------------------------------------ per-source run
 
+_URL_DATE = re.compile(r"/(20\d\d)/(\d{1,2})(?:/(\d{1,2}))?/")
+
+
+def url_date(url: str) -> str | None:
+    """YYYY-MM[-DD] embedded in the path (/2019/03/slug, /2020/4/slug, /2019/03/05/slug)."""
+    m = _URL_DATE.search(urlsplit(url).path + "/")
+    if not m or not 1 <= int(m.group(2)) <= 12:
+        return None
+    return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3) or 1):02d}"
+
+
+def clean_site_title(title: str, company: str) -> str:
+    """Drop site names that pages append/prepend to og:title, e.g. 'X | Spotify Engineering',
+    'Zalando Engineering Blog - X'. Only removes segments naming the company or a blog."""
+    word = re.escape(company.split()[0].split(".")[0])
+    site = rf"[^|–—]*(?:{word}|\bblog\b)[^|–—]*"
+    t = re.sub(rf"\s+[|–—-]\s+{site}$", "", title, flags=re.I)
+    t = re.sub(rf"^{site}\s+[|–—-]\s+", "", t, flags=re.I)
+    return t.strip() or title
+
+
 def fetch_article(f: Fetcher, c: "Candidate | str", company: str) -> Post | None:
     """Read title/date/description from the blog's own page (robots.txt respected).
     If the page shows no date, the Internet Archive's first-capture date is used as an
@@ -276,7 +297,15 @@ def fetch_article(f: Fetcher, c: "Candidate | str", company: str) -> Post | None
     if not robots_allows(f.session, c.url):
         return None
     post = parse_article_page(f.get(c.url).text, c.url, company)
-    if post and not post.published and c.wayback_ts:
+    if not post:
+        return None
+    post.title = clean_site_title(post.title, company)
+    # A date in the URL beats a page date from another month: sites that migrated CMS
+    # (Spotify) stamp old posts with the migration date.
+    ud = url_date(c.url)
+    if ud and not (post.published or "").startswith(ud[:7]):
+        post.published = ud
+    if not post.published and c.wayback_ts:
         post.published = f"{c.wayback_ts[:4]}-{c.wayback_ts[4:6]}-{c.wayback_ts[6:8]}"
     return post
 

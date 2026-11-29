@@ -106,9 +106,13 @@ def test_wayback_is_an_address_index_only():
 
     p = backfill.fetch_article(f, cands["https://eng.example.com/2019/03/ranking-at-scale"], "E")
     assert (p.title, p.published) == ("Ranking at Scale", "2019-03-04")
-    # page has no date -> first-capture date as an approximation
+    # page has no date -> the date in the URL wins over the first-capture date
     p = backfill.fetch_article(f, cands["https://eng.example.com/2021/06/undated-page"], "E")
-    assert (p.title, p.published) == ("Undated", "2021-06-07")
+    assert (p.title, p.published) == ("Undated", "2021-06-01")
+    # ...and with no date anywhere else, first capture is the approximation
+    f.pages["https://eng.example.com/undated"] = article("No date anywhere")
+    c = backfill.Candidate("https://eng.example.com/undated", wayback_ts="20210607000000")
+    assert backfill.fetch_article(f, c, "E").published == "2021-06-07"
     # posts are only ever read from the live site, never from archived copies
     assert not any("/web/" in u for u in f.calls)
 
@@ -166,3 +170,25 @@ def test_main_end_to_end(root, monkeypatch):
     # second run fetches nothing new
     assert backfill.main(["--since", "2018-01-01"]) == 0
     assert len(load_json(root / "data" / "articles.json", None)["articles"]) == 1
+
+
+def test_url_date_and_title_cleanup():
+    assert backfill.url_date("https://engineering.atspotify.com/2013/01/rock-the-night") == "2013-01-01"
+    assert backfill.url_date("https://research.atspotify.com/2020/4/podcasts") == "2020-04-01"
+    assert backfill.url_date("https://doordash.engineering/2019/03/05/ml-platform") == "2019-03-05"
+    assert backfill.url_date("https://netflixtechblog.com/post-abc") is None
+    c = backfill.clean_site_title
+    assert c("Rock the night | Spotify Engineering", "Spotify") == "Rock the night"
+    assert c("Zalando Engineering Blog - Writing Python scripts", "Zalando") == "Writing Python scripts"
+    assert c("From Monolith to Multicloud - Snap Engineering", "Snap") == "From Monolith to Multicloud"
+    assert c("Part 1 - Building the ML Platform", "Uber") == "Part 1 - Building the ML Platform"
+
+
+def test_url_date_overrides_migration_date():
+    url = "https://engineering.atspotify.com/2013/01/rock-the-night"
+    f = FakeFetcher({url: article("Rock the night | Spotify Engineering", "2022-05-25")})
+    p = backfill.fetch_article(f, url, "Spotify")
+    assert (p.title, p.published) == ("Rock the night", "2013-01-01")
+    url2 = "https://engineering.atspotify.com/2019/03/ok-post"
+    f = FakeFetcher({url2: article("OK", "2019-03-14")})
+    assert backfill.fetch_article(f, url2, "Spotify").published == "2019-03-14"  # same month: keep exact day
