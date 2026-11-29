@@ -359,6 +359,13 @@ def run_source(f: Fetcher, src: dict, since: date, known: set[str], deadline: fl
         else:
             res["posts"].append(post)
     res["seconds"] = round(time.monotonic() - t0, 1)
+    by_reason: dict[str, list[str]] = {}
+    for c in fresh:
+        r = res["skipped"].get(article_id(c.url))
+        if r:
+            by_reason.setdefault(r, []).append(c.url)
+    res["skip_reasons"] = {r: len(v) for r, v in by_reason.items()}
+    res["skip_samples"] = {r: v[:4] for r, v in by_reason.items()}
     return res
 
 
@@ -373,6 +380,8 @@ def main(argv=None) -> int:
     ap.add_argument("--sources", help="comma-separated source names (default: all with an archive config)")
     ap.add_argument("--probe", action="store_true", help="discovery only; write data/backfill_report.json")
     ap.add_argument("--max-minutes", type=float, default=300)
+    ap.add_argument("--retry-skipped", action="store_true",
+                    help="retry posts previously skipped as unparseable/robots/no_date")
     args = ap.parse_args(argv)
 
     since = date.fromisoformat(args.since)
@@ -389,6 +398,8 @@ def main(argv=None) -> int:
     articles = {a["id"]: a for a in load_json(ARTICLES_PATH, {"articles": []})["articles"]}
     rejected: dict = load_json(REJECTED_PATH, {})
     skipped: dict = load_json(SKIPPED_PATH, {})
+    if args.retry_skipped:
+        skipped = {k: v for k, v in skipped.items() if v in ("before_since", "duplicate_title")}
     known = set(articles) | set(rejected) | set(skipped)
     clf = None if args.probe else make_classifier(cat_cfg["categories"], cat_cfg.get("ml_signal_keywords", []))
     all_ml = {s["name"] for s in sources if s.get("all_ml")}

@@ -17,6 +17,10 @@ on:
         description: "Probe only: check which archive strategies work, fetch nothing"
         type: boolean
         default: false
+      retry_skipped:
+        description: "Retry posts skipped earlier as unreadable (after fixing a source's config)"
+        type: boolean
+        default: false
       reclassify:
         description: "Re-run the classifier over stored posts first (after category changes)"
         type: boolean
@@ -57,8 +61,9 @@ jobs:
           SINCE: ${{ inputs.since }}
           SOURCES: ${{ inputs.sources }}
           PROBE: ${{ inputs.probe && '--probe' || '' }}
+          RETRY: ${{ inputs.retry_skipped && '--retry-skipped' || '' }}
         run: |
-          python -m mlblogs.backfill --since "$SINCE" ${SOURCES:+--sources "$SOURCES"} $PROBE --max-minutes 310
+          python -m mlblogs.backfill --since "$SINCE" ${SOURCES:+--sources "$SOURCES"} $PROBE $RETRY --max-minutes 310
 
       - name: Commit data
         if: always()
