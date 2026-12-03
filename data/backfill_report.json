@@ -1,138 +1,129 @@
 {
  "since": "2018-01-01",
  "probe": false,
- "started": "2026-11-29T13:31:00+00:00",
+ "started": "2026-12-03T07:55:05+00:00",
  "sources": [
   {
-   "source": "Dropbox",
+   "source": "Scale AI",
    "strategies": [
     {
-     "type": "sitemap",
-     "sitemaps_read": 1,
-     "urls_in_sitemaps": 728,
-     "sample_unmatched": [
-      "https://dropbox.tech",
-      "https://dropbox.tech/application",
-      "https://dropbox.tech/mobile",
-      "https://dropbox.tech/frontend",
-      "https://dropbox.tech/machine-learning"
-     ],
-     "found": 712,
-     "seconds": 0.3
+     "type": "paged_html",
+     "stopped": "page 2: no new links",
+     "found": 4,
+     "seconds": 1.4
     }
    ],
-   "candidates": 712,
+   "candidates": 4,
    "errors": 0,
    "complete": true,
-   "new_candidates": 658,
+   "new_candidates": 0,
    "sample_urls": [
-    "https://dropbox.tech/application/crash-reporting-in-desktop-python-applications",
-    "https://dropbox.tech/application/how-we-rolled-out-one-of-the-largest-python-3-migrations-ever",
-    "https://dropbox.tech/application/dropbox-paper-emojis-and-exformation",
-    "https://dropbox.tech/application/scaling-mongodb-at-mailbox",
-    "https://dropbox.tech/application/adding-ipv6-connectivity-support-to-the-dropbox-desktop-client"
+    "https://scale.com/blog/the-anatomy-of-ai-deployment",
+    "https://scale.com/blog/scale-at-gtc-dc",
+    "https://scale.com/blog/hardening-nemotron-at-the-model-layer",
+    "https://scale.com/blog/scale-appoints-paul-vogel-as-chief-financial-officer"
    ],
-   "seconds": 658.1,
-   "skip_reasons": {
-    "before_since": 8,
-    "unparseable_or_robots": 614
-   },
-   "skip_samples": {
-    "before_since": [
-     "https://dropbox.tech/frontend/creating-a-culture-of-accessibility",
-     "https://dropbox.tech/machine-learning/augmented-camera-previews-for-the-dropbox-android-document-scanner",
-     "https://dropbox.tech/machine-learning/creating-a-modern-ocr-pipeline-using-computer-vision-and-deep-learning",
-     "https://dropbox.tech/machine-learning/fast-document-rectification-and-enhancement"
-    ],
-    "unparseable_or_robots": [
-     "https://dropbox.tech/machine-learning/optimizing-dropbox-dash-relevance-judge-with-dspy",
-     "https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents",
-     "https://dropbox.tech/developers/dbx-platform-launches-with-three-new-apis",
-     "https://dropbox.tech/developers/api-v1-shutdown-details"
-    ]
-   },
-   "fetched": 36,
-   "added_ml": 18
+   "seconds": 1.4,
+   "skip_reasons": {},
+   "skip_samples": {},
+   "fetched": 0,
+   "added_ml": 0
   },
   {
-   "source": "Uber",
+   "source": "Snorkel AI",
    "strategies": [
     {
-     "type": "wayback",
-     "captured_urls": 16685,
-     "matched": 655,
-     "sample_unmatched": [
-      "https://eng.uber.com/",
-      "https://eng.uber.com/2018-uber-interns/embed",
-      "https://eng.uber.com/2018-uber-interns/feed",
-      "https://eng.uber.com/2019-highlights/feed",
-      "https://eng.uber.com/3d-tiles-loadersgl/feed"
-     ],
-     "found": 549,
-     "seconds": 75.6
-    },
-    {
-     "type": "wayback",
-     "captured_urls": 23242,
-     "matched": 2470,
-     "sample_unmatched": [
-      "https://www.uber.com/blog",
-      "https://www.uber.com/blog/%22,%22openInNewTab%22:false,%22text%22:%22%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A5%89%E0%A4%97%22,%22data-tracking-name%22:%22_eec9ad33-2623-400f-8403-f7e01c3c18d4_group1.childNodes%5B4%5D.link_cta9%22%7D%7D,%7B%22link%22:%7B%22ariaLabel%22:",
-      "https://www.uber.com/blog/%22,%22openInNewTab%22:false,%22text%22:%22Blog%22,%22data-tracking-name%22:%22_eec9ad33-2623-400f-8403-f7e01c3c18d4_group1.childNodes%5B4%5D.link_cta9%22%7D%7D,%7B%22link%22:%7B%22ariaLabel%22:",
-      "https://www.uber.com/blog/%22,%22openInNewTab%22:false,%22text%22:%22Blogg%22,%22data-tracking-name%22:%22_eec9ad33-2623-400f-8403-f7e01c3c18d4_group1.childNodes%5B4%5D.link_cta9%22%7D%7D,%7B%22link%22:%7B%22ariaLabel%22:",
-      "https://www.uber.com/blog/%22,%22openInNewTab%22:false,%22text%22:%22Blogi%22,%22data-tracking-name%22:%22_eec9ad33-2623-400f-8403-f7e01c3c18d4_group1.childNodes%5B4%5D.link_cta9%22%7D%7D,%7B%22link%22:%7B%22ariaLabel%22:"
-     ],
-     "found": 2227,
-     "seconds": 68.2
-    },
-    {
-     "type": "wayback",
-     "captured_urls": 553,
-     "matched": 412,
-     "sample_unmatched": [
-      "https://www.uber.com/en-US/blog",
-      "https://www.uber.com/en-US/blog/aresdb/%5C%5Cu0022",
-      "https://www.uber.com/en-US/blog/arizona/1-833-use-uber",
-      "https://www.uber.com/en-US/blog/boston/mbta",
-      "https://www.uber.com/en-US/blog/business/page/2"
-     ],
-     "found": 412,
-     "seconds": 7.3
+     "type": "paged_feed",
+     "stopped": "page 5: 404 Client Error: Not Found for url: https://snorkel.ai/feed/?paged=5",
+     "pages": 5,
+     "found": 366,
+     "seconds": 4.8
     }
    ],
-   "candidates": 3188,
-   "errors": 556,
+   "candidates": 366,
+   "errors": 0,
    "complete": true,
-   "new_candidates": 3169,
+   "new_candidates": 316,
    "sample_urls": [
-    "https://eng.uber.com/2017-highlights",
-    "https://eng.uber.com/2017-open-source",
-    "https://eng.uber.com/2018-highlights",
-    "https://eng.uber.com/2018-uber-interns",
-    "https://eng.uber.com/2019-highlights"
+    "https://s46486.pcdn.co/blog/paperena-steering-ai-scientists-toward-valid-and-trustworthy-research/",
+    "https://snorkel.ai/blog/what-is-benchmaxxing/",
+    "https://research.snorkel.ai/thoughts/eval-the-evals/",
+    "https://snorkel.ai/blog/paper2agent-reimagining-research-papers-as-interactive-and-reliable-ai-agents/",
+    "https://research.snorkel.ai/thoughts/gdpval-agents-rare-success/"
    ],
-   "seconds": 3159.6,
+   "seconds": 4.8,
+   "skip_reasons": {},
+   "skip_samples": {},
+   "fetched": 316,
+   "added_ml": 278
+  },
+  {
+   "source": "Stripe",
+   "strategies": [
+    {
+     "type": "paged_html",
+     "stopped": "page 15: no new links",
+     "found": 239,
+     "seconds": 13.5
+    }
+   ],
+   "candidates": 239,
+   "errors": 0,
+   "complete": true,
+   "new_candidates": 230,
+   "sample_urls": [
+    "https://stripe.com/blog/industry",
+    "https://stripe.com/blog/why-global-workers-are-driving-demand-for-stablecoin-payouts",
+    "https://stripe.com/blog/product",
+    "https://stripe.com/blog/reduce-fx-costs-with-stripe",
+    "https://stripe.com/blog/mapping-the-ai-economy"
+   ],
+   "seconds": 243.2,
    "skip_reasons": {
-    "before_since": 4,
-    "unparseable_or_robots": 2435
+    "no_date": 2,
+    "before_since": 50
    },
    "skip_samples": {
-    "before_since": [
-     "https://www.uber.com/blog/180-days-change-ratings-experience",
-     "https://www.uber.com/blog/180-days-of-change-earn-more-for-your-time-on-the-road",
-     "https://www.uber.com/blog/2017-in-the-rearview",
-     "https://www.uber.com/blog/2017-open-source"
+    "no_date": [
+     "https://stripe.com/blog/engineering",
+     "https://stripe.com/blog/accept-ach-payments"
     ],
-    "unparseable_or_robots": [
-     "https://www.uber.com/blog/2019-pride-test-2",
-     "https://www.uber.com/blog/2021-changing-travel-manager-role",
-     "https://www.uber.com/blog/2022-earnings-trends",
-     "https://www.uber.com/blog/227972"
+    "before_since": [
+     "https://stripe.com/blog/operating-kubernetes",
+     "https://stripe.com/blog/query-connected-accounts-with-stripe-sigma",
+     "https://stripe.com/blog/express-for-business",
+     "https://stripe.com/blog/india-private-beta"
     ]
    },
-   "fetched": 4,
-   "added_ml": 0
+   "fetched": 167,
+   "added_ml": 21
+  },
+  {
+   "source": "Stripe Dev Blog",
+   "strategies": [
+    {
+     "type": "feed_full",
+     "found": 132,
+     "seconds": 0.5
+    }
+   ],
+   "candidates": 132,
+   "errors": 0,
+   "complete": true,
+   "new_candidates": 82,
+   "sample_urls": [
+    "https://stripe.dev/blog/transcending-borders-stripes-global-money-management-platform",
+    "https://stripe.dev/blog/learning-from-explanations",
+    "https://stripe.dev/blog/stripe-integration-evals-methodology",
+    "https://stripe.dev/blog/billing-customizations-change-how-discounts-are-applied",
+    "https://stripe.dev/blog/claimable-sandboxes-frictionless-stripe-accounts-for-agents"
+   ],
+   "seconds": 0.5,
+   "skip_reasons": {},
+   "skip_samples": {},
+   "fetched": 82,
+   "added_ml": 7
   }
  ],
- "finished": "2026-11-29T14:23:39+00:00"
+ "finished": "2026-12-03T07:59:08+00:00"
 }
