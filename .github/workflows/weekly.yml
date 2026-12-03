@@ -56,9 +56,7 @@ jobs:
         run: |
           git config user.name "ml-blogs-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || git commit -m "data: weekly crawl $(date -u +%F)"
-          git pull --rebase --quiet && git push
+          python -m mlblogs.gitsync "data: weekly crawl $(date -u +%F)"
 
       - name: Newsletter
         env:
@@ -76,9 +74,9 @@ jobs:
       - name: Commit newsletter state
         if: always()
         run: |
-          git add data/
-          git diff --cached --quiet || git commit -m "data: newsletter sent $(date -u +%F)"
-          git pull --rebase --quiet && git push
+          git config user.name "ml-blogs-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m mlblogs.gitsync "data: newsletter sent $(date -u +%F)"
 
       - name: Fail if most sources failed
         if: steps.crawl.outcome == 'failure'
