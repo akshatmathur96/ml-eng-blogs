@@ -143,9 +143,9 @@ sources:
     company: Anthropic
     type: html
     list_url: https://www.anthropic.com/engineering
-    link_pattern: '^https://(www\.)?anthropic\.com/engineering/[A-Za-z0-9-]+$'
+    # the engineering index links its posts under /engineering/ and /research/
+    link_pattern: '^https://(www\.)?anthropic\.com/(engineering|research)/[A-Za-z0-9-]+$'
     max_new: 40
-    all_ml: true
   - name: Snorkel AI
     type: rss
     url: https://snorkel.ai/feed/
