@@ -134,14 +134,16 @@ sources:
 
   # --- Enterprise AI vendors (technical posts, but expect some product marketing) ---
   - name: Scale AI
-    type: rss
-    url: https://scale.com/blog/rss
+    type: html
+    list_url: https://scale.com/blog
+    link_pattern: '^https://scale\.com/blog/[a-z0-9-]+$'
+    max_new: 30
     archive: {type: paged_html, url: 'https://scale.com/blog/pages/{n}', pattern: '^https://scale\.com/blog/[a-z0-9-]+$'}
   - name: Anthropic Engineering
     company: Anthropic
     type: html
     list_url: https://www.anthropic.com/engineering
-    link_pattern: '^https://www\.anthropic\.com/engineering/[A-Za-z0-9-]+$'
+    link_pattern: '^https://(www\.)?anthropic\.com/engineering/[A-Za-z0-9-]+$'
     max_new: 40
     all_ml: true
   - name: Snorkel AI

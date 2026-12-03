@@ -225,7 +225,10 @@ def fetch_html(session: requests.Session, src: dict, known_ids: set[str]) -> lis
     r.raise_for_status()
     links = extract_links(r.text, list_url, src["link_pattern"])
     if not links:
-        raise ValueError("no article links matched link_pattern (page layout changed?)")
+        every = extract_links(r.text, list_url, ".")
+        sample = [u for u in every if urlsplit(u).netloc == urlsplit(list_url).netloc][:6]
+        raise ValueError(f"no article links matched link_pattern ({len(every)} links on page, "
+                         f"{len(r.text)} bytes; same-site examples: {sample})")
     new_links = [u for u in links if article_id(u) not in known_ids][: src.get("max_new", 15)]
     posts = []
     for url in new_links:
