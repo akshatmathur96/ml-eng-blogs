@@ -23,6 +23,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:31:00+00:00"
  },
+ "0061038fb64e": {
+  "url": "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
+  "title": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
+  "company": "Stripe",
+  "published": "2026-11-23",
+  "summary": "SaaS platforms have long built for specific verticals. Now AI makes it practical to build for one merchant. At Stripe’s SaaS Platform Summit, founders and operators shared how custom software and embe",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "006a53bbde64": {
   "url": "https://engineering.zalando.com/posts/2024/07/end-to-end-test-probes-with-playwright.html",
   "title": "End-to-end test probes with Playwright",
@@ -663,6 +671,14 @@
   "summary": "We are releasing Winterfell, our implementation of a STARK prover/verifier to Crates.io Winterfell is an easy to use open source implementation of STARKs for security and privacy applications. One pot",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "0f5e9aecd8f4": {
+  "url": "https://stripe.dev/blog/pass-network-costs-to-your-connected-accounts",
+  "title": "From charging a blended rate to IC++: pass network costs to your connected accounts",
+  "company": "Stripe",
+  "published": "2026-08-10",
+  "summary": "SaaS platforms don't fit a single mold when it comes to payments pricing. An early-stage vertical software company needs simple, flexible tools to experiment and iterate. A platform moving upmarket ne",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "0fd1389cac31": {
   "url": "https://shopify.engineering/rails-business-systems-intergration-platform",
   "title": "Building a Business System Integration and Automation Platform at Shopify",
@@ -1095,6 +1111,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "1a0a640de98b": {
+  "url": "https://snorkel.ai/blog/osworld-2-0-why-computer-use-agents-fail-most-tasks",
+  "title": "OSWorld 2.0: Why Long-Horizon Computer-Use Agents Still Fail Four Out of Five Tasks",
+  "company": "Snorkel AI",
+  "published": "2026-09-03",
+  "summary": "Mengqi Yuan (XLANG Lab, University of Hong Kong) presents OSWorld 2.0, a benchmark of 108 long-horizon, real-world computer-use workflows where even frontier AI agents complete only 20.6% of tasks out",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "1a1c6119d95b": {
   "url": "https://medium.com/myntra-engineering/enhancing-myntra-app-performance-transitioning-from-gifs-to-videos-2aa275a29c34",
   "title": "Enhancing Myntra App performance: Transitioning from GIFs to Videos",
@@ -1102,6 +1126,14 @@
   "published": "2025-08-30",
   "summary": "Introduction In the fast-paced world of e-commerce, every millisecond and every pixel counts. At Myntra, where visual content drives discovery and engagement, we embarked on a critical mission: to rev",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "1a29ceeed465": {
+  "url": "https://stripe.dev/blog/production-ready-dev-stack-from-terminal",
+  "title": "Provision a production-ready dev stack from your terminal",
+  "company": "Stripe",
+  "published": "2026-03-26",
+  "summary": "Provision hosting, databases, auth, analytics, AI and other dev tools from the Stripe CLI. Stripe Projects creates real resources in your own provider accounts, securely syncs agent-ready credentials,",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "1a637a6f680d": {
   "url": "https://shopify.engineering/building-data-table-component-react",
@@ -1175,6 +1207,14 @@
   "summary": "The recent release of AV1, a new open, royalty-free video format, promises to be an important step forward in compression efficiency. Following our publication of detailed real-world AV1 benchmarking ",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "1bfc4b2e1698": {
+  "url": "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
+  "title": "Analyze your Stripe data directly with your agent",
+  "company": "Stripe",
+  "published": "2026-11-05",
+  "summary": "You can now use natural language to create an investor slide deck highlighting where your business outperformed in the previous quarter, or build a custom dashboard to understand why your Stripe reven",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "1c931e7e68ae": {
   "url": "https://engineering.zalando.com/posts/2024/06/failing-to-auto-scale-elasticsearch-in-kubernetes.html",
   "title": "Failing to Auto Scale Elasticsearch in Kubernetes",
@@ -1199,6 +1239,14 @@
   "summary": "We recently shared the work we did to rebuild our tech stack to support the redesigned Facebook.com. When that project began, we saw an opportunity to integrate greater accessibility into the site and",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "1d6b3fe9760a": {
+  "url": "https://stripe.dev/blog/learning-from-explanations",
+  "title": "Learning from explanations",
+  "company": "Stripe",
+  "published": "2026-11-19",
+  "summary": "Training on explanations helps Stripe make more precise risk assessments. We explain our two-stage SFT approach and how on-policy distillation restores the model’s ability to explain its decisions.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "1dc5c40578e8": {
   "url": "https://engineering.fb.com/2026/03/02/data-infrastructure/investing-in-infrastructure-metas-renewed-commitment-to-jemalloc",
   "title": "Investing in Infrastructure: Meta’s Renewed Commitment to jemalloc",
@@ -1206,6 +1254,14 @@
   "published": "2026-03-02",
   "summary": "Meta recognizes the long-term benefits of jemalloc, a high-performance memory allocator, in its software infrastructure. We are renewing focus on jemalloc, aiming to reduce maintenance needs and moder",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "1de50034cf29": {
+  "url": "https://snorkel.ai/blog/frontier-data-summit-2026-recap",
+  "title": "Frontier Data Summit 2026 Recap",
+  "company": "Snorkel AI",
+  "published": "2026-10-16",
+  "summary": "As agents get more capable, the data and evaluations that measure them have to become a science in their own right. Here are the sessions, takeaways and videos from the Frontier Data Summit. The post ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "1deebccdc3ff": {
   "url": "https://shopify.engineering/successfully-merging-work-1000-developers",
@@ -1255,6 +1311,22 @@
   "summary": "Meta has been working to shift its Android codebase from Java to Kotlin, a newer language for Android development that offers some key advantages over Java. We’ve even open sourced various examples an",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "1ee375cc4535": {
+  "url": "https://snorkel.ai/blog/opus-5-swe-bench-error-analysis",
+  "title": "Claude Opus 5: Performance and Error Analysis on Frontier Coding Tasks",
+  "company": "Snorkel AI",
+  "published": "2026-07-27",
+  "summary": "Anthropic’s Claude Opus 5 recently debuted as the second model overall on the current Senior SWE-bench leaderboard, behind Fable 5. It also achieves the highest score of any evaluated model on the ben",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
+ "1f48ef2963ad": {
+  "url": "https://research.snorkel.ai/thoughts/reward-hacking-coding-agents-peek-or-ask",
+  "title": "Ping or Peek: When agents prefer to peek at rewards over asking users for help",
+  "company": "Snorkel AI",
+  "published": "2026-11-05",
+  "summary": "The field of AI continues to suffer from two ongoing trends that we demonstrate here may be directly linked: (1) agents do not consistently ask users for clarification when tasks are ambiguous, and (2",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "1f5f1ec7dea2": {
   "url": "https://engineering.fb.com/2019/02/20/open-source/sparta",
   "title": "Open-sourcing SPARTA to make abstract interpretation easy",
@@ -1286,6 +1358,14 @@
   "published": "2022-11-09",
   "summary": "Shopify's Raman Lally delves into the Apollo GraphQL client cache and the life cycle of objects that are cached within it.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "1fee0829e3e9": {
+  "url": "https://shopify.engineering/webmcp",
+  "title": "Shipping WebMCP tools in storefronts and Checkout",
+  "company": "Shopify",
+  "published": "2026-12-01",
+  "summary": "What we learned deploying these tools at scale, the hurdles we hit, and the changes we propose for better agentic experiences.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "205f98e8d651": {
   "url": "https://engineering.fb.com/2018/12/21/security/dns-over-tls",
@@ -1479,6 +1559,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "246753b15065": {
+  "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+  "title": "Minions: Stripe’s one-shot, end-to-end coding agents",
+  "company": "Stripe",
+  "published": "2026-02-09",
+  "summary": "Minions are Stripe’s homegrown coding agents, responsible for more than a thousand pull requests merged each week. Though humans review the code, minions write it from start to finish. Learn how they ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "246ec6e83c07": {
   "url": "https://engineering.fb.com/2026/04/08/security/trust-but-canary-configuration-safety-at-scale-meta-tech-podcast",
   "title": "Trust But Canary: Configuration Safety at Scale",
@@ -1647,6 +1735,22 @@
   "summary": "Data lineage is an instrumental part of Meta’s Privacy Aware Infrastructure (PAI) initiative, a suite of technologies that efficiently protect user privacy. It is a critical and powerful tool for scal",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "278307c0d275": {
+  "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+  "title": "Minions: Stripe’s one-shot, end-to-end coding agents—Part 2",
+  "company": "Stripe",
+  "published": "2026-02-19",
+  "summary": "Minions are Stripe’s homegrown coding agents, responsible for more than a thousand pull requests merged each week. Though humans review the code, minions write it from start to finish. Learn how they ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
+ "27debf082148": {
+  "url": "https://shopify.engineering/bfcm-skate-game",
+  "title": "Inside Shopify’s 2026 BFCM skate game",
+  "company": "Shopify",
+  "published": "2026-12-02",
+  "summary": "We built a skate park around Shopify’s BFCM globe. Here’s how we squeezed a multiplayer browser game into less than 20 MB.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "281a68f594ee": {
   "url": "https://shopify.engineering/preparing-shopify-for-black-friday-cyber-monday",
   "title": "Preparing Shopify for Black Friday and Cyber Monday",
@@ -1702,6 +1806,14 @@
   "published": "2023-03-09",
   "summary": "To ensure our consumers continue to be well-protected, we need to ensure our data access measures are compliant with evolving security standards. With more s...",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "299a5e0edb31": {
+  "url": "https://stripe.dev/blog/building-a-data-plane-from-scratch-stripes-own-high-performance-distributed-proxy",
+  "title": "Building a data plane from scratch: Stripe’s own high-performance distributed proxy",
+  "company": "Stripe",
+  "published": "2026-08-26",
+  "summary": "To minimize failed payments for our users, Stripe targets 99.9995% reliability. As traffic grew beyond 1.6% of global GDP, this put intense strain on the service mesh. This is the story of the infrast",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "29c20f7c5c13": {
   "url": "https://engineering.fb.com/2022/07/14/data-infrastructure/owl-distributing-content-at-meta-scale",
@@ -1863,6 +1975,14 @@
   "summary": "TL;DR As part of Spotify’s goal to , we’ve made climate action one of our five technology pillars and have been integrating sustainability into our everyday engineering practices. This year, climate a",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "2cd994f65e4e": {
+  "url": "https://snorkel.ai/blog/grok-4-5-testing-results-how-spacexais-new-model-performs-on-real-professional-work",
+  "title": "Grok 4.5 Testing Results: How SpaceXAI’s New Model Performs on Real Professional Work",
+  "company": "Snorkel AI",
+  "published": "2026-07-08",
+  "summary": "We’ve evaluated Grok 4.5 on Snorkel’s GDPval+ dataset, Snorkel’s expert-created dataset of professional workplace reasoning tasks from across the economy. To compare performance against other frontier",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "2ce6a9cdc209": {
   "url": "https://eng.snap.com/shipping_two_apps_in_one_android",
   "title": "Shipping Two Apps in One on Android - Snap Engineering",
@@ -1870,6 +1990,14 @@
   "published": "2020-07-27",
   "summary": "",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "2d499d096632": {
+  "url": "https://snorkel.ai/blog/ai-agents-you-can-trust",
+  "title": "The standard for agents you can trust: Lessons from the federal front lines",
+  "company": "Snorkel AI",
+  "published": "2026-06-05",
+  "summary": "In the first installment of Agentic in Action — a series about real AI deployments, not demos — Snorkel AI’s Kevin Olivieri sat down with three people who have spent their careers where trust isn’t op",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "2dced1008629": {
   "url": "https://shopify.engineering/making-react-native-gestures-feel-natural",
@@ -1894,6 +2022,14 @@
   "published": "2023-05-16",
   "summary": "We’re rolling out MySQL Raft with the aim to eventually replace our current MySQL semisynchronous databases. The biggest win of MySQL Raft was simplification of the operation and making MySQL servers ",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "2e777ef57378": {
+  "url": "https://stripe.dev/blog/building-production-ready-stripe-subscriptions-kiro-powers",
+  "title": "Building production-ready Stripe subscriptions using Kiro powers",
+  "company": "Stripe",
+  "published": "2025-12-04",
+  "summary": "Learn how to build production-ready Stripe subscriptions faster using Kiro Powers. Implement secure payment flows, webhooks, and scalable architecture with AI assistance.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "2e8a0eacbc6b": {
   "url": "https://shopify.engineering/build-production-grade-workflow-sql-modelling",
@@ -1926,6 +2062,14 @@
   "published": "2022-12-27",
   "summary": "In 2020, we announced that React Native is the future of mobile at Shopify. As part of that journey, we’ve been migrating Shopify Mobile (our largest app at 300 screens per platform) from native to Re",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "2ef268d8d299": {
+  "url": "https://research.snorkel.ai/thoughts/checking-the-rubrics-rift-results-on-five-public-benchmarks",
+  "title": "Checking the Rubrics: RIFT Results on Five Public Benchmarks",
+  "company": "Snorkel AI",
+  "published": "2026-11-02",
+  "summary": "Rubric-based evaluation is now a common way to score the outputs of language models and agents (Hashemi et al., 2024; Wei et al., 2025), and rubrics also serve as the source of reward signals in train",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "2f483ae4bba4": {
   "url": "https://engineering.fb.com/2020/07/10/open-source/private-matching",
@@ -2039,6 +2183,22 @@
   "summary": "Engineering VP Josh Clemm deep-dives into how we think about knowledge graphs, indexes, MCP, and prompt optimization using tools like DSPy.",
   "first_seen": "2026-11-29T13:31:00+00:00"
  },
+ "3263c56279b8": {
+  "url": "https://stripe.dev/blog/billing-customizations-change-how-discounts-are-applied",
+  "title": "Billing customizations: change how discounts are applied",
+  "company": "Stripe",
+  "published": "2026-11-17",
+  "summary": "Standard Stripe coupons apply a fixed amount or percent off a product. When your discounting strategy is more specific - price-targeted offers, BOGO, interval-aware discounts, or caps that follow your",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
+ "32770c45c73c": {
+  "url": "https://research.snorkel.ai/thoughts/building-finqa-an-open-rl-environment-for-financial-reasoning-agents",
+  "title": "Building FinQA: An Open RL Environment for Financial Reasoning Agents",
+  "company": "Snorkel AI",
+  "published": "2026-03-30",
+  "summary": "TL;DR: We built FinQA — a financial question-answering environment with 290 expert-curated questions across 22 public companies, now available on OpenEnv. Agents use MCP tools to discover schemas, wri",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "32e39b564806": {
   "url": "https://medium.com/myntra-engineering/load-testing-without-touching-production-header-based-routing-with-linkerd-4d0442c27a73",
   "title": "Load Testing Without Touching Production: Header-Based Routing with Linkerd",
@@ -2062,6 +2222,14 @@
   "published": "2024-07-15",
   "summary": "Grab's Engineering team solves critical transportation challenges and makes transport freedom a reality for 620 million people in Southeast Asia.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "339ad2c780c7": {
+  "url": "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
+  "title": "Retention, context, trust: turning observability data into business impact",
+  "company": "Databricks",
+  "published": "2026-11-30",
+  "summary": "It's 2:00 AM and your checkout service is giving errors. Your observability tool...",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "33a75ad1f5f0": {
   "url": "https://engineering.grab.com/telematics-at-grab",
@@ -2207,6 +2375,14 @@
   "summary": "More than 3 billion people around the world rely on our services each month. On mobile, around 57 percent of people on Facebook for Android and 49 percent of those on Facebook for iOS use the app in a",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "35dc02cffbb6": {
+  "url": "https://stripe.dev/blog/building-with-agents-stripe-projects",
+  "title": "From init to deploy: building with agents and Stripe Projects",
+  "company": "Stripe",
+  "published": "2026-04-29",
+  "summary": "Stripe Projects makes it easy to spin up a useful, complex application that uses various SaaS providers. This post describes how one of our developer advocates built an internal transcript editing app",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "362dce25c09f": {
   "url": "https://engineering.fb.com/2018/08/06/security/fizz",
   "title": "Deploying TLS 1.3 at scale with Fizz, a performant open source TLS library",
@@ -2222,6 +2398,14 @@
   "published": "2020-03-24",
   "summary": "This blog post uncovers some interesting insights from our GrabChat data in Singapore, Malaysia, and Indonesia.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "36b14cfd928b": {
+  "url": "https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally",
+  "title": "How the fastest-growing enterprises on Stripe scale globally",
+  "company": "Stripe",
+  "published": "2026-10-27",
+  "summary": "Despite slower global economic growth and greater geopolitical fragmentation, the fastest-growing enterprises continue to look beyond their home markets and are investing in tools and workflows that m",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "36ba56606f1e": {
   "url": "https://shopify.engineering/solving-data-discovery-challenges-shopify",
@@ -2454,6 +2638,14 @@
   "published": "2020-03-20",
   "summary": "This blog post shares the most interesting data points from 2019 about our Singapore driver-partners.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "3bd5c86df8be": {
+  "url": "https://snorkel.ai/blog/collaborative-gym-a-framework-for-enabling-and-evaluating-human-agent-collaboration",
+  "title": "Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration",
+  "company": "Snorkel AI",
+  "published": "2026-06-04",
+  "summary": "At our latest Snorkel AI Reading Group, Yijia Shao (Stanford NLP) stopped by our San Francisco office to present Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration. A",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "3be5e6b4bf43": {
   "url": "https://engineering.zalando.com/posts/2023/06/context-based-experience-in-zalando.html",
@@ -2855,6 +3047,14 @@
   "summary": "We did a couple of new things in Wrapped this year, and one of these is a thing called Your Listening Personality. You got one. There are 16 of them, in total:",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "45ed7d00bf21": {
+  "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+  "title": "Give your agents controlled access to analyze your data and move funds",
+  "company": "Stripe",
+  "published": "2026-11-19",
+  "summary": "Stripe Treasury now lets agents transfer funds, convert currencies, and pay vendors within limits you set. Give agents the access they need to help run your business, with customizable controls and hu",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "45fa2188f820": {
   "url": "https://shopify.engineering/how-to-structure-data-teams",
   "title": "How to Structure Your Data Team for Maximum Influence",
@@ -3111,6 +3311,22 @@
   "summary": "As engineers working at Spotify, we frequently find ourselves explaining our robust data platform to fellow professionals who are contemplating embarking on a similar venture within their organization",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "4c31fe1ea4a7": {
+  "url": "https://snorkel.ai/blog/train-to-test-scaling-laws-reading-group",
+  "title": "Train-to-Test (T²) Scaling Laws: Why Reasoning Models Should Be Overtrained",
+  "company": "Snorkel AI",
+  "published": "2026-08-18",
+  "summary": "Nicholas Roberts presents Train-to-Test (T²) scaling laws, which jointly optimize model size, training tokens, and test-time samples—and show why reasoning models should be overtrained well beyond Chi",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
+ "4c4f3bdcd9b4": {
+  "url": "https://stripe.dev/blog/what-if-stripe-could-work-the-way-your-business-does",
+  "title": "What if Stripe could work the way your business does",
+  "company": "Stripe",
+  "published": "2026-09-07",
+  "summary": "Discover how Stripe Scripts, Workflows, Custom Objects, and UI extensions help businesses customize logic, data, and operations directly within Stripe.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "4c6446b13b3b": {
   "url": "https://www.uber.com/blog/2019-mlb-opening-day",
   "title": "Driving during MLB season",
@@ -3311,6 +3527,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "50c8f3a2f37f": {
+  "url": "https://stripe.dev/blog/tax-id-validation-at-checkout",
+  "title": "Compliance versus conversion: Tax ID validation at checkout",
+  "company": "Stripe",
+  "published": "2026-05-29",
+  "summary": "For product-led businesses, conversion is paramount, so an important consideration is deciding whether to implement synchronous or asynchronous tax ID validation in a checkout flow. One is friendlier ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "50dd04088eeb": {
   "url": "https://engineering.fb.com/2022/05/11/open-source/jest-openjs-foundation",
   "title": "Meta Open Source is transferring Jest to the OpenJS Foundation",
@@ -3335,6 +3559,14 @@
   "summary": "Dive into our journey of improving in-app translation experience amidst a post-COVID tourism boom. Discover how we overcame language detection hurdles, craft...",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "51984747e3ba": {
+  "url": "https://research.snorkel.ai/thoughts/when-partial-credit-opposes-completion",
+  "title": "When Partial Credit Opposes Completion",
+  "company": "Snorkel AI",
+  "published": "2026-10-15",
+  "summary": "AI agents are increasingly trusted with long, open-ended work. They fix bugs across large repositories, operate terminals for hours, and chain numerous tool calls toward a single goal. The strongest m",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "51d717604d6b": {
   "url": "https://engineering.grab.com/save-your-place-with-grab",
   "title": "Save Your Place with Grab!",
@@ -3358,6 +3590,14 @@
   "published": "2021-07-02",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "52b764ec1b8f": {
+  "url": "https://eng.snap.com/valdi",
+  "title": "Valdi 1.0 : Nine Years of Native UI at Snap Scale",
+  "company": "Snap",
+  "published": "2026-12-01",
+  "summary": "Valdi 1.0 is here: Snap's cross-platform UI framework, nearly nine years in the making, now with stable APIs, robust developer tools and a streamlined contribution process.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "52f650ae1160": {
   "url": "https://shopify.engineering/make-great-decisions-quickly-with-tomasp",
@@ -3551,6 +3791,14 @@
   "summary": "As cyberattacks get more advanced, authentication methods like one-time passwords (OTPs) and personal identification numbers (PINs) are no longer enough to p...",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "56a6ec608533": {
+  "url": "https://stripe.dev/blog/microservice-testing-with-apache-spark",
+  "title": "Scaling up your microservice testing with Apache Spark",
+  "company": "Stripe",
+  "published": "2026-06-01",
+  "summary": "Some microservices are difficult to test because their behavior depends on a long tail of inputs that are hard to model by hand. For that class of problem, Apache Spark's massive parallelism and linea",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "56b18b6915f3": {
   "url": "https://engineering.zalando.com/posts/2018/07/agile-people-operations.html",
   "title": "Agile in People Operations",
@@ -3695,6 +3943,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "599ed95df64e": {
+  "url": "https://stripe.dev/blog/integrating-services-with-agents-stripe-projects",
+  "title": "From hobby to real world: integrating the hard stuff with agents",
+  "company": "Stripe",
+  "published": "2026-06-16",
+  "summary": "When building with agents, most guides will give you the happy path - how to do something the best way, without friction. This post is all friction, and how to get through it when things go wrong.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "59b751f4f199": {
   "url": "https://shopify.engineering/instant-performance-upgrade-flatlist-flashlist",
   "title": "Instant Performance Upgrade: From FlatList to FlashList",
@@ -3718,6 +3974,14 @@
   "published": "2022-02-16",
   "summary": "Learn how Zalando uses persisted queries, and how we define and think about different levels of stability of our GraphQL schema.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "5a7189c59fd7": {
+  "url": "https://research.snorkel.ai/thoughts/coding-agents-dont-need-to-be-perfect-they-need-to-recover",
+  "title": "Coding agents don’t need to be perfect, they need to recover",
+  "company": "Snorkel AI",
+  "published": "2026-02-13",
+  "summary": "Error analysis of 8 models on Agentic Coding tasks Successful completion of complex tasks doesn’t come from models being always right. It comes from models being resilient when things go wrong. To get",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "5aa2139b1c1a": {
   "url": "https://engineering.atspotify.com/2022/08/how-we-maintain-security-testing-within-the-software-development-life-cycle",
@@ -3790,6 +4054,14 @@
   "published": "2026-07-16",
   "summary": "Introduction At Yelp, we rely heavily on GraphQL and Apollo for data loading in our frontend React monorepo. When a developer writes a GraphQL query or mutation inside a React component, the shape of ",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "5b9aa12c342c": {
+  "url": "https://stripe.dev/blog/building-custom-financial-reconciliation-workflows-with-stripe",
+  "title": "Building custom financial reconciliation workflows with Stripe",
+  "company": "Stripe",
+  "published": "2026-09-18",
+  "summary": "Stripe’s next generation of reporting APIs are focused on enterprise scalability, and this post shows you how to use them in your financial reporting infrastructure.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "5bec134950c7": {
   "url": "https://engineering.fb.com/2022/09/14/data-center-engineering/data-centers-meta-thermal-simulation-optimization",
@@ -3919,6 +4191,14 @@
   "summary": "FlashList v2 is a complete rewrite, delivering faster load times, improved scrolling performance, and precise rendering without requiring item size estimates. It powers thousands of lists in the Shopi",
   "first_seen": "2026-11-29T10:41:35+00:00"
  },
+ "5ecc7ca82f98": {
+  "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+  "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
+  "company": "Databricks",
+  "published": "2026-12-01",
+  "summary": "1. Start with the developer's taskA developer asks a coding agent to update a data...",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "5edc7517b897": {
   "url": "https://engineering.atspotify.com/2021/03/designing-a-better-kubernetes-experience-for-developers",
   "title": "Designing a Better Kubernetes Experience for Developers",
@@ -3991,6 +4271,14 @@
   "summary": "[...] Read More... The post Read Meta’s 2025 Sustainability Report appeared first on Engineering at Meta .",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "60f2d6dce4a9": {
+  "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+  "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+  "company": "Netflix",
+  "published": "2026-11-30",
+  "summary": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image qualit",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "6147a6713985": {
   "url": "https://engineering.fb.com/2021/03/03/developer-tools/hhvm-jump-start",
   "title": "Boosting the performance of virtual machines with Jump-Start",
@@ -4062,6 +4350,14 @@
   "published": "2022-05-01",
   "summary": "TL;DR What is the future of open source going to look like? At Spotify, we think it’s important to play an active role in helping to preserve what’s best about the community today while fostering the ",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "6304024a8a38": {
+  "url": "https://stripe.com/blog/trends-from-money20-20-2026-the-rise-of-hidden-financial-services",
+  "title": "Trends from Money20/20 2026: The rise of “hidden” financial services",
+  "company": "Stripe",
+  "published": "2026-10-22",
+  "summary": "As fintech products become increasingly capable, the infrastructure behind them fades into the background. Three trends from Money20/20 show how stablecoins, agents, and always-on money are changing f",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "631cb7f907de": {
   "url": "https://engineering.grab.com/structured-logging",
@@ -4174,6 +4470,14 @@
   "published": "2020-09-01",
   "summary": "As we prepare to launch , we remind ourselves of the challenges we took on and lessons learned to make this year’s experience even better for audio fans, like you, around the world.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "653a3658a0ac": {
+  "url": "https://stripe.dev/blog/designing-flexible-payment-flows-with-checkoutsessions",
+  "title": "Designing flexible payment flows with Checkout Session",
+  "company": "Stripe",
+  "published": "2026-03-06",
+  "summary": "Learn how to build a future-proof, global-ready checkout by implementing Stripe Checkout Session with embeddable Elements for flexible payments, tax calculation, and multi-currency support.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "653f2d071e4f": {
   "url": "https://shopify.engineering/shopify-developers-share-lessons-self-advocacy-adversity-technology",
@@ -4407,6 +4711,14 @@
   "summary": "We’re excited to share another advancement in the security of your conversations on Messenger: the launch of key transparency verification for end-to-end encrypted chats. This new feature enables an a",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "69d14f91f6ec": {
+  "url": "https://research.snorkel.ai/thoughts/terminal-bench-4-continuous-qa",
+  "title": "Terminal-Bench 4.0: Why Continuous Benchmarks Require Continuous QA",
+  "company": "Snorkel AI",
+  "published": "2026-08-29",
+  "summary": "The speed of new frontier model releases keeps accelerating. Meanwhile benchmarks struggle to keep up and saturate quickly, often being left in the dust. Most benchmarks are static datasets with no ac",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "6a00c43f41f2": {
   "url": "https://engineering.fb.com/2021/09/13/core-infra/superpack",
   "title": "Superpack: Pushing the limits of compression in Facebook’s mobile apps",
@@ -4462,6 +4774,14 @@
   "published": "2019-02-28",
   "summary": "Registration is officially open for F8 2019, Facebook’s annual developer conference, being held April 30 and May 1, 2019, in San Jose, California. This year, we’ll celebrate the developers, creators, ",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "6abed253bf31": {
+  "url": "https://stripe.dev/blog/formatting-an-entire-25-million-line-codebase-overnight-the-rubyfmt-story",
+  "title": "Formatting an entire 25 million line codebase overnight: the rubyfmt story",
+  "company": "Stripe",
+  "published": "2026-04-28",
+  "summary": "This is the story of how our Developer Productivity team extended and rolled out rubyfmt, our Rust-based zero-config, ultra-fast autoformatter across the world's largest Ruby codebase.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "6ad7a6f031ef": {
   "url": "https://engineering.zalando.com/posts/2018/04/discovering-design-sprints.html",
@@ -4638,6 +4958,14 @@
   "published": "2021-06-03",
   "summary": "The Polaris team creates tools, education and documentation that helps unite teams across Shopify to build better experiences. We created Polaris, our design system, and continue to maintain it. We ar",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "6f70efa331c8": {
+  "url": "https://snorkel.ai/blog/how-tool-discipline-let-a-4b-model-outsmart-a-235b-giant-on-financial-tasks",
+  "title": "How Tool Discipline Let a 4B Model Outsmart a 235B Giant on Financial Tasks",
+  "company": "Snorkel AI",
+  "published": "2026-02-18",
+  "summary": "The Snorkel research team collaborated with the rLLM team at UC Berkeley on the Agentica project, using their open-source rLLM framework to fine-tune Qwen3-4B-Instruct-2507, delivering a model that be",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "6f765963087f": {
   "url": "https://shopify.engineering/performance-testing-shopify",
@@ -4831,6 +5159,14 @@
   "summary": "Facebook’s web tier is one of the main services that handle HTTP requests from people using our services each time they interact with Facebook. It is a massive global service distributed across multip",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "73fd4943f40a": {
+  "url": "https://snorkel.ai/blog/grok-4-7-on-senior-swe-bench-strong-pass3-cheaper-cost",
+  "title": "Grok 4.7 on Senior SWE-Bench: Strong pass@3, Cheaper Cost per Trial",
+  "company": "Snorkel AI",
+  "published": "2026-09-22",
+  "summary": "Grok 4.7 was evaluated on Senior SWE-Bench, our benchmark for measuring whether coding agents work like senior engineers. It reaches a tasteful pass@3 of 40.0%, up from 38.9% for Grok 4.6, ranking six",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "741be50074bc": {
   "url": "https://engineering.grab.com/jarvis-pro-route-firsr-answer-later",
   "title": "Building Jarvis Pro: Route first, answer later",
@@ -4879,6 +5215,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "755f2249c77c": {
+  "url": "https://stripe.dev/blog/how-stripe-uses-graph-search-and-state-machines-to-auto-remediate-a-global-database-fleet",
+  "title": "How Stripe uses graph search and state machines to auto-remediate a global database fleet",
+  "company": "Stripe",
+  "published": "2026-07-16",
+  "summary": "Discover how we modeled our MongoDB infrastructure as a traversable graph and then use pathfinding algorithms to dynamically compute and execute recovery plans. This automated approach reduced pager v",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "75c450c2ac0c": {
   "url": "https://engineering.grab.com/kartacam-powers-grabmaps",
   "title": "How KartaCam powers GrabMaps",
@@ -4886,6 +5230,22 @@
   "published": "2022-12-01",
   "summary": "The foundation for making maps lies in imagery and ensuring that it is fresh, high quality, and collected in an efficient yet low-cost manner. Read this to f...",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "75e984aa9af3": {
+  "url": "https://snorkel.ai/blog/senior-swe-bench-evaluating-coding-agents-like-senior-engineers",
+  "title": "Senior SWE-Bench: Evaluating Coding Agents Like Senior Engineers",
+  "company": "Snorkel AI",
+  "published": "2026-07-16",
+  "summary": "At our latest Snorkel AI Reading Group, Henry Ehrenberg presented Senior SWE-Bench, an open-source, Harbor-compatible benchmark for evaluating coding agents on realistic, senior-level software enginee",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
+ "7604387ec8ce": {
+  "url": "https://snorkel.ai/blog/curriculum-learning-coding-agents",
+  "title": "From Foundational Competency to Expert Performance: A Curriculum Approach to Model Development",
+  "company": "Snorkel AI",
+  "published": "2026-09-15",
+  "summary": "A student does not go from 1st to 12th grade in a single step. Each grade builds on a specific set of skills, and each one assumes the previous skills have already been mastered. Nobody learns calculu",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "7665f8004e99": {
   "url": "https://engineering.fb.com/2024/08/26/data-infrastructure/retinas-real-time-infrastructure-accounting-for-sustainability",
@@ -4918,6 +5278,14 @@
   "published": "2019-03-01",
   "summary": "The purpose of this post is to tell the story of the new Spotify web player. How and why it came to be. We will focus on what the steps were that led to a complete rewrite and how the lessons learned ",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "76b370d626ba": {
+  "url": "https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html",
+  "title": "Why We're Doubling Down on One Codebase: Zalando's Mobile Apps on React Native",
+  "company": "Zalando",
+  "published": "2026-11-29",
+  "summary": "Zalando is doubling down on React Native and one codebase for Android and iOS, and later the web. We cover the challenges of the migration, including getting migrated screens to match the native app's",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "76bf696afbe4": {
   "url": "https://shopify.engineering/what-we-learned-from-open-sourcing-flashlist",
@@ -5047,6 +5415,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "79f0c438ae26": {
+  "url": "https://snorkel.ai/blog/benchtalks-alex-shaw-terminal-bench-harbor-building-the-benchmark-factory",
+  "title": "Benchtalks #1: Alex Shaw (Terminal-Bench, Harbor) – Building the Benchmark Factory",
+  "company": "Snorkel AI",
+  "published": "2026-03-31",
+  "summary": "To kick off our inaugural Benchtalks, a series dedicated to the researchers building these measurement toolkits, Snorkel AI co-founder Vincent Sunn Chen sat down with Alex Shaw, Founding MTS at Laude ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "79f209f6cc56": {
   "url": "https://engineering.fb.com/2022/09/07/developer-tools/network-entitlement",
   "title": "Network Entitlement: A contract-based network sharing solution",
@@ -5086,6 +5462,14 @@
   "published": "2020-07-09",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "7ae7ed156127": {
+  "url": "https://stripe.dev/blog/extending-stripes-network-with-stablecoins",
+  "title": "Extending Stripe’s network with stablecoins",
+  "company": "Stripe",
+  "published": "2026-06-22",
+  "summary": "Most of the world's money still moves in batches. A wire submitted at 2pm might settle by end of day, if you made the cutoff. ACH takes one to three business days. Cross-border payments touch correspo",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "7b0c22efb320": {
   "url": "https://shopify.engineering/shopify-making-open-source-safer",
@@ -5319,6 +5703,14 @@
   "summary": "Join us as we share our experience in developing and implementing a consistent upgrade routine. This process underscored the significance of adaptability, co...",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "804cd60ed186": {
+  "url": "https://stripe.com/blog/real-time-stripe-data-postgres",
+  "title": "Sync real-time Stripe data to Postgres with Stripe Data Pipeline",
+  "company": "Stripe",
+  "published": "2026-10-15",
+  "summary": "Applications rely on current Stripe data to fulfill orders, update customer accounts, and manage access to paid features. Until now, developers have had to build and maintain custom integrations to ke",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "805f4bd19094": {
   "url": "https://engineering.fb.com/2026/09/03/core-infra/zgateway-proxy-zippydb-meta",
   "title": "ZGateway: Learnings from Putting a Proxy in Front of ZippyDB",
@@ -5446,6 +5838,14 @@
   "published": "2019-02-08",
   "summary": "Cristiano Calcagno, Dino Distefano, and Peter W. O’Hearn (three of the Facebook engineers behind Infer) and Hongseok Yang of KAIST received this year’s ACM SIGPLAN Most Influential POPL Paper Award. T",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "838ab643aad9": {
+  "url": "https://snorkel.ai/blog/fable-5-2-vs-fable-5-1-coding-benchmark",
+  "title": "Fable 5.2 vs Fable 5.1: Coding Benchmark Results",
+  "company": "Snorkel AI",
+  "published": "2026-11-12",
+  "summary": "Fable 5.2 pass@1 score lands at 71% compared to Fable 5.1 score of 53% on a set of 26 frontier coding tasks. The mid-run terminal failures that appeared in the analysis of Fable 5.1 nearly disappear w",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "8398cd7b3d0e": {
   "url": "https://medium.com/coupang-engineering/cloud-expenditure-optimization-for-cost-efficiency-44e9bea3d91b",
@@ -5751,6 +6151,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "8882d29da493": {
+  "url": "https://stripe.dev/blog/event-notification-handlers-thin-events",
+  "title": "Introducing a better way to process Stripe's thin events",
+  "company": "Stripe",
+  "published": "2026-06-24",
+  "summary": "Event destinations are central to Stripe integrations but hard to get right. Event notification handlers encapsulate the setup and wiring, letting you focus on business logic and surface errors at dev",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "88e8ea7b6b69": {
   "url": "https://engineering.fb.com/2018/03/20/data-center-engineering/fabric-aggregator-a-flexible-solution-to-our-traffic-demand",
   "title": "Fabric Aggregator: A flexible solution to our traffic demand",
@@ -5766,6 +6174,14 @@
   "published": "2022-08-29",
   "summary": "When we focus on minimizing errors and downtime here at Meta, we place a lot of attention on service-level indicators (SLIs) and service-level objectives (SLOs). Consider Instagram, for example. There",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "89411bd343b7": {
+  "url": "https://stripe.dev/blog/introducing-versioning-for-stripe-workflows",
+  "title": "Versioning in Stripe Workflows: Ship workflow changes with confidence",
+  "company": "Stripe",
+  "published": "2025-12-10",
+  "summary": "Versioning in Stripe Workflows lets you edit automations safely with drafts, roll back changes instantly, and see exactly what ran. Update with confidence.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "89629a418f49": {
   "url": "https://shopify.engineering/hydrogen-tailwind-building-beautiful-storefronts",
@@ -6167,6 +6583,14 @@
   "summary": "How Zalando uses an API to drive marketing profitability",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "9142f57b8ece": {
+  "url": "https://shopify.engineering/treewalker",
+  "title": "TreeWalker: Avoiding redundant work across rows and trees",
+  "company": "Shopify",
+  "published": "2026-12-02",
+  "summary": "Our open-source Rust inference engine scored Shopify's delivery model nearly 4x faster than our current evaluator.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "9167896f5d04": {
   "url": "https://engineering.zalando.com/posts/2021/12/maps-with-postgresql-and-postgis.html",
   "title": "Maps with PostgreSQL and PostGIS",
@@ -6391,6 +6815,14 @@
   "summary": "For companies like Shopify that practice continuous deployment, our code is changing multiple times every day. We have to de-risk new features to ship safely and confidently without impacting the mill",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "96388d9f5dc5": {
+  "url": "https://research.snorkel.ai/thoughts/why-frontier-ai-agents-fail-terminal-bench-3",
+  "title": "Why Frontier Agents Fail Real Engineering Work: Two Terminal-Bench 3.0 Task Deep Dives",
+  "company": "Snorkel AI",
+  "published": "2026-08-24",
+  "summary": "Terminal-Bench 3.0 (formerly Frontier-Bench) recently launched, built to track what AI agents can and can’t do across real computer work. Terminal-Bench 2.1 has been saturating, with top agents reachi",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "963a4e563ad0": {
   "url": "https://shopify.engineering/five-years-of-react-native-at-shopify",
   "title": "Five years of React Native at Shopify",
@@ -6487,6 +6919,14 @@
   "summary": "A year ago, we announced our decision to place our bets, and our developer resources, on React Native. As you could expect, the move was met internally with a mix of excitement and apprehension, but a",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "985316b5bcbf": {
+  "url": "https://stripe.dev/blog/how-we-built-stripe-credits-a-programmable-auditable-way-to-pay-your-stripe-fees",
+  "title": "How we built Stripe Credits: A programmable, auditable way to pay your Stripe fees",
+  "company": "Stripe",
+  "published": "2026-04-16",
+  "summary": "In this post we’ll dive into how we built a virtual cashless payment method that works for prepaid and Stripe-issued credits, and cleanly integrates with our accounting, compliance, and other framewor",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "9869d2f54633": {
   "url": "https://engineering.fb.com/2018/10/12/virtual-reality/oculus-connect-5-tech-talks-roundup",
   "title": "Oculus Connect 5: Tech talks roundup",
@@ -6543,6 +6983,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "9950adbb7aad": {
+  "url": "https://stripe.dev/blog/fund-segregation-stripe-connect",
+  "title": "Keeping funds where they belong: Implementing fund segregation in Stripe Connect",
+  "company": "Stripe",
+  "published": "2026-07-02",
+  "summary": "Learn how to implement fund segregation in Stripe Connect using allocated balances to ring-fence seller funds from your platform's operational balance - covering payment creation, transfers, refunds, ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "9981362d9aee": {
   "url": "https://engineering.atspotify.com/2020/05/how-we-gave-superpowers-to-our-macos-ci",
   "title": "How We Gave Superpowers to Our macOS CI",
@@ -6551,6 +6999,14 @@
   "summary": "Discover how we shortened the feedback loop of pre-merge verification checks for our iOS applications by up to 75%.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "99b9c2f636cc": {
+  "url": "https://stripe.dev/blog/transcending-borders-stripes-global-money-management-platform",
+  "title": "Transcending Borders: Stripe’s Global Money Management Platform",
+  "company": "Stripe",
+  "published": "2026-11-30",
+  "summary": "How Stripe engineers built programmable economic infrastructure to abstract away the complexity of the global financial ecosystem.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "9a29d0f4fad0": {
   "url": "https://engineering.atspotify.com/2020/09/managing-clouds-from-the-ground-up-cost-engineering-at-spotify",
   "title": "Managing Clouds from the Ground Up: Cost Engineering at Spotify",
@@ -6558,6 +7014,14 @@
   "published": "2020-09-01",
   "summary": "Like many of those in tech, we invest heavily in our cloud and data infrastructure. While seemingly routine, the ability to manage and scale our infrastructure to support our 299+ million listeners wo",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "9a2f097f5888": {
+  "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
+  "title": "Make your agents experts with Databricks Marketplace skills",
+  "company": "Databricks",
+  "published": "2026-12-01",
+  "summary": "Agents are only as good as what they know. Today's models can write code and query...",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "9a3596a8d8c7": {
   "url": "https://engineering.zalando.com/posts/2018/03/discovering-future-tech.html",
@@ -6791,6 +7255,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "9ea84b24469b": {
+  "url": "https://stripe.dev/blog/go-from-idea-to-company-with-atlas",
+  "title": "Go from idea to company without leaving your development workflow",
+  "company": "Stripe",
+  "published": "2026-10-19",
+  "summary": "Stripe Atlas lets you form a company using the same tools you used to build your product, right in the CLI. This post shows you how.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "9ec7f7b996f9": {
   "url": "https://engineering.grab.com/faster-using-the-go-plugin-to-replace-Lua-VM",
   "title": "2.3x faster using the Go plugin to replace Lua virtual machine",
@@ -6823,6 +7295,14 @@
   "summary": "I get up, have breakfast and am ready to leave the house by 7.30 am. Every day, I cycle the 12km to and from the office—it’s mostly on safe, car-free bike tracks, and I love having the time to clear m",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "9f081a221dd8": {
+  "url": "https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally",
+  "title": "New ways for fintechs to move money and expand globally",
+  "company": "Stripe",
+  "published": "2026-10-16",
+  "summary": "We’re introducing three updates to help fintechs launch products and grow internationally more easily: simpler payout management with Stripe Global Payouts, support for stablecoin cards in more countr",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "9f236d3044bc": {
   "url": "https://engineering.grab.com/frequency-capping",
   "title": "Sliding window rate limits in distributed systems",
@@ -6854,6 +7334,14 @@
   "published": "2019-12-27",
   "summary": "This post narrates the journey of our performance improvement efforts on the Grab passenger app. It highlights how we were able to reduce the time spent star...",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "9f9d7180a071": {
+  "url": "https://engineering.zalando.com/posts/2026/12/fabric-event-streams.html",
+  "title": "Declarative Event Streaming on Kubernetes at a Billion Events a Day",
+  "company": "Zalando",
+  "published": "2026-12-01",
+  "summary": "Eight years of Fabric Event Streams at Zalando: how a Kubernetes-native declarative streaming platform externalised state to the source, why every connector pod is disposable, and the operational real",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "9fc1c53b9e94": {
   "url": "https://engineering.atspotify.com/2021/03/2020-unwrapped-the-people-behind-the-numbers",
@@ -7223,6 +7711,14 @@
   "summary": "We’ve improved read availability in LogDevice, Meta’s scalable distributed log storage system, by removing a fundamental trade-off in Flexible Paxos, the algorithm used to gain consensus among our dis",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "a8280f823883": {
+  "url": "https://stripe.dev/blog/microservice-testing-with-apache-spark-part-2",
+  "title": "Scaling up your microservice testing with Apache Spark—Part 2",
+  "company": "Stripe",
+  "published": "2026-06-08",
+  "summary": "Some microservices are difficult to test because their behavior depends on a long tail of inputs that are hard to model by hand. This post focuses on how to build a repeatable Apache Spark replay harn",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "a862f5602dbf": {
   "url": "https://engineering.grab.com/scalable-lookalike-audiences",
   "title": "Stepping up marketing for advertisers: Scalable lookalike audience",
@@ -7567,6 +8063,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "b111e6c02310": {
+  "url": "https://stripe.dev/blog/how-api-changes-flow-into-stripes-developer-products",
+  "title": "How API changes flow into Stripe's developer products",
+  "company": "Stripe",
+  "published": "2026-06-15",
+  "summary": "When a Stripe engineer makes changes to an API, merging the PR is just the beginning. Stripe maintains a vast developer product suite that needs to stay in sync with the API changes we frequently ship",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "b11a4b629d3b": {
   "url": "https://engineering.grab.com/using-real-world-patterns-to-improve-matching",
   "title": "Using real-world patterns to improve matching in theory and practice",
@@ -7615,6 +8119,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "b1abda35ec1d": {
+  "url": "https://stripe.dev/blog/run-recurring-jobs-on-stripe-workflows",
+  "title": "Run recurring jobs on Stripe without a cron server",
+  "company": "Stripe",
+  "published": "2026-10-13",
+  "summary": "Stripe Workflows already could react to events and run on demand. Now, it can start a workflow on its own at a time you specify.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "b1c1a1d27ed9": {
   "url": "https://engineering.fb.com/2025/05/22/connectivity/extending-malbec-subsea-cable-southern-brazil",
   "title": "Extending the Malbec subsea cable to Southern Brazil",
@@ -7646,6 +8158,14 @@
   "published": "2022-02-16",
   "summary": "I’m part of the Mambas team at Spotify, which is responsible for all the animation, presentation and personalized data in the Wrapped interactive mobile app. My job is to take the raw data from the ba",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "b252e7c46f8e": {
+  "url": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
+  "title": "Databricks wins five 2026 AWS Partner of the Year awards",
+  "company": "Databricks",
+  "published": "2026-12-01",
+  "summary": "Databricks, the Data and AI company, has been named a winner in five categories of...",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "b289360e18b2": {
   "url": "https://engineering.fb.com/2022/07/06/networking-traffic/watch-metas-engineers-discuss-quic-and-tcp-innovations-for-our-network",
@@ -7743,6 +8263,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "b41c3583fb2b": {
+  "url": "https://stripe.dev/blog/learnings-from-building-with-agents-stripe-projects",
+  "title": "Learnings from init to deploy",
+  "company": "Stripe",
+  "published": "2026-05-04",
+  "summary": "This post is a follow-up to last week’s “From init to deploy: building with agents and Stripe Projects” and explores the learnings gained along the way.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "b41e048a8a2e": {
   "url": "https://engineering.grab.com/zero-traffic-cost",
   "title": "Zero traffic cost for Kafka consumers",
@@ -7823,6 +8351,14 @@
   "summary": "At Spotify, we strive to make our apps available to as many people as possible. As mobile developers, that means we want everybody to be able to download our app without hiccups or constraints.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "b60c68cb07f4": {
+  "url": "https://research.snorkel.ai/thoughts/gdpval-agents-rare-success",
+  "title": "Training agents for professional work when success is rare",
+  "company": "Snorkel AI",
+  "published": "2026-11-19",
+  "summary": "We trained Qwen3.8-27B on 1,105 professional tasks from Snorkel’s GDPval+ series. After about 102K training rollouts, the model reaches 40.7% pass@1 on OpenAI’s GDPval gold set, up from 31.9%. Its del",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "b65748ae3cfa": {
   "url": "https://engineering.fb.com/2021/05/13/data-center-engineering/bgp",
   "title": "Running Border Gateway Protocol in large-scale data centers",
@@ -7895,6 +8431,14 @@
   "summary": "Over the years, Meta has invested in a number of storage service offerings that cater to different use cases and workload characteristics. Along the way, we’ve aimed to reduce and converge the systems",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "b78e3ba39796": {
+  "url": "https://snorkel.ai/blog/benchtalks-john-yang-programbench",
+  "title": "Benchtalks #2: The future of coding benchmarks",
+  "company": "Snorkel AI",
+  "published": "2026-06-03",
+  "summary": "For our second Benchtalks, the series dedicated to the researchers building the measurement toolkits that frontier labs hill-climb on, Snorkel AI co-founder Vincent Sunn Chen sat down with John Yang, ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "b7c5bc32b66b": {
   "url": "https://engineering.fb.com/2018/06/20/core-infra/networking-scale-2018-recap",
   "title": "2018 Networking @Scale recap",
@@ -7902,6 +8446,14 @@
   "published": "2018-06-20",
   "summary": "Recently, we hosted more than 500 engineers at the Computer History Museum in Mountain View, California for our fourth Networking @Scale conference. As with previous Networking @Scaleconferences, we l",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "b7d248bc90d8": {
+  "url": "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
+  "title": "Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts",
+  "company": "Stripe",
+  "published": "2026-10-30",
+  "summary": "In early 2026, we began moving our vendor payments to Global Payouts, Stripe’s product for paying recipients in 160+ countries. New-market setup fell from six weeks to one, with a 99.9% payout success",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "b7e2c0dc1418": {
   "url": "https://engineering.fb.com/2022/11/04/video-engineering/instagram-video-processing-encoding-reduction",
@@ -8006,6 +8558,14 @@
   "published": "2026-11-10",
   "summary": "Several people have asked me what the qualifications are for junior software engineers to be hired these days. This level is often referred to as “new grad,” but people with lots of different backgrou",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "b99f993a65d2": {
+  "url": "https://research.snorkel.ai/thoughts/benchmarks-should-shape-frontier-not-just-measure-it",
+  "title": "Benchmarks should shape the frontier, not just measure it",
+  "company": "Snorkel AI",
+  "published": "2026-04-07",
+  "summary": "Since launching the Open Benchmarks Grants, we’ve received more than 100 applications from academic groups and industry labs spanning a wide range of domains and capabilities. As the best benchmarks d",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "ba2eca6d583e": {
   "url": "https://shopify.engineering/rapid-development-hydrogen-building-product-page",
@@ -8319,6 +8879,14 @@
   "summary": "Shopify is moving from existing query-based CDC (Change-Data Capture) tooling (Longboat) to an immutable, append-only, log-based mechanism. This has required a complete re-platforming, involving a shi",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "c11043a26137": {
+  "url": "https://snorkel.ai/blog/terminal-bench-4-1-hardens-the-verifiers-behind-the-scores",
+  "title": "Terminal-Bench 4.1 hardens the verifiers behind the scores",
+  "company": "Snorkel AI",
+  "published": "2026-11-09",
+  "summary": "Terminal-Bench 4.1 is now available. Snorkel AI contributes to Terminal-Bench as a task author, a data partner, and a supporter through the Open Benchmarks Grants program. The release keeps the same 6",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "c13f5be8a313": {
   "url": "https://engineering.fb.com/2019/11/25/networking-traffic/networking-scale-boston-2019",
   "title": "Networking @Scale Boston 2019 recap",
@@ -8382,6 +8950,14 @@
   "published": "2024-10-30",
   "summary": "Learn about GrabX, Grab’s central platform for product configuration management. This article discusses the steps taken to optimise the SDK, aiming to improv...",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "c1c1ccedf673": {
+  "url": "https://stripe.dev/blog/modern-java-at-stripe-language-upgrades-as-a-service",
+  "title": "Modern Java at Stripe: Language upgrades as a service",
+  "company": "Stripe",
+  "published": "2026-05-27",
+  "summary": "We all know the stereotypes of working at enterprise tech companies: endless bureaucracy and behemoth codebases running on a years-old language version. Most organizations know they should modernize q",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "c21b27e29268": {
   "url": "https://engineering.grab.com/returning-storage-space-back-to-our-users",
@@ -8654,6 +9230,14 @@
   "published": "2021-05-13",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "c7adaec85cc0": {
+  "url": "https://snorkel.ai/blog/what-is-benchmaxxing",
+  "title": "Benchmaxxing: When Benchmark Scores Stop Tracking Capability",
+  "company": "Snorkel AI",
+  "published": "2026-12-02",
+  "summary": "Run a model against the same benchmark often enough and its score will climb. The climb can be misleading, because a team that keeps tuning against one test improves the model’s fit to that test faste",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "c7c279d176c5": {
   "url": "https://engineering.zalando.com/posts/2023/08/sunrise-zalandos-developer-platform-based-on-backstage.html",
@@ -9063,6 +9647,14 @@
   "summary": "Much of the work done by the service design team at Grab revolves around integrating people, processes, and systems to deliver seamless user experiences. In ...",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "d01205b28a20": {
+  "url": "https://stripe.dev/blog/creating-a-whitelabeled-connected-account-dashboard-with-embedded-components",
+  "title": "Creating a whitelabeled connected account dashboard with embedded components",
+  "company": "Stripe",
+  "published": "2026-10-02",
+  "summary": "This post shows users how to build a whitelabeled dashboard for connected accounts with just a few lines of code by using Connect embedded components.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "d0fb58d208f1": {
   "url": "https://engineering.fb.com/2019/07/09/video-engineering/oil-vcache",
   "title": "OIL+VCache: File abstraction for distributed systems",
@@ -9118,6 +9710,14 @@
   "published": "2022-03-17",
   "summary": "Silent data corruptions (SDCs), data errors that go undetected by the larger system, are a widespread problem for large-scale infrastructure systems. Left undetected, these types of corruptions can ca",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "d206d15bb084": {
+  "url": "https://snorkel.ai/blog/judgment-bench-comparing-rubric-and-preference-evaluation-for-quality-assessment-legal-ai",
+  "title": "JudgmentBench: Comparing Rubric and Preference Evaluation for Quality Assessment",
+  "company": "Snorkel AI",
+  "published": "2026-06-18",
+  "summary": "At our latest Snorkel AI Reading Group, Russell Yang (AI Engineering Fellow at Stanford Law) stopped by our San Francisco office to present JudgmentBench: Comparing Rubric and Preference Evaluation fo",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "d21113dc5524": {
   "url": "https://dropbox.tech/mobile/making-camera-uploads-for-android-faster-and-more-reliable",
@@ -9271,6 +9871,14 @@
   "summary": "Facebook AI Research (FAIR) has released new features and research results, including a completely retrained model of ELF OpenGo using reinforcement learning. The new bot outperforms the previous bot,",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "d58b2445b1e3": {
+  "url": "https://stripe.dev/blog/building-a-mental-model-for-stripe-payments",
+  "title": "Building a mental model for Stripe payments",
+  "company": "Stripe",
+  "published": "2026-02-19",
+  "summary": "Learn how Stripe payments work under the hood by understanding the PaymentIntent lifecycle as a state machine—from checkout and tokenization to authorization, capture, and settlement—and why webhooks ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "d5b011442d85": {
   "url": "https://shopify.engineering/debugging-server-side-webassembly",
   "title": "Four Approaches to Debugging Server-side WebAssembly",
@@ -9311,6 +9919,14 @@
   "summary": "Introducing Trailblazer, the Data Engineering team’s solution to implementing change data capture of all upstream databases. In this article, we introduce th...",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "d66378f6c4cc": {
+  "url": "https://stripe.dev/blog/claimable-sandboxes-frictionless-stripe-accounts-for-agents",
+  "title": "Claimable sandboxes: Frictionless Stripe accounts for agents",
+  "company": "Stripe",
+  "published": "2026-11-02",
+  "summary": "Claimable sandboxes are a primitive that unblocks agents to build and test Stripe integrations without having to sign up. Learn how they work and how we navigated security, latency, cost, and UX trade",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "d68dc2ff1e88": {
   "url": "https://shopify.engineering/evaluating-search-algorithms",
   "title": "Building Smarter Search Products: 3 Steps for Evaluating Search Algorithms",
@@ -9342,6 +9958,22 @@
   "published": "2021-03-03",
   "summary": "Managing consistent and backwards-compatible APIs for Web and mobile App frontends is always a complex task in the long-term. At Zalando, we have used GraphQL to solve some of the common problems of f",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "d73ae9910996": {
+  "url": "https://stripe.dev/blog/build-richer-stripe-apps-with-the-right-integration-approach",
+  "title": "Build richer Stripe apps with the right integration approach",
+  "company": "Stripe",
+  "published": "2026-10-26",
+  "summary": "Developers now have more ways than ever to build and publish an app for the Stripe App Marketplace. With all of these new primitives to choose from, it's important to understand which to choose when, ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
+ "d7a3dfc422bf": {
+  "url": "https://stripe.dev/blog/selective-test-execution-at-stripe-fast-ci-for-a-50m-line-ruby-monorepo",
+  "title": "Selective Test Execution at Stripe: Fast CI for a 50M-line Ruby monorepo",
+  "company": "Stripe",
+  "published": "2026-04-09",
+  "summary": "Stripe's Selective Test Execution system employs some clever tricks to allow us to continue scaling our team and our codebase while only running around 5% of our tests on average. Find out how it work",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "d7b50f881aee": {
   "url": "https://engineering.fb.com/2021/02/22/production-engineering/foqs-scaling-a-distributed-priority-queue",
@@ -9519,6 +10151,14 @@
   "summary": "This week at KubeCon + CloudNativeCon in Chicago, the Cloud Native Computing Foundation announced that Spotify won their . This is the second time we’ve received the honor, having previously won the a",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "dc7c531835cd": {
+  "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+  "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
+  "company": "Stripe",
+  "published": "2026-12-02",
+  "summary": "Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "dcc4c9cdf133": {
   "url": "https://engineering.fb.com/2019/09/30/ml-applications/mars",
   "title": "MaRS: How Facebook keeps maps current and accurate",
@@ -9622,6 +10262,14 @@
   "published": "2018-01-31",
   "summary": "As video consumption on mobile devices grows rapidly, Facebook mobile engineers are faced with new challenges for rendering content efficiently. Videos demand more resources than simpler UI elements l",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "df740360254c": {
+  "url": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+  "title": "Incremental rewind with Spark Declarative Pipelines",
+  "company": "Databricks",
+  "published": "2026-12-02",
+  "summary": "In data engineering, as in life, mistakes are inevitable. They can come from a variety...",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "df7f53af3577": {
   "url": "https://engineering.zalando.com/posts/2018/12/oss-november-updates.html",
@@ -9903,6 +10551,14 @@
   "summary": "Meta’s public time service now speaks NTS (Network Time Security, RFC 8915) at nts.meta.com. Packets are authenticated, so a device can verify the time came from us and was not modified on the way. Ou",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "e600b355e311": {
+  "url": "https://research.snorkel.ai/thoughts/cua-bench-benchmarking-computer-use-agents-on-professional-software",
+  "title": "Cua-Bench: benchmarking computer-use agents on professional software",
+  "company": "Snorkel AI",
+  "published": "2026-06-15",
+  "summary": "TL;DR We built a benchmark of 25 expert-authored KiCad schematic-editing tasks and ran a frontier computer-use agent against them. The headline numbers: 1. Why build a computer-use benchmark for elect",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "e6107613d4c7": {
   "url": "https://shopify.engineering/internationalization-i18n-best-practices-front-end-developers",
   "title": "Lessons From Linguistics: i18n Best Practices for Front-End Developers",
@@ -10007,6 +10663,14 @@
   "summary": "Follow Zalando's journey to adopt SRE in its tech organization.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "e919ed75df13": {
+  "url": "https://snorkel.ai/blog/fable-5-1-vs-opus-5-coding-benchmark",
+  "title": "Fable 5.1 on Frontier Coding Tasks: Efficient Successes, Distinct Failure Modes",
+  "company": "Snorkel AI",
+  "published": "2026-09-02",
+  "summary": "We evaluated Fable 5.1 on a series of frontier coding tasks from our proprietary Terminal-Bench+ dataset and compared the results against Opus 5. Fable remained competitive across most categories and ",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "e9a1ccb47dda": {
   "url": "https://engineering.atspotify.com/2020/12/how-we-built-it-spotify-lite-one-year-later",
   "title": "How We Built It: Spotify Lite, One Year Later",
@@ -10014,6 +10678,14 @@
   "published": "2020-12-01",
   "summary": "What if, for some users, the very best Spotify is a little less Spotify? Spotify Lite started as an experiment that had to be proven, both from a technical and a product-market fit perspective. In 201",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "e9b6ebb63141": {
+  "url": "https://stripe.dev/blog/using-stripe-stablecoin-payments-no-crypto-knowledge",
+  "title": "Stablecoin payments for Stripe developers: zero crypto knowledge required",
+  "company": "Stripe",
+  "published": "2025-11-25",
+  "summary": "Learn how to add stablecoin payments to your Stripe integration in under an hour. Accept USDC on Ethereum, Solana, Polygon, and Base with zero blockchain knowledge—just add 'crypto' to your existing p",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "e9d64da660be": {
   "url": "https://engineering.fb.com/2024/12/18/android/translating-java-to-kotlin-at-scale",
@@ -10327,6 +10999,14 @@
   "summary": "At Nextdoor, the Core-Services team is responsible for the primary set of databases and caches that power the Nextdoor platform. This blog series explores our 2024 initiatives to enhance the scalabili",
   "first_seen": "2026-11-29T10:41:35+00:00"
  },
+ "f00d5015b684": {
+  "url": "https://stripe.dev/blog/what-it-feels-like-building-with-stripe-projects",
+  "title": "What it feels like building with Stripe Projects",
+  "company": "Stripe",
+  "published": "2026-05-26",
+  "summary": "Building a GitHub traffic dashboard with Stripe Projects revealed a surprising shift from “AI coding” into real infrastructure orchestration. In under an hour, Auth0, Supabase, Vercel, Prisma, deploym",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "f025f24f8014": {
   "url": "https://shopify.engineering/solving-the-n-1-problem-for-graphql-through-batching",
   "title": "Solving the N+1 Problem for GraphQL through Batching",
@@ -10430,6 +11110,14 @@
   "published": "2018-12-05",
   "summary": "Five years ago, we created the Facebook AI Research (FAIR) group to advance the state of the art of AI through open research for the benefit of all — it’s an effort to understand the nature of intelli",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "f1e8433f1081": {
+  "url": "https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations",
+  "title": "Stripe’s Payment Method Factory: Orchestrating agents for repeated, custom integrations",
+  "company": "Stripe",
+  "published": "2026-09-30",
+  "summary": "Stripe built an agentic payment method factory from over 100 reusable prompts, hardened by agents observing implementation runs, and kept them current by feeding back each run's learnings.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "f1f1e062e498": {
   "url": "https://engineering.fb.com/2023/04/13/security/whatsapp-key-transparency",
@@ -11023,6 +11711,14 @@
   "summary": "This article describes a systematic approach to reducing technical debt from the perspective of engineering management. It thoroughly describes the process that was set up in one of our core engineeri",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "fdb162fc6044": {
+  "url": "https://snorkel.ai/blog/opus-5-5-vs-opus-5-vs-fable-5-1-coding-benchmark-results",
+  "title": "Opus 5.5 vs Opus 5 vs Fable 5.1: Coding Benchmark Results",
+  "company": "Snorkel AI",
+  "published": "2026-09-23",
+  "summary": "We’ve now run three generations of frontier models through the same expert-created terminal-bench style task set: Fable 5.1 in September, Opus 5 in July, and, now Opus 5.5. For this analysis, the task",
+  "first_seen": "2026-12-03T07:45:22+00:00"
+ },
  "fdc106a2f05c": {
   "url": "https://shopify.engineering/introduction-dns-traffic-management",
   "title": "An Introduction to DNS Traffic Management",
@@ -11070,6 +11766,14 @@
   "published": "2020-04-01",
   "summary": "I usually get up way earlier than this, because it’s a 20-minute subway ride to the office and I have three children to drop off at school en route. But right now, we’re all staying home for the fores",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "fe89cfd13309": {
+  "url": "https://stripe.dev/blog/agentic-payments-for-marketplaces",
+  "title": "Agentic payments for marketplaces: How a smart fridge can shop safely",
+  "company": "Stripe",
+  "published": "2026-08-07",
+  "summary": "While a smart fridge can detect when a household is running out of milk, the more interesting engineering problem begins after that.",
+  "first_seen": "2026-12-03T07:45:22+00:00"
  },
  "fea6ac1150cd": {
   "url": "https://engineering.fb.com/2022/07/28/security/five-security-principles-for-billions-of-messages-across-metas-apps",

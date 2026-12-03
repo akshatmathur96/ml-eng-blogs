@@ -1,6 +1,162 @@
 {
- "updated_at": "2026-11-30T11:35:53+00:00",
+ "updated_at": "2026-12-03T07:45:22+00:00",
  "articles": [
+  {
+   "id": "17bd204a5e7a",
+   "url": "https://s46486.pcdn.co/blog/paperena-steering-ai-scientists-toward-valid-and-trustworthy-research",
+   "title": "Paperena: Steering AI Scientists Toward Valid, Trustworthy Research",
+   "company": "Snorkel AI",
+   "published": "2026-12-03",
+   "summary": "Harit Vishwakarma (University of Oxford) presents Paperena, a platform that scores AI-generated research on validity, value, and presentation, and shows math and citation errors shrinking over four rounds of agent revision. The post Paperena: Steering AI Scientists Toward Valid, Trustworthy Research appeared first on…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "e3b436ca8763",
+   "url": "https://medium.com/myntra-engineering/which-items-deserve-a-shelf-predicting-sell-through-for-quick-commerce-dark-stores-46775ea0e044",
+   "title": "Which Items Deserve a Shelf? Predicting Sell-Through for Quick-Commerce Dark Stores",
+   "company": "Myntra",
+   "published": "2026-12-02",
+   "summary": "This is the first post in our series on machine learning for quick commerce division of Myntra. We begin with the foundational question every dark store intelligence system has to answer — which items deserve the few slots on its shelf ? Later posts will build on it with the other problems that come with keeping…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "be0743279736",
+   "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+   "title": "How we ship terabyte LLM models 50x faster",
+   "company": "Databricks",
+   "published": "2026-12-02",
+   "summary": "Databricks Unity Gateway provides capacity for frontier LLMs such as Kimi, GLM, and...",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "9c4c36da1b0c",
+   "url": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
+   "title": "Scaling oncology data extraction with Databricks",
+   "company": "Databricks",
+   "published": "2026-12-02",
+   "summary": "In early 2025, Flatiron Health bet the future of its flagship Panoramic research...",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "fdc41eb2cfd3",
+   "url": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae",
+   "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+   "company": "Pinterest",
+   "published": "2026-12-01",
+   "summary": "Author: Tan Wang | Staff Software Engineer, Agent Platform Introduction At Pinterest, we want engineers to leverage AI and have the flexible funding to do so. Builders need budget to develop, test, and iterate on our products, without needing to wait for one of their managers to assign them more when needs arise.…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "0deebc4f97b9",
+   "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+   "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
+   "company": "Databricks",
+   "published": "2026-12-01",
+   "summary": "cellcentric develops, manufactures and sells hydrogen fuel cell systems for heavy-duty,...",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "3ed871c541a1",
+   "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+   "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
+   "company": "Databricks",
+   "published": "2026-12-01",
+   "summary": "Every sales organization wants AI agents that find the right buyers, write the right...",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "1acced75487b",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "company": "Google Research",
+   "published": "2026-11-30",
+   "summary": "Climate & Sustainability",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "7bede08253ad",
+   "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+   "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+   "company": "Apple ML Research",
+   "published": "2026-11-30",
+   "summary": "Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an enlarged model and compress it to the target size via structured pruning, but this advantage…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "2c78892f06f0",
+   "url": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
+   "title": "Toward sample-efficient agentic post-training",
+   "company": "Amazon Science",
+   "published": "2026-11-30",
+   "summary": "Five lessons on helping agents learn more from every training run.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "b900304e6a83",
+   "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
+   "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
+   "company": "Databricks",
+   "published": "2026-11-30",
+   "summary": "We are excited to welcome Empirical Security to the Databricks Ventures portfolio...",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "aae0865ee871",
+   "url": "https://research.snorkel.ai/thoughts/eval-the-evals",
+   "title": "How should we eval the evals?",
+   "company": "Snorkel AI",
+   "published": "2026-11-25",
+   "summary": "Snorkel is launching the Open Benchmarks Red Team to audit and fix flaws in open benchmarks. The post How should we eval the evals? appeared first on Snorkel AI .",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
   {
    "id": "4f12c489dc5e",
    "url": "https://engineering.grab.com/part-2-ads-simulation-blogpost",
@@ -133,6 +289,33 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "cbfbe96e7f3e",
+   "url": "https://stripe.dev/blog/stripe-integration-evals-methodology",
+   "title": "Stripe evals: Measuring real-world coding agent performance",
+   "company": "Stripe",
+   "published": "2026-11-19",
+   "summary": "We want developers building with agents to start on the best Stripe setup, and that begins with seeing where agents fall short today. So we built Stripe evals to measure that, and to identify ways to steer agents toward better integrations.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "b805606e4a31",
+   "url": "https://snorkel.ai/blog/paper2agent-reimagining-research-papers-as-interactive-and-reliable-ai-agents",
+   "title": "Paper2Agent: Turning Research Papers Into Interactive AI Agents",
+   "company": "Snorkel AI",
+   "published": "2026-11-19",
+   "summary": "Jiacheng Miao (Stanford HAI) presents Paper2Agent, a framework that turns a research paper and its code into an interactive AI agent, scoring 91.2% on 300 benchmark questions against 80.3% for Claude Code with the repo. The post Paper2Agent: Turning Research Papers Into Interactive AI Agents appeared first on Snorkel…",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "463e48f0d50a",
@@ -292,6 +475,32 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "e1fcf0119cd4",
+   "url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
+   "title": "Do Multimodal Models Imagine Electric Sheep?",
+   "company": "Apple ML Research",
+   "published": "2026-11-11",
+   "summary": "Yes. We find that large multimodal models develop mental imagery when solving spatial puzzles, and they do imagine sheep when solving sheep puzzles. We fine-tune a Qwen3.5 VLM to solve twelve diverse visual reasoning tasks – including tangram, jigsaw, sokoban, 3D mental rotation, and rush hour – that require…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "9d092eff14d6",
+   "url": "https://machinelearning.apple.com/research/tide-token-embedding",
+   "title": "TIDE: Every Layer Knows the Token Beneath the Context",
+   "company": "Apple ML Research",
+   "published": "2026-11-11",
+   "summary": "We revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input embedding layer and then permanently discarded. This single-injection assumption induces two structural failures: (i) the Rare Token Problem, where a Zipf-type distribution of vocabulary…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "2b28b84b904e",
@@ -541,6 +750,32 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "f0efda4830d4",
+   "url": "https://snorkel.ai/blog/intelligence-per-watt-reading-group",
+   "title": "Intelligence per Watt: Measuring Local AI Efficiency",
+   "company": "Snorkel AI",
+   "published": "2026-11-05",
+   "summary": "Jon Saad-Falcon and Avanika Narayan (Stanford, Hazy Research) present Intelligence per Watt, a metric that divides task accuracy by power draw to compare local AI models and hardware, and show it improved 5.3x from 2023 to 2025. The post Intelligence per Watt: Measuring Local AI Efficiency appeared first on Snorkel AI…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "d3efc3eb727d",
+   "url": "https://research.snorkel.ai/thoughts/joules-to-gdp-measuring-the-economic-value-of-ai-per-unit-of-energy",
+   "title": "Joules-to-GDP: Measuring the economic value of AI per unit of energy",
+   "company": "Snorkel AI",
+   "published": "2026-11-05",
+   "summary": "The model that produces the most valuable work isn’t always the best use of your energy. This is one of the interesting findings in Joules-to-GDP, a paper released today by researchers at Stanford, UC Berkeley and UT Austin. Of the five models they tested, GLM 5.2 delivered the most net value per task, but Gemma 4 31B…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "1c18e54041b6",
@@ -818,6 +1053,20 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "a53502d1fb4b",
+   "url": "https://stripe.dev/blog/your-ai-agent-can-move-money-in-stripe",
+   "title": "Your AI agent can move money in Stripe - here's how to stay in control",
+   "company": "Stripe",
+   "published": "2026-10-21",
+   "summary": "With Stripe’s MCP server, AI agents can build your checkout page, run financial reports, and automate refunds or price adjustments. Now, agents can even send money to others, using Stripe Treasury.",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "c630c50e08e1",
    "url": "https://research.atspotify.com/2026/10/do-sequential-recommendation-benchmarks-require-higher-order-sequence-modelling",
    "title": "Do Sequential Recommendation Benchmarks Require Higher-Order Sequence Modelling?",
@@ -894,6 +1143,32 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "388c1ff63102",
+   "url": "https://stripe.com/blog/saas-platform-trends-in-AI-era",
+   "title": "Stripe survey: Four trends reshaping how SaaS platforms compete in the AI era",
+   "company": "Stripe",
+   "published": "2026-10-19",
+   "summary": "AI is creating more SaaS competition, and platforms are feeling the pressure. A Stripe survey of 200 platform leaders shows how they plan to evolve pricing, grow revenue, and retain customers.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "da60cd1648eb",
+   "url": "https://stripe.dev/blog/scaling-radar-fighting-fraud-with-agent-assisted-machine-learning",
+   "title": "Scaling Radar: Fighting fraud with agent-assisted machine learning",
+   "company": "Stripe",
+   "published": "2026-10-19",
+   "summary": "How Stripe scaled fraud detection and improved it with rapid agent-assisted experimentation for the Radar product.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "d5f5b896866a",
@@ -1153,6 +1428,19 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "9de7eee99bf4",
+   "url": "https://stripe.dev/blog/training-llms-for-risk-assessment",
+   "title": "Fine-tuning LLMs for risk assessment",
+   "company": "Stripe",
+   "published": "2026-10-09",
+   "summary": "SFT helps Stripes make more precise risk assessments. We explain the training approach and investigate what the model learns about legitimate businesses.",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "ea8bd858f1d2",
    "url": "https://medium.com/pinterest-engineering/from-activity-to-intent-generating-user-journeys-with-llms-9652b9417626",
    "title": "From Activity to Intent: Generating User Journeys with LLMs",
@@ -1164,6 +1452,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "f99618db8ac8",
+   "url": "https://snorkel.ai/blog/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up",
+   "title": "Frontier AI is Accelerating. Open Benchmarks Need to Keep Up.",
+   "company": "Snorkel AI",
+   "published": "2026-10-07",
+   "summary": "Today, we’re excited to announce that we are expanding our Open Benchmarks Grants by 10x to a $30M commitment, to support researchers, domain experts, and open-source teams pushing the frontier of robust, open frontier AI evaluation. The expanded program includes: Through our initial $3M commitment to Open Benchmarks…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "5b37e56ce043",
@@ -1229,6 +1530,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "064cb1e03887",
+   "url": "https://snorkel.ai/blog/medpair-measuring-whether-physicians-and-ai-agree-on-what-matters-in-medical-qa",
+   "title": "MedPAIR: Measuring Whether Physicians and AI Agree on What Matters in Medical QA",
+   "company": "Snorkel AI",
+   "published": "2026-10-02",
+   "summary": "Yuexing Hao presents MedPAIR, a dataset comparing which sentences physicians and LLMs find relevant in clinical questions. Humans and LLMs agree on only 50 to 60% of relevance labels. The post MedPAIR: Measuring Whether Physicians and AI Agree on What Matters in Medical QA appeared first on Snorkel AI .",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "0d1266225e2d",
@@ -1335,6 +1649,19 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "d9a15cdfb325",
+   "url": "https://snorkel.ai/blog/rl-environments-for-llm-agents-design-rewards-and-validation",
+   "title": "RL environments for LLM agents: Design, rewards, and validation",
+   "company": "Snorkel AI",
+   "published": "2026-09-28",
+   "summary": "TLDR: An agent, by definition, can take actions and is more than just a language model. The model is only one part of the system, and is only one element that you are training. The environment determines what the agent can observe, what it can change, which actions are available, and what behavior receives a reward.…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "aacac6ff6e8d",
    "url": "https://research.atspotify.com/2026/9/bootstrapping-conversational-recommendation-agents-at-spotify-synthetic-data-generation-and-self-improvement-loops",
    "title": "Bootstrapping Conversational Recommendation Agents at Spotify: Synthetic Data Generation and Self-Improvement Loops",
@@ -1398,6 +1725,33 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "326145485ce9",
+   "url": "https://stripe.dev/blog/how-stripe-is-designing-checkout-for-ai-agents",
+   "title": "How Stripe is designing Checkout for AI agents",
+   "company": "Stripe",
+   "published": "2026-09-22",
+   "summary": "How Stripe used WebMCP to accelerate agent purchases from the browser.",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "32241b5844f0",
+   "url": "https://research.snorkel.ai/thoughts/data-2-0-and-the-research-era-of-ai-data",
+   "title": "Data 2.0 and the research era of AI data",
+   "company": "Snorkel AI",
+   "published": "2026-09-22",
+   "summary": "Today, I’m excited to announce Snorkel’s $350M Series E financing at a $3.5B valuation, led by Insight and S32, with participation from Third Point, March, Blumberg, Allegis, Standard VC, Frontline, and existing investors Addition, Lightspeed, Greylock, GV, P7, Wells Fargo, Walden Catalyst Ventures, and Factory. The…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "5a08b72a7700",
@@ -1570,6 +1924,19 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "6c1ec55ead72",
+   "url": "https://stripe.dev/blog/harbor-stripes-ai-assisted-prototyping-tool",
+   "title": "Harbor: Stripe’s AI-assisted prototyping tool",
+   "company": "Stripe",
+   "published": "2026-09-14",
+   "summary": "Harbor is the internal tool Stripe teams use to prototype with an AI agent. This post covers how it compiles prototypes in the browser, how the agent inspects its own work, and how comments stay anchored when the page is rewritten.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "126dc4cd21c7",
    "url": "https://medium.com/pinterest-engineering/evolving-pinterests-embedding-retrieval-platform-aede4e831e01",
    "title": "Evolving Pinterest’s Embedding Retrieval Platform",
@@ -1729,6 +2096,19 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "f408b1616780",
+   "url": "https://stripe.dev/blog/ai-didnt-write-our-sdk-it-changed-how-we-built-it",
+   "title": "AI didn't write our SDK. It changed how we built it.",
+   "company": "Stripe",
+   "published": "2026-08-28",
+   "summary": "AI was involved at every stage of building Stripe's extensibility SDK, but the story isn't that it wrote code faster. Here's how prototypes, agent-drafted specs, and persistent guidance got ideas into reviewable shape sooner.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "6ece7d97166e",
    "url": "https://research.google/blog/planetary-prediction-engine-automating-global-models-via-earth-ai",
    "title": "Planetary prediction engine: Automating global models via Earth AI",
@@ -1792,6 +2172,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "597280ee7490",
+   "url": "https://snorkel.ai/blog/continual-learning-bench-reading-group",
+   "title": "Continual Learning Bench: measuring whether AI systems actually improve with experience",
+   "company": "Snorkel AI",
+   "published": "2026-08-21",
+   "summary": "Parth Asawa (UC Berkeley) presents Continual Learning Bench, the first expert-validated benchmark built to measure whether LLM-based systems genuinely improve with experience, spanning six real-world domains from software engineering to outbreak forecasting. The post Continual Learning Bench: measuring whether AI…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "327948d9f6c1",
@@ -1883,6 +2276,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "2cefcd491078",
+   "url": "https://stripe.dev/blog/helping-ai-built-payment-integration-understand-business-intent",
+   "title": "Reading the signals: Helping your AI-built payment integration understand business intent",
+   "company": "Stripe",
+   "published": "2026-08-14",
+   "summary": "The low-level code that makes a payment go through is getting cheap, fast. What is becoming valuable is the judgment above it: knowing what the money is supposed to do and making sure the code obeys it.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "cc83f6334989",
@@ -1977,6 +2383,20 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "c206a41bb97f",
+   "url": "https://research.snorkel.ai/thoughts/long-horizon-ai-agent-evaluation-training",
+   "title": "Milestone-Based Evaluation and Training for Long-Horizon AI Agents",
+   "company": "Snorkel AI",
+   "published": "2026-08-05",
+   "summary": "Long-horizon agents operate across many dependent states and transitions, often spanning multiple tools, environments, and periods of external feedback. The difficulty comes from preserving coherent progress as earlier decisions constrain later actions. A single workflow may involve researching evidence, changing…",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "590ddd1d5b16",
    "url": "https://engineering.fb.com/2026/08/05/ml-applications/from-user-sequences-to-scaling-laws-a-multi-stage-architecture-for-metas-ads-ranking",
    "title": "From User Sequences to Scaling Laws: A Multi-Stage Architecture for Meta’s Ads Ranking",
@@ -2014,6 +2434,20 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "a2b75ed5e6ef",
+   "url": "https://research.snorkel.ai/thoughts/enterprise-environments-ai-agents",
+   "title": "Enterprise environments and training AI agents for real-world workflows",
+   "company": "Snorkel AI",
+   "published": "2026-08-03",
+   "summary": "Most agent benchmarks still evaluate a thin slice of the job. The agent receives a task, produces an answer, gets scored, and the episode ends. Enterprise workflows work differently. An underwriting agent may need to read policy documents, inspect customer records, call internal tools, ask a simulated user for missing…",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "bff0c57bfb23",
@@ -2097,6 +2531,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "3186e672f1e7",
+   "url": "https://stripe.dev/blog/meet-stripes-knowledge-ai-platform",
+   "title": "Meet Stripe's Knowledge AI Platform",
+   "company": "Stripe",
+   "published": "2026-07-30",
+   "summary": "Stripe's Knowledge AI Platform is our versatile AI agent platform built to handle diverse non-coding knowledge work, from quick queries to complex, multi-day projects. By connecting employees to over 1,000 internal tools and skills, it enables secure, enterprise-scale productivity across the organization.",
+   "categories": [
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "18321dc95cc5",
@@ -2398,6 +2845,19 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "ad34d8a66add",
+   "url": "https://snorkel.ai/blog/agents-last-exam-reading-group",
+   "title": "Agents’ Last Exam: AI Benchmarking for Real Work",
+   "company": "Snorkel AI",
+   "published": "2026-06-30",
+   "summary": "At our latest Snorkel AI Reading Group, Yiyou Sun and David (Xinyang) Han (UC Berkeley, Center for Responsible and Decentralized Intelligence) presented Agents’ Last Exam (ALE) — a benchmark designed to evaluate AI agents on long-horizon, economically valuable, real-world tasks with verifiable outcomes. ALE is a…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "27e2db32c921",
    "url": "https://engineering.fb.com/2026/06/30/open-source/10-years-of-metas-commitment-to-python",
    "title": "10 Years of Meta’s Commitment to Python",
@@ -2450,6 +2910,21 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "13468f40a859",
+   "url": "https://research.snorkel.ai/thoughts/continual-learning-ai-agents-explained",
+   "title": "Continual learning and evaluating how AI agents learn across sequences of tasks",
+   "company": "Snorkel AI",
+   "published": "2026-06-29",
+   "summary": "Most agent benchmarks evaluate each task as an independent episode. The agent receives a task, produces an answer, gets scored, and moves on. The next task starts as if the previous one never happened. That setup misses a core requirement for deployed agents. A coding agent, research assistant, data analyst, or…",
+   "categories": [
+    "llm",
+    "enterprise",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "2df25c7e91d9",
    "url": "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction",
    "title": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
@@ -2461,6 +2936,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "953b18320524",
+   "url": "https://snorkel.ai/blog/benchtalks-parth-asawa-continual-learning-bench",
+   "title": "Benchtalks #3: We taught AI everything except how to learn",
+   "company": "Snorkel AI",
+   "published": "2026-06-25",
+   "summary": "For our third Benchtalks, the series dedicated to the researchers building the measurement toolkits that frontier labs hill-climb on, Snorkel AI co-founder Vincent Sunn Chen sat down with Parth Asawa, a PhD student at UC Berkeley advised by Matei Zaharia and Joey Gonzalez. Parth leads research on continual learning…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "effc298f7676",
@@ -2526,6 +3014,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "ff1e68f71333",
+   "url": "https://snorkel.ai/blog/closing-the-evaluation-gap-agentic-ai-alex-ratner",
+   "title": "Agentic AI evaluation: Closing the gap with better benchmarks and data",
+   "company": "Snorkel AI",
+   "published": "2026-06-23",
+   "summary": "Alex Ratner, co-founder and CEO of Snorkel AI, spoke at @Scale: Systems & Reliability about one of the most underappreciated problems in AI deployment: our ability to measure agents has been outpaced — arguably for the first time in the history of the field — by our ability to build them. The talk digs into what it…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "63ee646887cd",
@@ -2605,6 +3106,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "136c7494ee78",
+   "url": "https://snorkel.ai/blog/the-art-and-science-of-building-benchmarks-that-shape-the-field",
+   "title": "The Art and Science of Building AI Benchmarks That Shape the Field",
+   "company": "Snorkel AI",
+   "published": "2026-06-16",
+   "summary": "Vincent Sunn Chen spoke at AI Engineer London about what it actually takes to build AI benchmarks that move the field forward, not just measure it. The throughline is an asymmetry that keeps showing up across deployments and the 150+ proposals reviewed for the Open Benchmarks Grants: agent capabilities are climbing…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "ff05be4caf5b",
@@ -3000,6 +3514,46 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "7fc1b39336ab",
+   "url": "https://stripe.dev/blog/ai-steering-experiments",
+   "title": "You can't whisper at an AI agent",
+   "company": "Stripe",
+   "published": "2026-05-14",
+   "summary": "What a dozen steering experiments taught us about how LLM-based agents actually behave in the wild.",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "2b1099e0a16e",
+   "url": "https://snorkel.ai/blog/building-ai-native-systems-for-federal-infrastructure-a-conversation-with-rezaur-rahman",
+   "title": "Building AI-native systems for federal infrastructure with Rezaur Rahman",
+   "company": "Snorkel AI",
+   "published": "2026-05-14",
+   "summary": "Christopher Sniffen recently sat down with Rezaur Rahman — CIO / CISO / CAIO at the Advisory Council on Historic Preservation — for a conversation on what it actually takes to build frontier AI for federal infrastructure. They get into the limits of frontier models on geospatial reasoning, mechanistic interpretability…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "daffed2c1fa4",
+   "url": "https://snorkel.ai/blog/code-world-models-and-autoharness-for-llm-agents",
+   "title": "Code World Models and AutoHarness for LLM Agents",
+   "company": "Snorkel AI",
+   "published": "2026-05-14",
+   "summary": "At our latest Snorkel AI Reading Group, Carter Wendelken of Google DeepMind walked us through two related papers he presented at ICLR: Code World Models for General Game Playing and AutoHarness: Improving LLM Agents by Automatically Synthesizing a Code Harness. Both ask the same question from opposite ends: when you…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
    "id": "03e5ebeb505d",
    "url": "https://www.amazon.science/blog/promptimus-improving-already-good-llm-prompts-with-zero-manual-engineering",
    "title": "Promptimus: Improving already good LLM prompts with zero manual engineering",
@@ -3024,6 +3578,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "1d97fbc9d2e0",
+   "url": "https://research.snorkel.ai/thoughts/coding-agents-evals",
+   "title": "Why coding agents need better data, evals, and environments",
+   "company": "Snorkel AI",
+   "published": "2026-05-11",
+   "summary": "Coding agents have moved from tab-complete to teammate. They autonomously inspect repositories, edit files, run commands, diagnose failures, and work through multi-step engineering tasks. That creates a harder reliability problem. A model that only suggests code is easy for a human to evaluate. A coding agent…",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "ee45af414d79",
@@ -3076,6 +3643,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "36c1b3f365de",
+   "url": "https://snorkel.ai/blog/olmix-data-mixing-reading-group",
+   "title": "Understanding Olmix: A Framework for Data Mixing Throughout Language Model Development",
+   "company": "Snorkel AI",
+   "published": "2026-05-01",
+   "summary": "At our latest Snorkel AI Reading Group, Mayee Chen (Stanford, Hazy Research) stopped by our San Francisco office to walk us through Olmix: A Framework for Data Mixing Throughout LM Development — work she contributed to during her internship at Ai2 on OLMo 3. Olmix tackles one of the messiest, least-documented levers…",
+   "categories": [
+    "llm"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "78bfa08fdb06",
@@ -3245,6 +3825,20 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "60d09065663c",
+   "url": "https://stripe.dev/blog/build-stripe-salesforce-integrations-faster-with-agents",
+   "title": "Using AI agents to build Stripe-Salesforce integrations faster",
+   "company": "Stripe",
+   "published": "2026-04-13",
+   "summary": "Building payment and revenue integrations across Stripe and Salesforce has a steep learning curve spanning both platforms. CLI-based AI coding agents make this faster, but hallucinate on complex, evolving platform surfaces. Open-source grounding context files flatten the learning curve and reduce hallucination,…",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "8dcda457e2fa",
@@ -4073,6 +4667,20 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "2323a9533dc7",
+   "url": "https://stripe.dev/blog/ai-agents-terraform-stripe-infrastructure",
+   "title": "Configuring Stripe using Terraform and AI agents",
+   "company": "Stripe",
+   "published": "2026-01-27",
+   "summary": "Learn why using AI agents to author Terraform code is safer than direct API calls for Stripe configuration. Get transparent, consistent, and auditable infrastructure with code review workflows.",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:45:22+00:00"
   },
   {
    "id": "98d43823eaf4",

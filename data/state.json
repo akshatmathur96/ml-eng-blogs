@@ -2,102 +2,102 @@
  "sources": {
   "Netflix": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Pinterest": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Airbnb": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Spotify": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 5
   },
   "Spotify Research": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 5
   },
   "Meta": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 9
   },
   "Snap": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 50
   },
   "Instacart": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Lyft": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Etsy": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 20
   },
   "Booking.com": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Expedia": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Zalando": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 50
   },
   "Grab": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Yelp": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Shopify": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 50
   },
   "Dropbox": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Walmart": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Flipkart": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Myntra": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Swiggy": {
@@ -106,27 +106,27 @@
   },
   "Nextdoor": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Coupang": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Google Research": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 50
   },
   "Apple ML Research": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 10
   },
   "Amazon Science": {
    "consecutive_failures": 0,
-   "last_ok": "2026-11-30T11:35:53+00:00",
+   "last_ok": "2026-12-03T07:45:22+00:00",
    "last_count": 25
   },
   "DoorDash": {
@@ -144,8 +144,36 @@
   "LinkedIn": {
    "consecutive_failures": 1,
    "last_error": "PermissionError: blocked by robots.txt"
+  },
+  "Stripe": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-12-03T07:45:22+00:00",
+   "last_count": 10
+  },
+  "Stripe Dev Blog": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-12-03T07:45:22+00:00",
+   "last_count": 50
+  },
+  "Scale AI": {
+   "consecutive_failures": 1,
+   "last_error": "ValueError: unparseable feed: <unknown>:11:25: not well-formed (invalid token)"
+  },
+  "Anthropic Engineering": {
+   "consecutive_failures": 1,
+   "last_error": "ValueError: no article links matched link_pattern (page layout changed?)"
+  },
+  "Snorkel AI": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-12-03T07:45:22+00:00",
+   "last_count": 50
+  },
+  "Databricks": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-12-03T07:45:22+00:00",
+   "last_count": 10
   }
  },
- "last_crawl_at": "2026-11-30T11:35:53+00:00",
+ "last_crawl_at": "2026-12-03T07:45:22+00:00",
  "last_newsletter_at": "2026-11-29T10:56:42+00:00"
 }
