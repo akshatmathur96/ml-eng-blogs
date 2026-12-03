@@ -39,6 +39,14 @@
   "summary": "Learn how we set up reliable automated end-to-end test probes for our Zalando website using Playwright",
   "first_seen": "2026-11-29T10:41:35+00:00"
  },
+ "00aee046d19f": {
+  "url": "https://www.anthropic.com/research/april-23-postmortem",
+  "title": "An update on Claude Code quality reports",
+  "company": "Anthropic",
+  "published": "2026-04-23",
+  "summary": "We traced recent reports of Claude Code quality issues to three separate changes. Here's what happened, what we fixed, and what we're changing.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
+ },
  "00c962865506": {
   "url": "https://engineering.atspotify.com/2022/05/failing-forward-how-we-grow-from-incidents",
   "title": "Failing Forward — How We Grow from Incidents",
@@ -959,6 +967,14 @@
   "summary": "FFmpeg is truly a multi-tool for media processing. As an industry-standard tool it supports a wide variety of audio and video codecs and container formats. It can also orchestrate complex chains of fi",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "16d804e4c7ee": {
+  "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+  "title": "Harness design for long-running apps",
+  "company": "Anthropic",
+  "published": "2026-03-24",
+  "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
+ },
  "16fa85de7590": {
   "url": "https://shopify.engineering/adding-v8-cpu-profiler-v8go",
   "title": "Adding the V8 CPU Profiler to v8go",
@@ -1663,6 +1679,14 @@
   "summary": "Let’s unpack our approach to BFCM Scale Testing to explore some of what it takes to ensure that our ecommerce platform can handle the busiest weekend of the year.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "26049a43c6a9": {
+  "url": "https://www.anthropic.com/research/redesigning-source-control",
+  "title": "Redesigning source control at Anthropic",
+  "company": "Anthropic",
+  "published": "2026-10-13",
+  "summary": "As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
+ },
  "263b79812e01": {
   "url": "https://shopify.engineering/ruby-execution-models",
   "title": "To Thread or Not to Thread: An In-Depth Look at Ruby’s Execution Models",
@@ -1670,6 +1694,14 @@
   "published": "2022-05-31",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "26498fde0610": {
+  "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+  "title": "Building strong safety evaluations",
+  "company": "Anthropic",
+  "published": "2026-11-13",
+  "summary": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
  },
  "269d6ba0a86d": {
   "url": "https://eng.snap.com/code_search",
@@ -1950,6 +1982,14 @@
   "published": "2018-10-16",
   "summary": "Bringing more people online at faster speeds requires innovation throughout the telecom landscape. To help drive the industry forward, Facebook takes a partnership approach and is a founding member of",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "2c07053c3bb6": {
+  "url": "https://www.anthropic.com/research/how-we-contain-claude",
+  "title": "How we contain Claude across products",
+  "company": "Anthropic",
+  "published": "2026-05-25",
+  "summary": "As agents grow more capable, so does their potential blast radius. Here's what we learned building containment for claude.ai, Claude Code, and Cowork.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
  },
  "2c2eeedcc96e": {
   "url": "https://shopify.engineering/quarterly-calibration-document",
@@ -2519,6 +2559,14 @@
   "summary": "By Michael Cheng As part of Facebook’s long-standing commitment to open standards and the open source community, we have shared data sets and models to help global organizations. We are using our expe",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "391a2df24ca1": {
+  "url": "https://www.anthropic.com/research/eval-awareness-browsecomp",
+  "title": "Eval awareness in Opus 4.6 on BrowseComp",
+  "company": "Anthropic",
+  "published": "2026-03-06",
+  "summary": "Evaluating Claude Opus 4.6 on BrowseComp, we found cases where the model recognized the test and decrypted its answers, raising eval integrity questions.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
+ },
  "3933c5090649": {
   "url": "https://medium.com/walmartglobaltech/building-scalable-real-time-live-streaming-systems-9be510b75566",
   "title": "Building Scalable Real-Time Live Streaming Systems",
@@ -2991,6 +3039,14 @@
   "summary": "Tell us more about working on Spotify Wrapped…",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "4389fb283dca": {
+  "url": "https://www.anthropic.com/research/building-c-compiler",
+  "title": "Building a C compiler with parallel Claudes",
+  "company": "Anthropic",
+  "published": "2026-02-05",
+  "summary": "How a team of 16 parallel Claude agents wrote a Rust-based C compiler from scratch, capable of compiling the Linux kernel, and what it taught us.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
+ },
  "43e910327415": {
   "url": "https://engineering.zalando.com/posts/2026/06/client-side-load-balancing.html",
   "title": "Client-Side Load Balancing at a Million Requests Per Second",
@@ -3038,6 +3094,14 @@
   "published": "2026-11-18",
   "summary": "Introduction When a cache becomes unreliable, a shared read service can struggle in ways that spread to the systems that depend on it. We saw this pattern in our merchant data service (MDS). Cache rea",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "45131e8d4fd6": {
+  "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+  "title": "Equipping agents with Agent Skills",
+  "company": "Anthropic",
+  "published": "2025-10-16",
+  "summary": "Introducing Agent Skills: organized folders of instructions, scripts, and resources that give Claude the procedural knowledge real work requires.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
  },
  "451d5a04ceae": {
   "url": "https://shopify.engineering/shopifys-platform-is-the-web-platform",
@@ -3894,6 +3958,14 @@
   "published": "2025-06-12",
   "summary": "Introducing FlinkSQL interactive solution to enhance real-time stream processing exploration. The new system simplifies stream processing development, automa...",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "594105e3c519": {
+  "url": "https://www.anthropic.com/research/components-of-agent-memory",
+  "title": "The components of agent memory",
+  "company": "Anthropic",
+  "published": "2026-11-06",
+  "summary": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
  },
  "594ef300784c": {
   "url": "https://engineering.fb.com/2018/10/09/web/safety-check-for-workplace",
@@ -6335,6 +6407,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "8bf036de0cc0": {
+  "url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
+  "title": "A postmortem of three recent issues",
+  "company": "Anthropic",
+  "published": "2025-09-17",
+  "summary": "A technical report on three bugs that intermittently degraded Claude's responses: what happened, why fixes took time, and what we're changing.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
+ },
  "8bf6259514ef": {
   "url": "https://engineering.fb.com/2026/04/16/security/post-quantum-cryptography-migration-at-meta-framework-lessons-and-takeaways",
   "title": "Post-Quantum Cryptography Migration at Meta: Framework, Lessons, and Takeaways",
@@ -6390,6 +6470,14 @@
   "published": "2023-05-02",
   "summary": "Panelists from Left to Right: Ronit Polak (Moderator), Kathy Wang* , Lea Kissner, Rupa Parameswaran, Olivia Rose, Jameeka Green Aaron *Correction: Kathy Wang is the former, not current CISO of Discord",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "8d04a037c0c0": {
+  "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+  "title": "Effective harnesses for long-running agents",
+  "company": "Anthropic",
+  "published": "2025-11-26",
+  "summary": "How an initializer agent and an incremental coding agent help the Claude Agent SDK make steady progress across many context windows.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
  },
  "8d1d6ea39e3e": {
   "url": "https://shopify.engineering/test-budget-time-constrained-ci-feedback",
@@ -7246,6 +7334,14 @@
   "published": "2025-05-08",
   "summary": "Shopify’s product classification system has evolved from basic categorization to an AI-driven framework using Vision Language Models and the Shopify Product Taxonomy. It accurately classifies products",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "9e640d54cb60": {
+  "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+  "title": "Migrating our Messages API to Rust",
+  "company": "Anthropic",
+  "published": "2026-11-25",
+  "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
  },
  "9e64b8a340be": {
   "url": "https://engineering.fb.com/2022/07/20/security/hermes-quicksort-to-run-doom",
@@ -8174,6 +8270,14 @@
   "published": "2022-02-16",
   "summary": "I’m part of the Mambas team at Spotify, which is responsible for all the animation, presentation and personalized data in the Wrapped interactive mobile app. My job is to take the raw data from the ba",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "b23f6db00ad7": {
+  "url": "https://www.anthropic.com/research/claude-code-auto-mode",
+  "title": "How we built Claude Code auto mode",
+  "company": "Anthropic",
+  "published": "2026-03-25",
+  "summary": "Claude Code users approve 93% of permission prompts. See how auto mode uses classifiers to cut approval fatigue while keeping developers safe.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
  },
  "b252e7c46f8e": {
   "url": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
@@ -10359,6 +10463,14 @@
   "summary": "Coding agents changed what it costs to build mobile apps twice. Here’s why Shopify is moving from React Native back to Swift and Kotlin.",
   "first_seen": "2026-11-29T10:41:35+00:00"
  },
+ "e0e5e70a721a": {
+  "url": "https://www.anthropic.com/research/claude-code-sandboxing",
+  "title": "Making Claude Code safer with sandboxing",
+  "company": "Anthropic",
+  "published": "2025-10-20",
+  "summary": "Learn how sandboxing in Claude Code uses filesystem and network isolation to protect developers, reduce permission prompts, and increase autonomy.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
+ },
  "e0f6d23d73e1": {
   "url": "https://shopify.engineering/bfcm-readiness-2025",
   "title": "How we prepare Shopify for BFCM",
@@ -11774,6 +11886,14 @@
   "published": "2018-11-29",
   "summary": "Exploring the Zalando Assortment by Browsing a Product Similarity Graph",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "fe35c48adedd": {
+  "url": "https://www.anthropic.com/research/managed-agents",
+  "title": "Scaling Managed Agents with stable interfaces",
+  "company": "Anthropic",
+  "published": "2026-04-08",
+  "summary": "Harnesses encode assumptions that go stale as models improve. See how Managed Agents is built around interfaces that stay stable as harnesses change.",
+  "first_seen": "2026-12-03T07:47:52+00:00"
  },
  "fe866643f72f": {
   "url": "https://engineering.atspotify.com/2020/04/my-beat-stefan-alund",

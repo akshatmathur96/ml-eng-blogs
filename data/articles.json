@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T07:46:42+00:00",
+ "updated_at": "2026-12-03T07:47:52+00:00",
  "articles": [
   {
    "id": "17bd204a5e7a",
@@ -4617,6 +4617,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "831783878119",
+   "url": "https://www.anthropic.com/research/infrastructure-noise",
+   "title": "Infrastructure noise in agentic coding evals",
+   "company": "Anthropic",
+   "published": "2026-02-05",
+   "summary": "Agentic coding benchmarks are treated as precise measures of model capability, but infrastructure configuration alone can meaningfully shift scores.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
+  },
+  {
    "id": "bcf233bf3cd4",
    "url": "https://research.google/blog/how-ai-agents-can-redefine-universal-design-to-increase-accessibility",
    "title": "How AI tools can redefine universal design to increase accessibility",
@@ -4761,6 +4774,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "18e39cbfecba",
+   "url": "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
+   "title": "Designing AI resistant technical evaluations",
+   "company": "Anthropic",
+   "published": "2026-01-21",
+   "summary": "What we learned from three iterations of a performance engineering take-home that Claude keeps beating.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
+  },
+  {
    "id": "1e406274984b",
    "url": "https://engineering.grab.com/brix",
    "title": "From deployment slop to production reality: How BriX bridges the gap with enterprise-grade AI infrastructure",
@@ -4878,6 +4904,21 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "cb9bb6ace1be",
+   "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+   "title": "Demystifying evals for AI agents",
+   "company": "Anthropic",
+   "published": "2026-01-09",
+   "summary": "Guidance on designing more rigorous, useful evals for AI agents across a range of architectures and real-world deployment use cases.",
+   "categories": [
+    "llm",
+    "enterprise",
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
   },
   {
    "id": "7e7e83d28de7",
@@ -5258,6 +5299,19 @@
    "first_seen": "2026-11-29T10:41:35+00:00"
   },
   {
+   "id": "ecfe9cb8abfe",
+   "url": "https://www.anthropic.com/research/advanced-tool-use",
+   "title": "Introducing advanced tool use for Claude",
+   "company": "Anthropic",
+   "published": "2025-11-24",
+   "summary": "Claude can now discover, learn, and execute tools dynamically to enable agents that take action in the real world. Here’s how.",
+   "categories": [
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
+  },
+  {
    "id": "db0be758192c",
    "url": "https://www.amazon.science/blog/how-amazon-uses-ai-agents-to-anticipate-and-counter-cyber-threats",
    "title": "How Amazon uses AI agents to anticipate and counter cyber threats",
@@ -5491,6 +5545,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "be1a941a8f4b",
+   "url": "https://www.anthropic.com/research/code-execution-with-mcp",
+   "title": "Code execution with MCP for efficient agents",
+   "company": "Anthropic",
+   "published": "2025-11-04",
+   "summary": "Learn how code execution with the Model Context Protocol enables agents to handle more tools while using fewer tokens, reducing context overhead by up to 98.7%.",
+   "categories": [
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
   },
   {
    "id": "a9426c15ed25",
@@ -6044,6 +6111,20 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "3d58c9e92b1b",
+   "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+   "title": "Effective context engineering for AI agents",
+   "company": "Anthropic",
+   "published": "2025-09-29",
+   "summary": "In this post, we explore strategies for effectively curating and managing their context.",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
+  },
+  {
    "id": "127f3de8fe91",
    "url": "https://engineering.fb.com/2025/09/29/virtual-reality/assetgen-generating-3d-worlds-with-ai",
    "title": "Meta 3D AssetGen: Generating 3D Worlds With AI",
@@ -6237,6 +6318,20 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "a4f8f998e0f9",
+   "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+   "title": "Writing effective tools for AI agents",
+   "company": "Anthropic",
+   "published": "2025-09-11",
+   "summary": "Our most effective techniques for writing, evaluating, and refining tools for AI agents, including how to use Claude Code to improve them.",
+   "categories": [
+    "llm",
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
   },
   {
    "id": "9a65c7eb86c5",
@@ -7183,6 +7278,19 @@
    "first_seen": "2026-11-29T13:02:19+00:00"
   },
   {
+   "id": "df1466ae6786",
+   "url": "https://www.anthropic.com/research/desktop-extensions",
+   "title": "Desktop Extensions: One-click MCP installs",
+   "company": "Anthropic",
+   "published": "2025-06-26",
+   "summary": "Desktop Extensions are a new packaging format that makes installing local MCP servers in Claude Desktop as simple as clicking a button.",
+   "categories": [
+    "enterprise"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
+  },
+  {
    "id": "4a61d9ce1ab0",
    "url": "https://www.amazon.science/blog/using-generative-ai-to-do-multimodal-information-retrieval",
    "title": "Using generative AI to do multimodal information retrieval",
@@ -7247,6 +7355,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T13:02:19+00:00"
+  },
+  {
+   "id": "7f2b293cdfd7",
+   "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
+   "title": "Confidential Inference via trusted VMs",
+   "company": "Anthropic",
+   "published": "2025-06-18",
+   "summary": "Announcing a new collaborative research paper on Confidential Inference, a set of tools to improve the security of our model weights and of our users' data.",
+   "categories": [
+    "mlsys"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:47:52+00:00"
   },
   {
    "id": "3f78b05e5831",
