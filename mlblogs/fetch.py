@@ -109,10 +109,15 @@ def parse_feed(content: bytes, company: str, max_items: int) -> list[Post]:
     return posts
 
 
+def company_of(src: dict) -> str:
+    """Display name for a source's posts; several sources can share one company."""
+    return src.get("company") or src["name"]
+
+
 def fetch_rss(session: requests.Session, src: dict) -> list[Post]:
     r = session.get(src["url"], timeout=TIMEOUT)
     r.raise_for_status()
-    return parse_feed(r.content, src["name"], src.get("max_items", 50))
+    return parse_feed(r.content, company_of(src), src.get("max_items", 50))
 
 
 # ---------------------------------------------------------------- HTML index pages
@@ -230,7 +235,7 @@ def fetch_html(session: requests.Session, src: dict, known_ids: set[str]) -> lis
         try:
             pr = session.get(url, timeout=TIMEOUT, headers={"Accept": "text/html"})
             pr.raise_for_status()
-            post = parse_article_page(pr.text, url, src["name"])
+            post = parse_article_page(pr.text, url, company_of(src))
             if post:
                 posts.append(post)
         except requests.RequestException as exc:

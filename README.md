@@ -1,8 +1,8 @@
 # ML Eng Blogs
 
-A weekly-updated, filterable list of **machine learning posts from company engineering blogs** (Netflix, Pinterest, Meta, Airbnb, Spotify, Google Research and ~20 more), plus an optional weekly email digest.
+A weekly-updated, filterable list of **machine learning posts from company engineering blogs** (Netflix, Pinterest, Meta, Airbnb, Spotify, Stripe, Google Research, plus enterprise-AI vendors like Scale AI, Databricks and Anthropic, ~30 in all), plus an optional weekly email digest.
 
-Useful for keeping up with how companies build ML systems, and for **ML system design interview prep** (filter by *Recommender Systems*, *Generative Recommenders*, *Search, Ads & Ranking*, *ML Systems & Infra*, *LLMs & GenAI*, *A/B Testing & Experimentation*, *Causal Inference*, *Applied ML*).
+Useful for keeping up with how companies build ML systems, and for **ML system design interview prep** (filter by *Recommender Systems*, *Generative Recommenders*, *Search, Ads & Ranking*, *ML Systems & Infra*, *LLMs & GenAI*, *Enterprise AI & Agents*, *A/B Testing & Experimentation*, *Causal Inference*, *Applied ML*).
 
 There are no servers or databases to look after. It runs on free GitHub Actions + GitHub Pages; Buttondown handles subscribers and email.
 

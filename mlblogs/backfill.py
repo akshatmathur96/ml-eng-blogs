@@ -39,8 +39,8 @@ from .classify import make_classifier
 from .common import (ARTICLES_PATH, DATA_DIR, REJECTED_PATH, article_id, github_summary,
                      load_json, load_yaml, now_iso, save_json)
 from .crawl import _record, _rejected_record, _sort, apply_overrides
-from .fetch import (TIMEOUT, Post, extract_links, make_session, parse_article_page, parse_feed,
-                    robots_allows)
+from .fetch import (TIMEOUT, Post, company_of, extract_links, make_session, parse_article_page,
+                    parse_feed, robots_allows)
 
 log = logging.getLogger("mlblogs.backfill")
 
@@ -107,7 +107,7 @@ def discover_paged_feed(f: Fetcher, src: dict, cfg: dict, since: date, stats: di
                 raise
             stats["stopped"] = f"page {n}: {exc}"[:200]
             break
-        posts = parse_feed(r.content, src["name"], 1000)
+        posts = parse_feed(r.content, company_of(src), 1000)
         if not posts or posts[0].url == prev_first:
             stats["stopped"] = f"page {n}: no new items"
             break
@@ -124,7 +124,7 @@ def discover_paged_feed(f: Fetcher, src: dict, cfg: dict, since: date, stats: di
 
 def discover_feed_full(f: Fetcher, src: dict, cfg: dict, since: date, stats: dict) -> list[Candidate]:
     r = f.get(cfg.get("url", src.get("url")), html=False)
-    return [Candidate(p.url, post=p) for p in parse_feed(r.content, src["name"], 100000)]
+    return [Candidate(p.url, post=p) for p in parse_feed(r.content, company_of(src), 100000)]
 
 
 _SM_NS = re.compile(r"^\{[^}]+\}")
@@ -326,7 +326,7 @@ def run_source(f: Fetcher, src: dict, since: date, known: set[str], deadline: fl
         samples = []
         for c in [c for c in fresh if not c.post][:2]:
             try:
-                p = fetch_article(f, c, src["name"])
+                p = fetch_article(f, c, company_of(src))
                 samples.append({"url": c.url, "title": p and p.title, "published": p and p.published})
             except Exception as exc:  # noqa: BLE001
                 samples.append({"url": c.url, "error": str(exc)[:200]})
@@ -341,7 +341,7 @@ def run_source(f: Fetcher, src: dict, since: date, known: set[str], deadline: fl
         post = c.post
         if post is None:
             try:
-                post = fetch_article(f, c, src["name"])
+                post = fetch_article(f, c, company_of(src))
             except Exception as exc:  # noqa: BLE001
                 res["errors"] += 1
                 if res["errors"] <= 3:

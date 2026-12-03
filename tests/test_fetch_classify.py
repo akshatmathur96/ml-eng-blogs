@@ -146,3 +146,19 @@ def test_fetch_html_blocked_by_robots(fixture_bytes):
     with pytest.raises(PermissionError):
         fetch.fetch_source(sess, {"name": "B", "type": "html", "list_url": "https://blocked.example.com/blog",
                                   "link_pattern": "."}, set())
+
+
+def test_company_override():
+    from mlblogs.fetch import company_of
+    assert company_of({"name": "Stripe Dev Blog", "company": "Stripe"}) == "Stripe"
+    assert company_of({"name": "Netflix"}) == "Netflix"
+
+
+def test_enterprise_category():
+    c = kw()
+    for title in ["Agent platform (Part 1): How we help Grab build and run AI agents at scale",
+                  "From Pilot to Production with Custom Judges",
+                  "Effective context engineering for AI agents"]:
+        v = c.classify_one(Post("u", title, "X", None))
+        assert "enterprise" in v.categories, title
+    assert "enterprise" not in c.classify_one(Post("u", "Two-tower retrieval for home feed", "X", None)).categories

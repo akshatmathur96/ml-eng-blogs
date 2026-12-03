@@ -119,6 +119,37 @@ categories:
       - hallucination
       - llm evaluation
 
+  - id: enterprise
+    label: Enterprise AI & Agents
+    description: >-
+      Getting AI to work inside organizations: agent platforms and harnesses,
+      taking LLM apps from pilot to production, evaluation and LLM-as-a-judge,
+      guardrails and governance, enterprise RAG, tool use / MCP, adoption lessons.
+    keywords:
+      - enterprise ai
+      - enterprise agent
+      - enterprise llm
+      - enterprise genai
+      - agent platform
+      - agent harness
+      - agentic workflow
+      - ai agent
+      - multi-agent
+      - llmops
+      - guardrail
+      - llm-as-a-judge
+      - llm judge
+      - custom judge
+      - agent evaluation
+      - pilot to production
+      - in production
+      - ai adoption
+      - human-in-the-loop
+      - context engineering
+      - tool use
+      - mcp
+      - model context protocol
+
   - id: mlsys
     label: ML Systems & Infra
     description: >-

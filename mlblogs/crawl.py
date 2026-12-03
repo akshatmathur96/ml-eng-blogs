@@ -16,7 +16,7 @@ from datetime import date
 from .classify import make_classifier
 from .common import (ARTICLES_PATH, REJECTED_PATH, STATE_PATH, article_id, canonical_url,
                      github_summary, load_json, load_yaml, now_iso, save_json)
-from .fetch import Post, fetch_source, make_session, parse_article_page
+from .fetch import Post, company_of, fetch_source, make_session, parse_article_page
 
 log = logging.getLogger("mlblogs.crawl")
 
@@ -197,7 +197,7 @@ def reclassify() -> int:
     cat_cfg = load_yaml("categories.yaml")
     articles = {a["id"]: a for a in load_json(ARTICLES_PATH, {"articles": []})["articles"]}
     rejected: dict = load_json(REJECTED_PATH, {})
-    all_ml = {s["name"] for s in load_yaml("sources.yaml")["sources"] if s.get("all_ml")}
+    all_ml = {company_of(s) for s in load_yaml("sources.yaml")["sources"] if s.get("all_ml")}
     pool = []  # (id, Post, all_ml, first_seen)
     for aid, a in articles.items():
         if a.get("classifier") != "manual":

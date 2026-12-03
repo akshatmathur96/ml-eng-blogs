@@ -6,6 +6,7 @@
 #                new one is fetched once to read its title/date/description.
 #
 # all_ml: true      -> every post is ML-related (research blogs); skip the ML filter
+# company: X        -> show posts under company X (when one company has several blogs)
 # enabled: false    -> keep the entry but don't crawl it
 # weekly: false     -> skip in the weekly crawl, but still include in backfills
 # max_items         -> cap per run (default 50); feeds usually expose 10-20 anyway
@@ -120,6 +121,34 @@ sources:
     all_ml: true
     archive: {type: sitemap, url: 'https://www.amazon.science/sitemap.xml', pattern: '^https://www\.amazon\.science/blog/[^/]+$'}
 
+  # --- Fintech ---
+  - name: Stripe
+    type: rss
+    url: https://stripe.com/blog/feed.rss
+    archive: {type: paged_html, url: 'https://stripe.com/blog/page/{n}', start: 2, pattern: '^https://stripe\.com/blog/[a-z0-9-]+$'}
+  - name: Stripe Dev Blog
+    company: Stripe
+    type: rss
+    url: https://stripe.dev/feed
+    archive: {type: feed_full, url: 'https://stripe.dev/feed'}
+
+  # --- Enterprise AI vendors (technical posts, but expect some product marketing) ---
+  - name: Scale AI
+    type: rss
+    url: https://scale.com/blog/rss
+    archive: {type: paged_html, url: 'https://scale.com/blog/pages/{n}', pattern: '^https://scale\.com/blog/[a-z0-9-]+$'}
+  - name: Anthropic Engineering
+    company: Anthropic
+    type: html
+    list_url: https://www.anthropic.com/engineering
+    link_pattern: '^https://www\.anthropic\.com/engineering/[A-Za-z0-9-]+$'
+    max_new: 40
+    all_ml: true
+  - name: Snorkel AI
+    type: rss
+    url: https://snorkel.ai/feed/
+    archive: {type: paged_feed, url: 'https://snorkel.ai/feed/?paged={n}'}
+
   # --- Best effort: these sites block some bots ---
   # DoorDash and X return 403 to GitHub's servers; LinkedIn's robots.txt forbids crawling.
   # (Medium-hosted blogs above work weekly via RSS, but Medium blocks everything else, so
@@ -162,4 +191,3 @@ sources:
   - name: Databricks
     type: rss
     url: https://www.databricks.com/feed
-    enabled: false
