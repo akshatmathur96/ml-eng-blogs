@@ -511,6 +511,14 @@
   "summary": "Check out the official blog from Uber to get the latest news, announcements, and things to do in your city.",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "0b7fe9292454": {
+  "url": "https://scale.com/blog/hardening-nemotron-at-the-model-layer",
+  "title": "Hardening Nemotron at the Model Layer: Safety Post-Training for Four Enterprise Model Risks",
+  "company": "Scale AI",
+  "published": "2026-12-01",
+  "summary": "Hardening Nemotron at the Model Layer: Safety Post-Training for Four Enterprise Model Risks",
+  "first_seen": "2026-12-03T07:46:42+00:00"
+ },
  "0bd236f720ab": {
   "url": "https://medium.com/airbnb-engineering/how-we-knew-covid-was-over-and-what-our-models-had-to-unlearn-c606b9bdb0ab",
   "title": "How we knew COVID was over (and what our models had to unlearn)",
@@ -5894,6 +5902,14 @@
   "published": "2021-05-25",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "842ed659309b": {
+  "url": "https://scale.com/blog/scale-appoints-paul-vogel-as-chief-financial-officer",
+  "title": "Scale CFO",
+  "company": "Scale AI",
+  "published": "2026-12-01",
+  "summary": "Scale today announced that Paul Vogel, former CFO of VF Corporation and Spotify, will join the company as Chief Financial Officer, effective January 11, 2027.",
+  "first_seen": "2026-12-03T07:46:42+00:00"
  },
  "8449477b959d": {
   "url": "https://engineering.atspotify.com/2019/11/spotifys-event-delivery-life-in-the-cloud",

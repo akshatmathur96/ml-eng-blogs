@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T07:45:22+00:00",
+ "updated_at": "2026-12-03T07:46:42+00:00",
  "articles": [
   {
    "id": "17bd204a5e7a",
@@ -52,6 +52,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-12-03T07:45:22+00:00"
+  },
+  {
+   "id": "c632b8ec1376",
+   "url": "https://scale.com/blog/scale-at-gtc-dc",
+   "title": "Scale and NVIDIA Make Open Models Mission-Ready",
+   "company": "Scale AI",
+   "published": "2026-12-01",
+   "summary": "Scale and NVIDIA Make Open Models Mission-Ready",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:46:42+00:00"
   },
   {
    "id": "fdc41eb2cfd3",
@@ -829,6 +842,19 @@
    ],
    "classifier": "keywords",
    "first_seen": "2026-11-29T10:41:35+00:00"
+  },
+  {
+   "id": "1ec0a6afb1cd",
+   "url": "https://scale.com/blog/the-anatomy-of-ai-deployment",
+   "title": "The Anatomy of AI Deployment",
+   "company": "Scale AI",
+   "published": "2026-11-04",
+   "summary": "Company updates and technology articles from Scale AI.",
+   "categories": [
+    "applied"
+   ],
+   "classifier": "keywords",
+   "first_seen": "2026-12-03T07:46:42+00:00"
   },
   {
    "id": "52ceea2974e8",
