@@ -231,6 +231,14 @@
   "summary": "Root cause analysis (RCA) is an important part of fixing any bug. After all, you can’t solve a problem without getting to the heart of it. But RCA isn’t always simple, especially at a scale like Faceb",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "03a1bf7f2d50": {
+  "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+  "title": "How to read Unity Catalog Iceberg tables on GCP",
+  "company": "Databricks",
+  "published": "2026-12-04",
+  "summary": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet...",
+  "first_seen": "2026-12-07T11:33:39+00:00"
+ },
  "03cc679261a5": {
   "url": "https://engineering.fb.com/2022/11/21/production-engineering/precision-time-protocol-at-meta",
   "title": "How Precision Time Protocol is being deployed at Meta",
@@ -630,6 +638,14 @@
   "published": "2026-11-23",
   "summary": "Check out the official blog from Uber to get the latest news, announcements, and things to do in your city.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "0b1f1f8d1bdc": {
+  "url": "https://research.snorkel.ai/thoughts/agent-swarms-task-structure",
+  "title": "When tasks favor swarms, do swarms deliver?",
+  "company": "Snorkel AI",
+  "published": "2026-12-04",
+  "summary": "Recent claims about agent swarms often seem to conflict. Some studies find that teams reach similar results faster or outperform a single agent (Aggarwal et al., 2026; Anthropic, 2026a; Park et al., 2",
+  "first_seen": "2026-12-07T11:33:39+00:00"
  },
  "0b7fe9292454": {
   "url": "https://scale.com/blog/hardening-nemotron-at-the-model-layer",
@@ -5591,6 +5607,14 @@
   "summary": "Facebook’s codebase changes each day as engineers develop new features and optimizations for our apps. If not validated, each of these changes could potentially regress the functionality or reliabilit",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "67c837bd6610": {
+  "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+  "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+  "company": "Databricks",
+  "published": "2026-12-03",
+  "summary": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
+  "first_seen": "2026-12-07T11:33:39+00:00"
+ },
  "680fcf2f60fb": {
   "url": "https://engineering.atspotify.com/2024/04/supercharged-developer-portals",
   "title": "Supercharged Developer Portals",
@@ -6702,6 +6726,14 @@
   "published": "2019-05-29",
   "summary": "We run one of the largest microservices deployments in the world, with thousands of services that perform billions of requests per second. Keeping information secure as these services communicate glob",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "7b65940a0e83": {
+  "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+  "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+  "company": "Databricks",
+  "published": "2026-12-04",
+  "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
+  "first_seen": "2026-12-07T11:33:39+00:00"
  },
  "7b70236137d3": {
   "url": "https://shopify.engineering/shopify-rust-systems-programming",
@@ -8967,6 +8999,14 @@
   "summary": "Stripe is now the first and only provider that supports both agentic network tokens and buy now, pay later tokens in agentic commerce through a single primitive.",
   "first_seen": "2026-12-03T07:55:05+00:00"
  },
+ "a2d17da735cb": {
+  "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+  "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+  "company": "Databricks",
+  "published": "2026-12-03",
+  "summary": "Coding agents have become a massive productivity multiplier for software engineering. At Databricks...",
+  "first_seen": "2026-12-07T11:33:39+00:00"
+ },
  "a31e0b768a68": {
   "url": "https://shopify.engineering/implementing-android-pos-receipt-printing",
   "title": "Implementing Android POS Receipt Printing on Shopify",
@@ -9134,6 +9174,14 @@
   "published": "2022-08-12",
   "summary": "With Trip Radar, some UberX requests are shared with a handful of drivers at the same time.",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "a5cfe496ed6a": {
+  "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+  "title": "Fair and adaptive admission control for multi-tenant systems",
+  "company": "Databricks",
+  "published": "2026-12-04",
+  "summary": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...",
+  "first_seen": "2026-12-07T11:33:39+00:00"
  },
  "a64929b1b84e": {
   "url": "https://engineering.zalando.com/posts/2018/01/simplicity-by-distributing-complexity.html",
@@ -9814,6 +9862,14 @@
   "published": "2026-03-25",
   "summary": "Claude Code users approve 93% of permission prompts. See how auto mode uses classifiers to cut approval fatigue while keeping developers safe.",
   "first_seen": "2026-12-03T07:47:52+00:00"
+ },
+ "b245a2794249": {
+  "url": "https://shopify.engineering/bfcm-war-room",
+  "title": "Inside Shopify's BFCM war room",
+  "company": "Shopify",
+  "published": "2026-12-04",
+  "summary": "A glimpse at the people and infrastructure behind 13.1 million requests per second and $18.1 billion in merchant sales during BFCM ’26.",
+  "first_seen": "2026-12-07T11:33:39+00:00"
  },
  "b252e7c46f8e": {
   "url": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
@@ -11407,6 +11463,14 @@
   "summary": "Once your Stripe integration is live, it’s easy to set it and forget it. You can move on and focus on other elements of your application. However, trouble may be brewing behind the scenes. Unless you’",
   "first_seen": "2026-12-03T07:55:05+00:00"
  },
+ "cc6b6e642de2": {
+  "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+  "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
+  "company": "Databricks",
+  "published": "2026-12-03",
+  "summary": "Every data collaboration conversation gets to clean rooms sooner or later, in executive...",
+  "first_seen": "2026-12-07T11:33:39+00:00"
+ },
  "cc761959a8ba": {
   "url": "https://shopify.engineering/a-packwerk-retrospective",
   "title": "A Packwerk Retrospective",
@@ -12359,6 +12423,14 @@
   "summary": "We are pleased to congratulate FAIR’s Léon Bottou and Google AI’s Olivier Bousquet on receiving the NeurIPS 2018 Test of Time award. Their winning paper is “The Tradeoffs of Large Scale Learning,” whi",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "dee9814c0f15": {
+  "url": "https://engineering.grab.com/art-of-sending-less",
+  "title": "The art of sending less: reducing mobile API payloads without breaking clients",
+  "company": "Grab",
+  "published": "2026-12-05",
+  "summary": "Introduction We handle a lot of traffic, so we keep looking for ways to make our systems more efficient. One question led us to look closer at our application programming interface (API) responses: ho",
+  "first_seen": "2026-12-07T11:33:39+00:00"
+ },
  "df2ef4b1b3f8": {
   "url": "https://engineering.atspotify.com/2020/07/leveraging-mobile-infrastructure-with-data-driven-decisions",
   "title": "Leveraging Mobile Infrastructure with Data-Driven Decisions",
@@ -12798,6 +12870,14 @@
   "published": "2021-08-09",
   "summary": "What the research is: A first-of-its-kind study detailing our backbone management strategy to ensure high service performance throughout the COVID-19 pandemic. The pandemic moved most social interacti",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "e6f3711b912e": {
+  "url": "https://stripe.com/blog/pqc",
+  "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+  "company": "Stripe",
+  "published": "2026-12-03",
+  "summary": "To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks. Stripe expects to support post-quantum key exchan",
+  "first_seen": "2026-12-07T11:33:39+00:00"
  },
  "e76e4b47ccd7": {
   "url": "https://stripe.com/blog/payment-links-updates-jan-2022",
