@@ -751,6 +751,14 @@
   "summary": "Stripe sandboxes enhance test environment management, offering improved functionality over test mode, allowing isolated accounts, multiple developers, and better access control while integrating seaml",
   "first_seen": "2026-12-03T07:55:05+00:00"
  },
+ "0d2e1ac08644": {
+  "url": "https://snorkel.ai/blog/benchtalks-david-hall-marin",
+  "title": "Benchtalks #4: What It Takes to Train a Model in Public",
+  "company": "Snorkel AI",
+  "published": "2026-12-10",
+  "summary": "For our fourth Benchtalks, the series dedicated to the researchers building the measurement toolkits that frontier labs hill-climb on, Snorkel AI co-founder Vincent Sunn Chen sat down with David Hall,",
+  "first_seen": "2026-12-14T17:26:12+00:00"
+ },
  "0d66549631fd": {
   "url": "https://stripe.com/blog/billing",
   "title": "Introducing Stripe Billing",
@@ -1383,6 +1391,14 @@
   "summary": "Mobile applications are growing larger and more complex. Larger apps using JavaScript frameworks often experience performance issues as developers add features and complexity. These issues are generat",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "195c84f719c2": {
+  "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+  "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
+  "company": "Databricks",
+  "published": "2026-12-11",
+  "summary": "Today, we're introducing Instructed-Retriever-2, a single agentic search model built...",
+  "first_seen": "2026-12-14T17:26:12+00:00"
+ },
  "197356955e69": {
   "url": "https://shopify.engineering/how-we-built-shopifys-bfcm-2023-globe",
   "title": "How We Built the BFCM 2023 Globe",
@@ -1774,6 +1790,14 @@
   "published": "2026-11-10",
   "summary": "Image generated with Google Gemini, 2026 Written by Savelii Kolesnikov , Jay Patel , and Ivanna Sivak Background Lyft processes billions in payments annually, and that volume continues to grow. Agenti",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "20ff3ba20bd5": {
+  "url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+  "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
+  "company": "Databricks",
+  "published": "2026-12-10",
+  "summary": "Healthcare and life sciences organizations are accelerating and standardizing their...",
+  "first_seen": "2026-12-14T17:26:12+00:00"
  },
  "210d9ce94e62": {
   "url": "https://www.uber.com/blog/2018-uber-interns",
@@ -2670,6 +2694,14 @@
   "published": "2022-11-29",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "31f2a7d31fab": {
+  "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+  "title": "Launch and grow your business faster with Stripe in Claude Duet",
+  "company": "Stripe",
+  "published": "2026-12-10",
+  "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your",
+  "first_seen": "2026-12-14T17:26:12+00:00"
  },
  "3221a0182f4d": {
   "url": "https://engineering.zalando.com/posts/2021/07/kotlin-for-backend-services.html",
@@ -3926,6 +3958,14 @@
   "published": "2026-05-27",
   "summary": "Radar now blocks high-risk transactions across all supported payment methods; defends against new fraud types; and gives platforms new tools to evaluate and mitigate merchant risk on and off Stripe.",
   "first_seen": "2026-12-03T07:55:05+00:00"
+ },
+ "49c8ec5ea532": {
+  "url": "https://scale.com/blog/alif-in-practice-building-ai-capability-through-sector-focused-learning-in-qatar",
+  "title": "Upskilling and enablement",
+  "company": "Scale AI",
+  "published": "2026-12-14",
+  "summary": "Company updates and technology articles from Scale AI.",
+  "first_seen": "2026-12-14T17:26:12+00:00"
  },
  "4a015ac18876": {
   "url": "https://stripe.com/blog/the-future-is-arriving-fast-in-the-insurance-industry",
@@ -5391,6 +5431,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "64e2572cbed5": {
+  "url": "https://shopify.engineering/rust",
+  "title": "Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust",
+  "company": "Shopify",
+  "published": "2026-12-08",
+  "summary": "How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day.",
+  "first_seen": "2026-12-14T17:26:12+00:00"
+ },
  "64ebefa333d1": {
   "url": "https://engineering.atspotify.com/2020/04/my-beat-ann-clifton",
   "title": "Ann Clifton: Senior Research Scientist",
@@ -5966,6 +6014,14 @@
   "published": "2020-12-14",
   "summary": "What it is: Infer# brings the Infer static analysis platform to developers who use Microsoft’s C# programming language. It can already detect null-pointer dereference and resource leak bugs, thanks to",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "6db8a6417ca0": {
+  "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation",
+  "title": "Meta Is Contributing Velox to the Linux Foundation",
+  "company": "Meta",
+  "published": "2026-12-07",
+  "summary": "Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality req",
+  "first_seen": "2026-12-14T17:26:12+00:00"
  },
  "6dc40ae28524": {
   "url": "https://engineering.grab.com/reshaping-chat-support",
@@ -11047,6 +11103,14 @@
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "c6360ba41bb9": {
+  "url": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
+  "title": "Surface and govern cloud secrets with Unity Catalog",
+  "company": "Databricks",
+  "published": "2026-12-10",
+  "summary": "Most teams manage secrets across applications and services in a cloud secret manager. Until now...",
+  "first_seen": "2026-12-14T17:26:12+00:00"
+ },
  "c64d6dc97088": {
   "url": "https://engineering.zalando.com/posts/2026/07/migrating-ad-event-processing-to-flink.html",
   "title": "From Homegrown to Flink: Migrating a Stateful Ad Event Join at Scale",
@@ -11134,6 +11198,14 @@
   "published": "2026-09-21",
   "summary": "We built Helix to help LLMs rebuild the Shopify app in Swift and Kotlin, using small checkpoints and strict quality gates to keep the code shippable.",
   "first_seen": "2026-11-29T10:41:35+00:00"
+ },
+ "c789d9010e9f": {
+  "url": "https://engineering.grab.com/part-1-grading-an-analytics-agent",
+  "title": "Part 1: Grading an analytics agent like an exam",
+  "company": "Grab",
+  "published": "2026-12-09",
+  "summary": "Teams across Grab ask an artificial intelligence (AI) agent about fulfilment metrics, and its answers read confidently whether or not they are right. We measure that reliability with an exam written b",
+  "first_seen": "2026-12-14T17:26:12+00:00"
  },
  "c78ec99b3f59": {
   "url": "https://shopify.engineering/sharing-developer-context",
@@ -11454,6 +11526,14 @@
   "published": "2023-11-08",
   "summary": "Graphs are powerful data representations that detect relationships and data linkages between devices. This is very helpful in revealing fraudulent or malicio...",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "cc0938cb37ac": {
+  "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+  "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
+  "company": "Databricks",
+  "published": "2026-12-11",
+  "summary": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
+  "first_seen": "2026-12-14T17:26:12+00:00"
  },
  "cc54771af7e2": {
   "url": "https://stripe.dev/blog/avoiding-silent-errors",
@@ -11894,6 +11974,14 @@
   "published": "2025-08-21",
   "summary": "Learn how product data synchronization between internal databases and payment providers like Stripe evolves from simple scripts to complex architectural challenges as your business scales from hundred",
   "first_seen": "2026-12-03T07:55:05+00:00"
+ },
+ "d4cb74f09eab": {
+  "url": "https://stripe.dev/blog/billing-customizations-change-how-stripe-creates-invoices",
+  "title": "Billing customizations: change how Stripe creates invoices",
+  "company": "Stripe",
+  "published": "2026-12-11",
+  "summary": "Stripe’s default invoicing can prorate prepaid credit packs, combine charges that separate departments pay, or put a one-time purchase on an unrelated subscription invoice. This post shows how to use ",
+  "first_seen": "2026-12-14T17:26:12+00:00"
  },
  "d4cf9df8e83d": {
   "url": "https://engineering.fb.com/2022/06/14/production-engineering/federated-learning-differential-privacy",
@@ -13247,6 +13335,14 @@
   "summary": "In 2020 we launched Instagram Messaging (referred to in this post simply as “Messaging”) for personal desktop computers. We believe that this feature will improve everyday experiences and enable new u",
   "first_seen": "2026-11-29T13:02:19+00:00"
  },
+ "eedcfc101b43": {
+  "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta",
+  "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+  "company": "Meta",
+  "published": "2026-12-10",
+  "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s",
+  "first_seen": "2026-12-14T17:26:12+00:00"
+ },
  "eedd172978ff": {
   "url": "https://shopify.engineering/when-jit-faster-than-compiler",
   "title": "When is JIT Faster Than A Compiler?",
@@ -14270,6 +14366,14 @@
   "published": "2022-09-14",
   "summary": "",
   "first_seen": "2026-11-29T13:02:19+00:00"
+ },
+ "ff713eef564d": {
+  "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+  "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+  "company": "Databricks",
+  "published": "2026-12-10",
+  "summary": "From signal to story in Genie OneGenie One gives business teams plain-language answers from their governed data...",
+  "first_seen": "2026-12-14T17:26:12+00:00"
  },
  "fff80d620b12": {
   "url": "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html",
